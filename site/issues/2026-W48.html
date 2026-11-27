@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>WEEKLY BRIEF · 2026-W48</title>
+<meta name="description" content="特朗普把中期选举前的经济数据说成造假，和创业板50单日涨12.33%放在一起看，政治与市场对「数字可信度」的争夺正同时升温；而蚂蚁开源空间记忆基模、AI解析乳腺癌边界，则提示技术正在把「记忆」和「边界」变成可计算的对象。">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#efe7d5">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%2317120c'/><text x='50' y='70' font-size='54' text-anchor='middle' fill='%23fff' font-family='serif'>W</text></svg>">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --paper:#efe7d5; --paper2:#e7dcc4; --ink:#17120c; --ink2:#463c31; --ink3:#8b7f6d;
+  --rule:rgba(23,18,12,.16); --rule2:rgba(23,18,12,.52); --accent:#a63325;
+  --serif:"Songti SC","Noto Serif SC",ui-serif,Georgia,"Times New Roman",serif;
+  --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Segoe UI",Roboto,sans-serif;
+  --disp:"HelveticaNeue-CondensedBold","Helvetica Neue Condensed Bold","Arial Narrow","PingFang SC",Impact,sans-serif;
+  --mono:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace;
+  --w:680px;
+}
+html[data-theme="dark"]{
+  --paper:#141110; --paper2:#1d1916; --ink:#efe6d3; --ink2:#bdb2a0; --ink3:#7f7567;
+  --rule:rgba(239,230,211,.17); --rule2:rgba(239,230,211,.46); --accent:#dc6d56;
+}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--serif);
+  font-size:16.5px;line-height:1.95;-webkit-font-smoothing:antialiased;
+  background-image:radial-gradient(rgba(23,18,12,.05) .6px,transparent .7px);
+  background-size:4px 4px}
+html[data-theme="dark"] body{background-image:radial-gradient(rgba(255,255,255,.035) .6px,transparent .7px)}
+body::after{content:"";position:fixed;inset:11px;border:1px solid var(--rule);pointer-events:none;z-index:80}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;font-size:inherit;cursor:pointer;background:none;border:none;color:inherit}
+::selection{background:var(--accent);color:var(--paper)}
+.wrap{max-width:var(--w);margin:0 auto;padding:0 22px}
+
+/* 刊头 */
+header.mast{padding-top:20px}
+.mast-top{display:flex;justify-content:space-between;align-items:baseline;gap:12px;
+  padding-bottom:9px;border-bottom:1px solid var(--rule2)}
+.brand{font-family:var(--disp);font-size:13px;letter-spacing:.16em;text-transform:uppercase}
+.brand:before{content:"";display:inline-block;width:7px;height:7px;background:var(--accent);margin-right:9px;vertical-align:1px}
+.issue{font-family:var(--mono);font-size:9.5px;letter-spacing:.2em;color:var(--ink3);text-transform:uppercase}
+.title-block{text-align:center;padding:24px 0 6px}
+h1.mast-title{font-family:var(--disp);font-weight:700;margin:0;line-height:.88;
+  font-size:clamp(38px,12.5vw,62px);letter-spacing:-.015em;text-transform:uppercase}
+.mast-sub{font-family:var(--mono);font-size:9.5px;letter-spacing:.34em;color:var(--ink3);
+  text-transform:uppercase;margin-top:14px}
+.dateline{display:flex;align-items:center;gap:12px;margin-top:14px;
+  font-family:var(--mono);font-size:10px;letter-spacing:.2em;color:var(--ink2)}
+.dateline:before,.dateline:after{content:"";flex:1;height:1px;background:var(--rule2)}
+
+/* 索引条 */
+nav.ticker{display:flex;overflow-x:auto;margin-top:18px;border-top:1px solid var(--rule2);
+  -webkit-mask-image:linear-gradient(90deg,#000 86%,transparent);mask-image:linear-gradient(90deg,#000 86%,transparent);
+  border-bottom:1px solid var(--rule2);background:var(--paper2);
+  scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.ticker::-webkit-scrollbar{display:none}
+nav.ticker a{flex:0 0 auto;font-family:var(--sans);font-size:11.5px;letter-spacing:.1em;
+  padding:10px 15px;color:var(--ink2);border-right:1px solid var(--rule);white-space:nowrap}
+nav.ticker a:first-child{padding-left:0;margin-left:22px;border-right:none}
+nav.ticker a:first-child:before{content:"—";margin-right:10px;color:var(--accent)}
+nav.ticker a:hover{background:var(--ink);color:var(--paper)}
+
+/* 按钮 */
+.btn{display:inline-block;font-family:var(--sans);font-size:11px;letter-spacing:.1em;
+  border:1px solid var(--rule2);padding:6px 12px;line-height:1.3;color:var(--ink);
+  background:transparent;white-space:nowrap}
+.btn:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.btn.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.tools{display:flex;flex-wrap:wrap;gap:7px;justify-content:flex-end;margin-top:13px}
+input.search{width:100%;font-family:var(--mono);font-size:13px;letter-spacing:.05em;
+  padding:10px 12px;border:1px solid var(--rule2);background:transparent;color:var(--ink);
+  outline:none;margin-top:12px}
+input.search:focus{border-color:var(--accent)}
+
+/* 导语 */
+.standfirst{margin:30px 0 0;padding:18px 0 20px;border-top:2px solid var(--ink);border-bottom:1px solid var(--rule2)}
+.lab{font-family:var(--sans);font-size:9.5px;letter-spacing:.28em;text-transform:uppercase;color:var(--accent)}
+.standfirst p{font-family:var(--serif);font-size:18.5px;line-height:1.85;margin:10px 0 0}
+.count{font-family:var(--mono);font-size:9.5px;letter-spacing:.18em;color:var(--ink3);
+  text-transform:uppercase;margin-top:14px}
+
+/* 栏目 */
+section.sec{margin-top:44px}
+.sec-head{display:flex;align-items:flex-end;gap:13px;border-top:3px double var(--rule2);padding-top:15px}
+.sec-idx{font-family:var(--disp);font-size:36px;line-height:.78;color:var(--accent);letter-spacing:-.02em}
+.sec-name{font-family:var(--serif);font-size:25px;font-weight:700;line-height:1.12;letter-spacing:-.01em}
+.sec-en{font-family:var(--mono);font-size:9px;letter-spacing:.26em;color:var(--ink3);
+  margin-left:auto;padding-bottom:5px}
+.sec-blurb{font-family:var(--sans);font-size:12px;color:var(--ink3);margin:7px 0 0;letter-spacing:.02em}
+
+/* 单条报道 */
+article.it{margin:0;padding:26px 0 30px;border-bottom:1px solid var(--rule)}
+section.sec article.it:first-of-type{padding-top:22px}
+article.it h3{font-family:var(--serif);font-size:21px;font-weight:700;line-height:1.42;
+  margin:0;letter-spacing:-.012em}
+article.it.major h3{font-size:26px;line-height:1.34}
+article.it h3 a:hover{color:var(--accent)}
+article.it .meta{font-family:var(--mono);font-size:9.5px;letter-spacing:.18em;color:var(--ink3);
+  margin-top:10px;text-transform:uppercase}
+article.it .lede{font-family:var(--serif);font-size:17.5px;line-height:1.85;margin:15px 0 0}
+article.it .body p{font-size:16.5px;line-height:2.02;color:var(--ink2);margin:14px 0 0}
+article.it .body h4{font-family:var(--sans);font-size:10px;font-weight:600;letter-spacing:.26em;
+  color:var(--accent);margin:26px 0 3px;text-transform:uppercase;display:flex;align-items:center;gap:8px}
+article.it .body h4:before{content:"";width:6px;height:6px;background:var(--accent);flex:0 0 auto}
+article.it.major .body p{color:var(--ink)}
+.tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:18px}
+.tags span{font-family:var(--mono);font-size:9.5px;letter-spacing:.06em;border:1px solid var(--rule);
+  padding:2px 7px;color:var(--ink3)}
+.ops{display:flex;flex-wrap:wrap;gap:7px;margin-top:13px}
+.ops button,.ops a{font-family:var(--sans);font-size:10.5px;letter-spacing:.1em;border:1px solid var(--rule);
+  padding:5px 11px;color:var(--ink3);line-height:1.45}
+.ops button:hover,.ops a:hover{border-color:var(--ink);color:var(--ink)}
+.ops button.on{border-color:var(--accent);color:var(--accent)}
+.hidden{display:none!important}
+
+/* 深度观察 */
+section.deep{margin-top:64px;border-top:3px double var(--rule2);padding-top:20px}
+section.deep .kicker{font-family:var(--sans);font-size:9.5px;letter-spacing:.28em;color:var(--accent);text-transform:uppercase}
+section.deep h2{font-family:var(--serif);font-size:28px;line-height:1.38;margin:12px 0 0;font-weight:700;letter-spacing:-.015em}
+section.deep .lead{font-family:var(--serif);font-size:18px;line-height:1.85;color:var(--ink2);margin:14px 0 0}
+section.deep h4{font-family:var(--sans);font-size:9.5px;letter-spacing:.26em;color:var(--accent);
+  text-transform:uppercase;margin:30px 0 6px;font-weight:600;display:flex;align-items:center;gap:8px}
+section.deep h4:before{content:"";width:6px;height:6px;background:var(--accent)}
+section.deep p{font-size:16.5px;line-height:2;color:var(--ink2);margin:0}
+section.deep ul{list-style:none;padding:0;margin:0}
+section.deep li{font-size:15.5px;line-height:1.85;color:var(--ink2);padding:9px 0;border-bottom:1px solid var(--rule)}
+section.deep li:last-child{border-bottom:none}
+section.deep li .w{font-family:var(--mono);font-size:9.5px;letter-spacing:.14em;color:var(--ink3);display:block;margin-bottom:1px}
+section.deep .vw{padding:11px 0;border-bottom:1px solid var(--rule)}
+section.deep .vw:last-child{border-bottom:none}
+section.deep .vw b{display:block;font-family:var(--sans);font-size:12.5px;color:var(--ink);margin-bottom:3px;letter-spacing:.02em}
+
+/* 页脚 */
+footer{margin-top:60px;border-top:3px double var(--rule2);padding:16px 0 70px;
+  font-family:var(--mono);font-size:10px;letter-spacing:.1em;color:var(--ink3);line-height:2.1}
+footer a{border-bottom:1px solid var(--rule);margin-right:18px}
+footer a:hover{color:var(--ink)}
+
+/* 归档 / 思想档案 */
+main.page{padding-top:14px}
+h1.title{font-family:var(--serif);font-size:clamp(34px,10vw,52px);font-weight:700;margin:26px 0 6px;
+  line-height:1;letter-spacing:.02em}
+p.sub{font-family:var(--sans);font-size:12.5px;color:var(--ink3);margin:0 0 18px}
+ul.archlist{list-style:none;padding:0;margin:24px 0 0;border-top:1px solid var(--rule2)}
+ul.archlist li{border-bottom:1px solid var(--rule)}
+ul.archlist a{display:flex;justify-content:space-between;align-items:baseline;gap:14px;padding:14px 0;font-size:15px;line-height:1.7}
+ul.archlist a:hover .t{color:var(--accent)}
+ul.archlist .w{font-family:var(--mono);font-size:10px;letter-spacing:.14em;color:var(--accent);flex:0 0 auto}
+ul.archlist .t{flex:1;color:var(--ink2)}
+.hit{padding:13px 0;border-bottom:1px solid var(--rule)}
+.hit b{font-size:15.5px;font-weight:700}
+.hit span{display:block;font-family:var(--mono);font-size:9.5px;letter-spacing:.14em;color:var(--ink3);margin-top:4px}
+
+@media (max-width:520px){
+  body::after{inset:7px}
+  .wrap{padding:0 18px}
+  nav.ticker a:first-child{margin-left:18px}
+  article.it h3{font-size:19.5px}
+  article.it.major h3{font-size:23px}
+  section.deep h2{font-size:24px}
+  .standfirst p{font-size:17px}
+  h1.mast-title{font-size:clamp(34px,11.4vw,52px)}
+}
+</style>
+</head>
+<body>
+<header class="mast"><div class="wrap">
+  <div class="mast-top">
+    <span class="brand"><a href="index.html">第 48 期</a></span>
+    <span class="issue">2026-W48</span>
+  </div>
+  <div class="title-block">
+    <h1 class="mast-title">Weekly Brief</h1>
+    <div class="mast-sub">每周五 · 13 篇 · 约 21 分钟</div>
+  </div>
+  <div class="dateline"><span>11月23日 – 11月29日</span></div>
+  <div class="tools">
+    <button id="sbtn" class="btn">搜索</button>
+    <button id="favfilter" class="btn">收藏</button>
+    <button id="theme" class="btn">夜间</button>
+  </div>
+  <div id="searchwrap" class="hidden"><input id="search" class="search" type="search" placeholder="搜索标题、正文、关键词"></div>
+</div></header><nav class="ticker"><div class="wrap" style="display:flex"><a href="#world">世界与秩序</a><a href="#china">中国与社会</a><a href="#economy">经济与产业</a><a href="#tech">科技与未来</a><a href="#industry">工业与设计</a><a href="#thought">思想与文明</a><a href="#nature">自然与人类</a><a href="#deep">深度观察</a></div></nav><div class="wrap"><div class="standfirst"><span class="lab">本期主线 / In this issue</span><p>本周主线是AI从模型竞赛转向落地验证：具身智能进产线、Agent跑实验、商业化账单出现；同时合资车企在华崩塌与利率市场化推进，显示旧结构正在松动。</p></div><div class="count">13 stories · 21 min</div></div><main class="wrap"><section class="sec" id="world">
+  <div class="sec-head">
+    <span class="sec-idx">01</span>
+    <h2 class="sec-name">世界与秩序</h2>
+    <span class="sec-en">WORLD</span>
+  </div>
+  <p class="sec-blurb">国际政治、外交、地缘冲突与全球治理</p>
+  <article class="it" id="i-ac08bd57b603" data-k="特朗普称中期选举前经济数据造假 特朗普在 Truth Social 上称选前公布的 GDP 数据为“假”，要求调查。 特朗普在感恩节致辞中称，联邦政府在本月中期选举前发布的经济数据是“假的”，并要求展开调查。他称，数据“迟了三周”才被修正，显示 GDP 增速为 4.3%，而非 3.4%。官方经济数据被修正是常见做法，但特朗普多次质疑不利于其“历史性繁荣”说法的数据。 这一指控没有证据支撑，且发生在共和党在中期选举中失利之后。把统计修正说成造假，会削弱公众对官方数据的信任；而这类数据是美国利率、财政与市场预期的基准。">
+  <h3>特朗普称中期选举前经济数据造假</h3>
+  <div class="meta">The Guardian · 11/27</div>
+  <p class="lede">特朗普在 Truth Social 上称选前公布的 GDP 数据为“假”，要求调查。</p>
+  <div class="body"><p>特朗普在感恩节致辞中称，联邦政府在本月中期选举前发布的经济数据是“假的”，并要求展开调查。他称，数据“迟了三周”才被修正，显示 GDP 增速为 4.3%，而非 3.4%。官方经济数据被修正是常见做法，但特朗普多次质疑不利于其“历史性繁荣”说法的数据。</p><p>这一指控没有证据支撑，且发生在共和党在中期选举中失利之后。把统计修正说成造假，会削弱公众对官方数据的信任；而这类数据是美国利率、财政与市场预期的基准。</p></div>
+  
+  <div class="ops">
+    <button data-fav="ac08bd57b603">收藏</button>
+    <button data-fb="ac08bd57b603" data-val="up">有用</button>
+    <button data-fb="ac08bd57b603" data-val="down">没用</button>
+    <a href="https://www.theguardian.com/us-news/2026/nov/27/first-thing-trump-claims-revised-economic-data-shows-pre-midterms-figures-were-fake" target="_blank" rel="noopener">原文 ↗</a>
+  </div>
+</article>
+</section><section class="sec" id="china">
+  <div class="sec-head">
+    <span class="sec-idx">02</span>
+    <h2 class="sec-name">中国与社会</h2>
+    <span class="sec-en">CHINA</span>
+  </div>
+  <p class="sec-blurb">公共政策、社会结构、人口与民生</p>
+  <article class="it" id="i-654cbb46cf64" data-k="专家建议将公立医院公益性写入法律义务 全国卫生与健康大会提出以公益性为导向深化公立医院改革，专家建议立法明确可考核义务。 武汉大学法学院教授武亦文对《法治日报》表示，应在立法层面将公益性从宣示性原则转化为可考核的法律义务。他同时指出，财政政策性补偿、医疗服务价格动态调整、编制动态调整和薪酬制度尚未稳固，部分医院仍面临收支结余紧缩和债务压力。这意味着公益性导向正从政策表述进入法律约束，但配套机制仍是落地难点。">
+  <h3>专家建议将公立医院公益性写入法律义务</h3>
+  <div class="meta">中新网·健康 · 11/27</div>
+  <p class="lede">全国卫生与健康大会提出以公益性为导向深化公立医院改革，专家建议立法明确可考核义务。</p>
+  <div class="body"><p>武汉大学法学院教授武亦文对《法治日报》表示，应在立法层面将公益性从宣示性原则转化为可考核的法律义务。他同时指出，财政政策性补偿、医疗服务价格动态调整、编制动态调整和薪酬制度尚未稳固，部分医院仍面临收支结余紧缩和债务压力。这意味着公益性导向正从政策表述进入法律约束，但配套机制仍是落地难点。</p></div>
+  
+  <div class="ops">
+    <button data-fav="654cbb46cf64">收藏</button>
+    <button data-fb="654cbb46cf64" data-val="up">有用</button>
+    <button data-fb="654cbb46cf64" data-val="down">没用</button>
+    <a href="https://www.chinanews.com.cn/jk/2026/11-27/10738789.shtml" target="_blank" rel="noopener">原文 ↗</a>
+  </div>
+</article>
+</section><section class="sec" id="economy">
+  <div class="sec-head">
+    <span class="sec-idx">03</span>
+    <h2 class="sec-name">经济与产业</h2>
+    <span class="sec-en">ECONOMY</span>
+  </div>
+  <p class="sec-blurb">宏观、金融、产业链与企业竞争</p>
+  <article class="it major" id="i-51683cafba58" data-k="创业板50指数单日涨12.33%，创历史第三大涨幅 2026年11月27日，A股放量上涨，创业板50指数大涨12.33%，创单日历史第三高涨幅。 当日全市场成交额重返2万亿元上方，较前一交易日放量近7000亿元。创业板50ETF华安（159949）全天成交量达46.52亿份，创2025年9月以来新高。行情核心催化来自午间发布的国务院常务会议内容，会议要求“加力发挥‘国家队’稳市作用，进一步优化中央汇金公司的类‘平准基金’功能，提供充足流动性保障”，并部署推动上市公司加大分红回购、完善中长期资金入市支持政策。这是国常会一个月内第二次提及资本市场，相关表述篇幅为近年罕见。 2026年A股上下半场呈现极致割裂，定价逻辑由估值驱动转入基本面验证。德邦证券分析称，市场完成“估值消化、盈利接棒”。此前，政策层面已多次释放稳市场信号，但本次国常会专题研究资本市场改革，且明确提及“国家队”稳市和中央汇金“类平准基金”功能，被市场解读为政策托底信号明确升级。 此次行情直接推升了创业板50指数及相关ETF的流动性和关注度，创业板50ETF华安是跟踪该指数规模最大、流动性最好的标的。指数成分中“易中天”含量超28%，电池、光伏等新能源方向合计超35%，高景气CPO与低估值新能源构成主要权重。对投资者而言，政策信号强化了市场对流动性支持和制度改革的预期，但行情持续性仍需基本面验证。 本次事件凸显政策托底与市场定价逻辑的互动。国常会罕见大篇幅提及资本市场，并明确中央汇金“类平准基金”功能，意味着稳市机制进一步制度化。同时，德邦证券指出2027年A股支撑来自盈利端真实兑现与资金端稳定增量，结构性机会多于全面估值扩张，反映市场正从政策驱动向盈利驱动过渡。 关注后续中央汇金具体操作及中长期资金入市政策落地情况；观察创业板50指数成分股盈利兑现与成交额持续性。">
+  <h3>创业板50指数单日涨12.33%，创历史第三大涨幅</h3>
+  <div class="meta">界面新闻 · 11/27</div>
+  <p class="lede">2026年11月27日，A股放量上涨，创业板50指数大涨12.33%，创单日历史第三高涨幅。</p>
+  <div class="body"><h4>发生了什么</h4><p>当日全市场成交额重返2万亿元上方，较前一交易日放量近7000亿元。创业板50ETF华安（159949）全天成交量达46.52亿份，创2025年9月以来新高。行情核心催化来自午间发布的国务院常务会议内容，会议要求“加力发挥‘国家队’稳市作用，进一步优化中央汇金公司的类‘平准基金’功能，提供充足流动性保障”，并部署推动上市公司加大分红回购、完善中长期资金入市支持政策。这是国常会一个月内第二次提及资本市场，相关表述篇幅为近年罕见。</p><h4>背景</h4><p>2026年A股上下半场呈现极致割裂，定价逻辑由估值驱动转入基本面验证。德邦证券分析称，市场完成“估值消化、盈利接棒”。此前，政策层面已多次释放稳市场信号，但本次国常会专题研究资本市场改革，且明确提及“国家队”稳市和中央汇金“类平准基金”功能，被市场解读为政策托底信号明确升级。</p><h4>为什么值得关注</h4><p>此次行情直接推升了创业板50指数及相关ETF的流动性和关注度，创业板50ETF华安是跟踪该指数规模最大、流动性最好的标的。指数成分中“易中天”含量超28%，电池、光伏等新能源方向合计超35%，高景气CPO与低估值新能源构成主要权重。对投资者而言，政策信号强化了市场对流动性支持和制度改革的预期，但行情持续性仍需基本面验证。</p><h4>更深一层</h4><p>本次事件凸显政策托底与市场定价逻辑的互动。国常会罕见大篇幅提及资本市场，并明确中央汇金“类平准基金”功能，意味着稳市机制进一步制度化。同时，德邦证券指出2027年A股支撑来自盈利端真实兑现与资金端稳定增量，结构性机会多于全面估值扩张，反映市场正从政策驱动向盈利驱动过渡。</p><h4>接下来看什么</h4><p>关注后续中央汇金具体操作及中长期资金入市政策落地情况；观察创业板50指数成分股盈利兑现与成交额持续性。</p></div>
+  
+  <div class="ops">
+    <button data-fav="51683cafba58">收藏</button>
+    <button data-fb="51683cafba58" data-val="up">有用</button>
+    <button data-fb="51683cafba58" data-val="down">没用</button>
+    <a href="https://www.jiemian.com/article/15385221.html" target="_blank" rel="noopener">原文 ↗</a>
+  </div>
+</article><article class="it major" id="i-29e70070f671" data-k="央行下调大额存单认购起点，个人降至10万元 中国央行11月27日发布《大额存单管理办法》，个人认购起点由20万元降至10万元，机构由1000万元降至500万元。 办法对市场反映集中的条款作出调整，认购起点金额下调一半。央行数据显示，截至2025年末，具备大额存单发行资格的金融机构达1536家，余额31.7万亿元，占人民币存款余额的10.8%。办法还拓宽转让渠道，明确第三方平台和银行自有渠道均可开展大额存单的转让、提前支取和赎回。该办法自2027年3月21日起施行，原《大额存单管理暂行办法》同时废止。 大额存单因起存金额高、由银行限量发行、可转让，流动性优于定期存款，成为金融机构流动性管理和民众财富管理的重要渠道。但市场出现定价未反映流动性优势、部分银行“饥饿营销”引发舆情、转让市场活跃度偏低等问题，央行因此系统规范。 门槛下调有利于扩大产品覆盖面，增加民众稳健资产配置选项，拓宽财产性收入渠道；对银行而言，合格投资人范围扩大，有助于拓展长期稳定负债来源，增强信贷投放可持续性；投资人增多也为二级转让市场培育提供更充裕的交易基础。转让渠道拓宽后，储户“买了难变现”的顾虑有望缓解。 此举反映监管在利率市场化背景下对存款产品结构的主动调整。通过降低门槛和拓宽转让渠道，央行试图提升大额存单的流动性和普惠性，同时抑制银行“饥饿营销”等不规范行为，推动存款市场从价格竞争转向服务与流动性管理竞争。 观察2027年3月办法施行后大额存单发行量、转让市场活跃度及银行负债成本变化。">
+  <h3>央行下调大额存单认购起点，个人降至10万元</h3>
+  <div class="meta">中新网·财经 · 11/27</div>
+  <p class="lede">中国央行11月27日发布《大额存单管理办法》，个人认购起点由20万元降至10万元，机构由1000万元降至500万元。</p>
+  <div class="body"><h4>发生了什么</h4><p>办法对市场反映集中的条款作出调整，认购起点金额下调一半。央行数据显示，截至2025年末，具备大额存单发行资格的金融机构达1536家，余额31.7万亿元，占人民币存款余额的10.8%。办法还拓宽转让渠道，明确第三方平台和银行自有渠道均可开展大额存单的转让、提前支取和赎回。该办法自2027年3月21日起施行，原《大额存单管理暂行办法》同时废止。</p><h4>背景</h4><p>大额存单因起存金额高、由银行限量发行、可转让，流动性优于定期存款，成为金融机构流动性管理和民众财富管理的重要渠道。但市场出现定价未反映流动性优势、部分银行“饥饿营销”引发舆情、转让市场活跃度偏低等问题，央行因此系统规范。</p><h4>为什么值得关注</h4><p>门槛下调有利于扩大产品覆盖面，增加民众稳健资产配置选项，拓宽财产性收入渠道；对银行而言，合格投资人范围扩大，有助于拓展长期稳定负债来源，增强信贷投放可持续性；投资人增多也为二级转让市场培育提供更充裕的交易基础。转让渠道拓宽后，储户“买了难变现”的顾虑有望缓解。</p><h4>更深一层</h4><p>此举反映监管在利率市场化背景下对存款产品结构的主动调整。通过降低门槛和拓宽转让渠道，央行试图提升大额存单的流动性和普惠性，同时抑制银行“饥饿营销”等不规范行为，推动存款市场从价格竞争转向服务与流动性管理竞争。</p><h4>接下来看什么</h4><p>观察2027年3月办法施行后大额存单发行量、转让市场活跃度及银行负债成本变化。</p></div>
+  
+  <div class="ops">
+    <button data-fav="29e70070f671">收藏</button>
+    <button data-fb="29e70070f671" data-val="up">有用</button>
+    <button data-fb="29e70070f671" data-val="down">没用</button>
+    <a href="https://www.chinanews.com.cn/cj/2026/11-27/10739059.shtml" target="_blank" rel="noopener">原文 ↗</a>
+  </div>
+</article><article class="it" id="i-3e7f76164157" data-k="中国拟2035年建成聚变供热示范堆 Z箍缩聚变裂变混合堆供热示范堆工程倡议分两阶段实施，2035年建成示范堆。 该示范堆除验证全套工程能力外，还可兼顾城市供热、工农业用热、材料辐照、造氚及医用同位素生产等商用需求。该技术路线由中国科学家自主提出，据会上介绍已实现物理与技术闭环，若按计划推进，有望成为全球首个核聚变能源工程供热示范堆先导堆型。">
+  <h3>中国拟2035年建成聚变供热示范堆</h3>
+  <div class="meta">中新网·滚动 等 2 家 · 11/27</div>
+  <p class="lede">Z箍缩聚变裂变混合堆供热示范堆工程倡议分两阶段实施，2035年建成示范堆。</p>
+  <div class="body"><p>该示范堆除验证全套工程能力外，还可兼顾城市供热、工农业用热、材料辐照、造氚及医用同位素生产等商用需求。该技术路线由中国科学家自主提出，据会上介绍已实现物理与技术闭环，若按计划推进，有望成为全球首个核聚变能源工程供热示范堆先导堆型。</p></div>
+  
+  <div class="ops">
+    <button data-fav="3e7f76164157">收藏</button>
+    <button data-fb="3e7f76164157" data-val="up">有用</button>
+    <button data-fb="3e7f76164157" data-val="down">没用</button>
+    <a href="https://www.chinanews.com.cn/cj/2026/11-27/10739040.shtml" target="_blank" rel="noopener">原文 ↗</a>
+  </div>
+</article>
+</section><section class="sec" id="tech">
+  <div class="sec-head">
+    <span class="sec-idx">04</span>
+    <h2 class="sec-name">科技与未来</h2>
+    <span class="sec-en">TECH</span>
+  </div>
+  <p class="sec-blurb">AI、半导体、航天与前沿科学</p>
+  <article class="it major" id="i-44a871db658d" data-k="蚂蚁灵波开源两款空间记忆机器人基模 蚂蚁灵波发布两款带空间记忆的原生基模，机器人可在端侧运行并边行进边修正地图。 两款模型为 LingBot-Map 2.0 与 LingBot-Navi，均把空间记忆直接放进机器人通用大脑，即蚂蚁所称的「具身原生」。Map 2.0 把纠偏放进模型推理过程：低 12 层复用已算特征，高 12 层用双向注意力重算跨帧关系，修正后的几何上下文写回模型缓存。团队在数公里级 VBR 数据集 7 条万帧长轨迹上，处理到保留关键帧的 75% 时触发一次纠偏，已处理部分平均绝对轨迹误差从 13.57 米降到 6.63 米，剩余四分之一从 23.58 米降到 14.87 米。VBR 上误差从 1.0 的 31.12 米降到 2.0 在线模式 17.01 米，纠偏后 4.72 米。帝国理工学院教授 Andrew Davison 评价「Looks impressive」。 此前机器人移动作业多依赖先建图、再设点位，换地点或目标就要重做前期准备。近两年趋势转向单目 RGB 摄像头流式建图，今年 4 月开源的 LingBot-Map 1.0 已能边走边画一小段地图。难点在于段与段衔接：初始位姿估偏，后续画面沿用错误参照，误差累积。以 CLoSeR 为代表的方案靠地点检索找重访位置，再做位姿图优化校正轨迹，但不修改模型内部空间记忆，机器人后续仍按偏差记忆判断。 对机器人行业，这意味着巡检、厂房、园区等固定场景的部署成本可能下降，机器人不必每次从头建图，同一地点可长期复用。对做具身智能的公司，把记忆写进模型权重而非外挂模块，是架构路线的选择。目前尚不确定两款模型的实际硬件门槛、端侧运行速度与开源许可证细节，材料未披露。 这条新闻的关键不在误差数字，而在纠偏发生在模型内部。外部回环方案只改输出轨迹，模型记忆不动，后续帧仍读旧记忆；Map 2.0 把修正后的几何上下文写回缓存，等于让模型自己「记住改过」。这反映具身智能的竞争正从感知能力转向记忆机制——谁能让人工地图像人一样越走越熟，谁就更容易把机器人留在同一场景长期干活。 可观察两点：一是开源后社区在真实园区、地下停车场等场景的复现误差数据；二是 LingBot-Navi 的完整评测结果，材料只讲到第二个任务的开头，跨任务调用空间记忆的实际成功率尚未公布。">
+  <h3>蚂蚁灵波开源两款空间记忆机器人基模</h3>
+  <div class="meta">量子位 · 11/27</div>
+  <p class="lede">蚂蚁灵波发布两款带空间记忆的原生基模，机器人可在端侧运行并边行进边修正地图。</p>
+  <div class="body"><h4>发生了什么</h4><p>两款模型为 LingBot-Map 2.0 与 LingBot-Navi，均把空间记忆直接放进机器人通用大脑，即蚂蚁所称的「具身原生」。Map 2.0 把纠偏放进模型推理过程：低 12 层复用已算特征，高 12 层用双向注意力重算跨帧关系，修正后的几何上下文写回模型缓存。团队在数公里级 VBR 数据集 7 条万帧长轨迹上，处理到保留关键帧的 75% 时触发一次纠偏，已处理部分平均绝对轨迹误差从 13.57 米降到 6.63 米，剩余四分之一从 23.58 米降到 14.87 米。VBR 上误差从 1.0 的 31.12 米降到 2.0 在线模式 17.01 米，纠偏后 4.72 米。帝国理工学院教授 Andrew Davison 评价「Looks impressive」。</p><h4>背景</h4><p>此前机器人移动作业多依赖先建图、再设点位，换地点或目标就要重做前期准备。近两年趋势转向单目 RGB 摄像头流式建图，今年 4 月开源的 LingBot-Map 1.0 已能边走边画一小段地图。难点在于段与段衔接：初始位姿估偏，后续画面沿用错误参照，误差累积。以 CLoSeR 为代表的方案靠地点检索找重访位置，再做位姿图优化校正轨迹，但不修改模型内部空间记忆，机器人后续仍按偏差记忆判断。</p><h4>为什么值得关注</h4><p>对机器人行业，这意味着巡检、厂房、园区等固定场景的部署成本可能下降，机器人不必每次从头建图，同一地点可长期复用。对做具身智能的公司，把记忆写进模型权重而非外挂模块，是架构路线的选择。目前尚不确定两款模型的实际硬件门槛、端侧运行速度与开源许可证细节，材料未披露。</p><h4>更深一层</h4><p>这条新闻的关键不在误差数字，而在纠偏发生在模型内部。外部回环方案只改输出轨迹，模型记忆不动，后续帧仍读旧记忆；Map 2.0 把修正后的几何上下文写回缓存，等于让模型自己「记住改过」。这反映具身智能的竞争正从感知能力转向记忆机制——谁能让人工地图像人一样越走越熟，谁就更容易把机器人留在同一场景长期干活。</p><h4>接下来看什么</h4><p>可观察两点：一是开源后社区在真实园区、地下停车场等场景的复现误差数据；二是 LingBot-Navi 的完整评测结果，材料只讲到第二个任务的开头，跨任务调用空间记忆的实际成功率尚未公布。</p></div>
+  
+  <div class="ops">
+    <button data-fav="44a871db658d">收藏</button>
+    <button data-fb="44a871db658d" data-val="up">有用</button>
+    <button data-fb="44a871db658d" data-val="down">没用</button>
+    <a href="https://www.qbitai.com/2026/11/513227.html" target="_blank" rel="noopener">原文 ↗</a>
+  </div>
+</article><article class="it" id="i-cd0cf05e9f0c" data-k="Anthropic 上市破发，CEO 否认主张 AI 统治人类 Anthropic 上市不到一周股价跌破发行价，CEO Dario Amodei 深夜发文否认主张把人类自由意志交给 AI。 11 月 25 日，Axios 报道称 Anthropic 与 OpenAI 员工担忧内部模型迭代过快、发布或继续训练更强大系统可能不安全，并援引 Amodei 此前关于 AI 可主导科研项目、在生命与安全任务中替代人类的言论。数小时后 Amodei 在 X 发长文回应，称这种理解荒谬，并区分 AI 独立写代码、研发药物与由 AI 决定社会如何运转。他同时批评同业 CEO 高喊人类掌握控制权、产品却在推动大量工作自动化。 此事发生在公司股价破发、开发者质疑 Claude 使用额度与商业化策略、七位联合创始人按发行安排出售股份的背景下。创始人的公开表态能否平息争议尚不可知，但它显示头部 AI 公司在安全叙事与商业压力之间的张力正被公开检视。">
+  <h3>Anthropic 上市破发，CEO 否认主张 AI 统治人类</h3>
+  <div class="meta">InfoQ · 11/28</div>
+  <p class="lede">Anthropic 上市不到一周股价跌破发行价，CEO Dario Amodei 深夜发文否认主张把人类自由意志交给 AI。</p>
+  <div class="body"><p>11 月 25 日，Axios 报道称 Anthropic 与 OpenAI 员工担忧内部模型迭代过快、发布或继续训练更强大系统可能不安全，并援引 Amodei 此前关于 AI 可主导科研项目、在生命与安全任务中替代人类的言论。数小时后 Amodei 在 X 发长文回应，称这种理解荒谬，并区分 AI 独立写代码、研发药物与由 AI 决定社会如何运转。他同时批评同业 CEO 高喊人类掌握控制权、产品却在推动大量工作自动化。</p><p>此事发生在公司股价破发、开发者质疑 Claude 使用额度与商业化策略、七位联合创始人按发行安排出售股份的背景下。创始人的公开表态能否平息争议尚不可知，但它显示头部 AI 公司在安全叙事与商业压力之间的张力正被公开检视。</p></div>
+  
+  <div class="ops">
+    <button data-fav="cd0cf05e9f0c">收藏</button>
+    <button data-fb="cd0cf05e9f0c" data-val="up">有用</button>
+    <button data-fb="cd0cf05e9f0c" data-val="down">没用</button>
+    <a href="https://www.infoq.cn/article/FDR8k5bNu9eWklHh9NmI?utm_source=rss&amp;utm_medium=article" target="_blank" rel="noopener">原文 ↗</a>
+  </div>
+</article><article class="it" id="i-462e344e0f4f" data-k="美政府施压 Intel 交出 10% 股权 据联邦诉讼中的内部记录，美国商务部要求 Intel 接受政府入股 10%，并称拒绝将有后果。 2025 年 8 月，商务部律师 David Shapiro 对 Intel 首席财务官表示，不要以为这是一场谈判，总统预计周五宣布按这些条件达成协议；他承认董事会可以不接受，但拒绝的后果无法预测。数日后董事会同意。特朗普随后称美国未付对价即拥有 Intel 10% 股份，价值约 110 亿美元。报道还提到，特朗普称说服 Nvidia 董事会重新聘用 CEO 黄仁勋，并称 15 个月前曾干预另一家芯片公司的领导层决定。 一名前商务部官员对 WIRED 表示，考核标准正从创造就业、提升美国竞争力或市场份额转向其他目标。若诉讼中的记录属实，这意味着美国政府对半导体企业的介入已从补贴与出口管制延伸到股权与人事。">
+  <h3>美政府施压 Intel 交出 10% 股权</h3>
+  <div class="meta">Ars Technica · 11/27</div>
+  <p class="lede">据联邦诉讼中的内部记录，美国商务部要求 Intel 接受政府入股 10%，并称拒绝将有后果。</p>
+  <div class="body"><p>2025 年 8 月，商务部律师 David Shapiro 对 Intel 首席财务官表示，不要以为这是一场谈判，总统预计周五宣布按这些条件达成协议；他承认董事会可以不接受，但拒绝的后果无法预测。数日后董事会同意。特朗普随后称美国未付对价即拥有 Intel 10% 股份，价值约 110 亿美元。报道还提到，特朗普称说服 Nvidia 董事会重新聘用 CEO 黄仁勋，并称 15 个月前曾干预另一家芯片公司的领导层决定。</p><p>一名前商务部官员对 WIRED 表示，考核标准正从创造就业、提升美国竞争力或市场份额转向其他目标。若诉讼中的记录属实，这意味着美国政府对半导体企业的介入已从补贴与出口管制延伸到股权与人事。</p></div>
+  
+  <div class="ops">
+    <button data-fav="462e344e0f4f">收藏</button>
+    <button data-fb="462e344e0f4f" data-val="up">有用</button>
+    <button data-fb="462e344e0f4f" data-val="down">没用</button>
+    <a href="https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/" target="_blank" rel="noopener">原文 ↗</a>
+  </div>
+</article>
+</section><section class="sec" id="industry">
+  <div class="sec-head">
+    <span class="sec-idx">05</span>
+    <h2 class="sec-name">工业与设计</h2>
+    <span class="sec-en">INDUSTRY</span>
+  </div>
+  <p class="sec-blurb">汽车、制造、工程与工业设计</p>
+  <article class="it major" id="i-6ab46b4b19c9" data-k="日产拟将中国产插混车返销日本 日产计划自2027财年下半年起，将在华合资企业生产的两款插混车型引入日本销售。 据澎湃新闻援引《日经亚洲》报道，这两款车是NV200厢式车和Terrano SUV，均由日产与东风汽车集团合资的郑州日产生产。若落地，这将是日产首次把中国合资公司生产的整车“反向进口”回日本。日产目前在日本本土既不生产也不销售插混车型。同期数据显示，日产10月在华销量22,295辆，同比下降67.1%；产量23,692辆，同比下降63.8%。日产已将2026年在华销量预期从58万辆下调至37万至40万辆。 日产此前提出将中国打造为出口基地，利用中国较高的产品开发效率和生产能力供应海外市场。首席执行官伊凡·埃斯皮诺萨本月表示，目标是把中国生产车辆的出口目的地扩展至约70个国家和地区、达到20万辆规模。本田此前已在日本销售奥德赛MPV等中国生产车型，为这条路径提供了先例。 对日产而言，从中国进口既能盘活在华闲置产能，也能填补本土插混产品线的空白。对日本市场，这意味着中国合资工厂的角色从“服务本地”转向“供应母国”。对中方合资伙伴东风来说，出口订单可能成为产能利用率的新来源。这一安排也折射出日系车企在华份额收缩后的全球产能再配置。 这条消息的核心不是一款车的流向，而是跨国车企在华资产定位的变化：当本地销量不足以支撑产能，中国工厂从成本中心转为出口节点。其可行性依赖中国供应链的成本与开发速度，而非品牌溢价。反向进口同时意味着日系车企在本土市场的产品定义权部分让渡给中国合资体系，这是产业分工的一次实质性调整。 观察2027财年下半年节点前，日产是否正式公布车型规格与日本售价；以及郑州日产出口量能否支撑其产能利用率回升。">
+  <h3>日产拟将中国产插混车返销日本</h3>
+  <div class="meta">界面新闻 · 11/27</div>
+  <p class="lede">日产计划自2027财年下半年起，将在华合资企业生产的两款插混车型引入日本销售。</p>
+  <div class="body"><h4>发生了什么</h4><p>据澎湃新闻援引《日经亚洲》报道，这两款车是NV200厢式车和Terrano SUV，均由日产与东风汽车集团合资的郑州日产生产。若落地，这将是日产首次把中国合资公司生产的整车“反向进口”回日本。日产目前在日本本土既不生产也不销售插混车型。同期数据显示，日产10月在华销量22,295辆，同比下降67.1%；产量23,692辆，同比下降63.8%。日产已将2026年在华销量预期从58万辆下调至37万至40万辆。</p><h4>背景</h4><p>日产此前提出将中国打造为出口基地，利用中国较高的产品开发效率和生产能力供应海外市场。首席执行官伊凡·埃斯皮诺萨本月表示，目标是把中国生产车辆的出口目的地扩展至约70个国家和地区、达到20万辆规模。本田此前已在日本销售奥德赛MPV等中国生产车型，为这条路径提供了先例。</p><h4>为什么值得关注</h4><p>对日产而言，从中国进口既能盘活在华闲置产能，也能填补本土插混产品线的空白。对日本市场，这意味着中国合资工厂的角色从“服务本地”转向“供应母国”。对中方合资伙伴东风来说，出口订单可能成为产能利用率的新来源。这一安排也折射出日系车企在华份额收缩后的全球产能再配置。</p><h4>更深一层</h4><p>这条消息的核心不是一款车的流向，而是跨国车企在华资产定位的变化：当本地销量不足以支撑产能，中国工厂从成本中心转为出口节点。其可行性依赖中国供应链的成本与开发速度，而非品牌溢价。反向进口同时意味着日系车企在本土市场的产品定义权部分让渡给中国合资体系，这是产业分工的一次实质性调整。</p><h4>接下来看什么</h4><p>观察2027财年下半年节点前，日产是否正式公布车型规格与日本售价；以及郑州日产出口量能否支撑其产能利用率回升。</p></div>
+  
+  <div class="ops">
+    <button data-fav="6ab46b4b19c9">收藏</button>
+    <button data-fb="6ab46b4b19c9" data-val="up">有用</button>
+    <button data-fb="6ab46b4b19c9" data-val="down">没用</button>
+    <a href="https://www.jiemian.com/article/15385288.html" target="_blank" rel="noopener">原文 ↗</a>
+  </div>
+</article><article class="it major" id="i-21886d2dced8" data-k="沃尔沃在比利时工厂试用人形机器人 沃尔沃汽车在比利时根特工厂部署首批人形机器人，与产线工人协同作业。 这批机器人是Hexagon机器人部门制造的Aeon，根特是沃尔沃首个试用工厂。首个任务是向两个夹具中放置部件，精度需达到人类培训师认可的水平。机器人高5英尺5英寸、重132磅，靠轮子移动，速度约每秒7英尺10英寸，可搬运22磅。沃尔沃采用模仿学习，即机器人通过观看任务演示来复制动作。首席制造官Magnus Nilsson称，人形设计使其能融入现有产线，与团队和既有自动化设备并存。 固定机械臂数十年来承担汽车产线上重复、稳定的工作，在这方面仍优于任何带腿或轮子的设备。但它们无法在为人设计的共享空间中移动，也难以适应每个班次都在变化的任务。Aeon正是为填补这一空白而设计，配备摄像头和传感器以识别环境并精细操作部件。 对汽车制造业，这标志着自动化从“固定工位”向“可移动工位”延伸，直接影响产线布局和工人岗位构成。沃尔沃称目标是让机器人承担体力要求最高的工作、改善员工 ergonomics（人机工学，即工作姿势与身体负荷的适配）。对机器人行业，汽车工厂提供了可验证的落地场景，但当前任务范围仍很窄。 沃尔沃选择“先窄后宽”的路径：只在一个夹具任务验证后再扩展至多部件搬运和厂内移动。这揭示人形机器人的瓶颈不在形态，而在任务泛化能力——固定机械臂胜在稳定，人形胜在适应为人建造的空间。模仿学习降低了编程门槛，但也意味着每项新任务仍需人类示范，短期内难以完全替代柔性劳动力。 观察根特工厂首个夹具任务何时通过验收，以及沃尔沃是否按计划扩展至多部件搬运与厂内自动系统交互。">
+  <h3>沃尔沃在比利时工厂试用人形机器人</h3>
+  <div class="meta">Motor1 · 11/27</div>
+  <p class="lede">沃尔沃汽车在比利时根特工厂部署首批人形机器人，与产线工人协同作业。</p>
+  <div class="body"><h4>发生了什么</h4><p>这批机器人是Hexagon机器人部门制造的Aeon，根特是沃尔沃首个试用工厂。首个任务是向两个夹具中放置部件，精度需达到人类培训师认可的水平。机器人高5英尺5英寸、重132磅，靠轮子移动，速度约每秒7英尺10英寸，可搬运22磅。沃尔沃采用模仿学习，即机器人通过观看任务演示来复制动作。首席制造官Magnus Nilsson称，人形设计使其能融入现有产线，与团队和既有自动化设备并存。</p><h4>背景</h4><p>固定机械臂数十年来承担汽车产线上重复、稳定的工作，在这方面仍优于任何带腿或轮子的设备。但它们无法在为人设计的共享空间中移动，也难以适应每个班次都在变化的任务。Aeon正是为填补这一空白而设计，配备摄像头和传感器以识别环境并精细操作部件。</p><h4>为什么值得关注</h4><p>对汽车制造业，这标志着自动化从“固定工位”向“可移动工位”延伸，直接影响产线布局和工人岗位构成。沃尔沃称目标是让机器人承担体力要求最高的工作、改善员工 ergonomics（人机工学，即工作姿势与身体负荷的适配）。对机器人行业，汽车工厂提供了可验证的落地场景，但当前任务范围仍很窄。</p><h4>更深一层</h4><p>沃尔沃选择“先窄后宽”的路径：只在一个夹具任务验证后再扩展至多部件搬运和厂内移动。这揭示人形机器人的瓶颈不在形态，而在任务泛化能力——固定机械臂胜在稳定，人形胜在适应为人建造的空间。模仿学习降低了编程门槛，但也意味着每项新任务仍需人类示范，短期内难以完全替代柔性劳动力。</p><h4>接下来看什么</h4><p>观察根特工厂首个夹具任务何时通过验收，以及沃尔沃是否按计划扩展至多部件搬运与厂内自动系统交互。</p></div>
+  
+  <div class="ops">
+    <button data-fav="21886d2dced8">收藏</button>
+    <button data-fb="21886d2dced8" data-val="up">有用</button>
+    <button data-fb="21886d2dced8" data-val="down">没用</button>
+    <a href="https://www.motor1.com/news/816994/volvo-humanoid-robots-ghent-factory/" target="_blank" rel="noopener">原文 ↗</a>
+  </div>
+</article>
+</section><section class="sec" id="thought">
+  <div class="sec-head">
+    <span class="sec-idx">06</span>
+    <h2 class="sec-name">思想与文明</h2>
+    <span class="sec-en">THOUGHT</span>
+  </div>
+  <p class="sec-blurb">哲学、历史、文化与观念之争</p>
+  <article class="it" id="i-50965b191457" data-k="心智模型忽略大脑代谢 哲学家与科学家构建的心智模型众多，却几乎都未纳入大脑代谢这一维度。 Aeon刊文指出，现有心智模型包括把人脑比作计算机、强调符号与“思想语言”、从神经元物理基础出发等路径。文章认为这些模型未必互相冲突，例如巴德利与希奇的工作记忆模型，可与拉奥、巴拉德、弗里斯顿的预测加工模型互补。但几乎所有模型都只描述心智计算什么、神经元如何传递信号，未涉及大脑获取能量、维持稳态与清除废物的代谢工作。 作者警告，忽略代谢会让模型脱离现实约束。文章称代谢涵盖能量使用、维护、调节与废物清除，既然心智与大脑相关，代谢就应进入思考如何运作的模型；文中提到大脑代谢上颇为特殊，耗能远高于人体其他部分，约占2%（原文此处截断）。">
+  <h3>心智模型忽略大脑代谢</h3>
+  <div class="meta">Aeon · 11/27</div>
+  <p class="lede">哲学家与科学家构建的心智模型众多，却几乎都未纳入大脑代谢这一维度。</p>
+  <div class="body"><p>Aeon刊文指出，现有心智模型包括把人脑比作计算机、强调符号与“思想语言”、从神经元物理基础出发等路径。文章认为这些模型未必互相冲突，例如巴德利与希奇的工作记忆模型，可与拉奥、巴拉德、弗里斯顿的预测加工模型互补。但几乎所有模型都只描述心智计算什么、神经元如何传递信号，未涉及大脑获取能量、维持稳态与清除废物的代谢工作。</p><p>作者警告，忽略代谢会让模型脱离现实约束。文章称代谢涵盖能量使用、维护、调节与废物清除，既然心智与大脑相关，代谢就应进入思考如何运作的模型；文中提到大脑代谢上颇为特殊，耗能远高于人体其他部分，约占2%（原文此处截断）。</p></div>
+  
+  <div class="ops">
+    <button data-fav="50965b191457">收藏</button>
+    <button data-fb="50965b191457" data-val="up">有用</button>
+    <button data-fb="50965b191457" data-val="down">没用</button>
+    <a href="https://aeon.co/essays/all-our-models-of-how-the-mind-functions-are-missing-something" target="_blank" rel="noopener">原文 ↗</a>
+  </div>
+</article><article class="it" id="i-63f0f01add80" data-k="韩国学校采购金属探测器防AI作弊 韩国教育部要求校内考试前后检查金属探测器，各地学校加紧采购致供不应求。 一家线上商家公告现货售罄，预计下月初补货，目前只接受预订。这意味着AI硬件进入考场后，监管手段正从规则约束转向入场环节的物理筛查，并已传导至上游设备供应链。">
+  <h3>韩国学校采购金属探测器防AI作弊</h3>
+  <div class="meta">界面新闻 · 11/27</div>
+  <p class="lede">韩国教育部要求校内考试前后检查金属探测器，各地学校加紧采购致供不应求。</p>
+  <div class="body"><p>一家线上商家公告现货售罄，预计下月初补货，目前只接受预订。这意味着AI硬件进入考场后，监管手段正从规则约束转向入场环节的物理筛查，并已传导至上游设备供应链。</p></div>
+  
+  <div class="ops">
+    <button data-fav="63f0f01add80">收藏</button>
+    <button data-fb="63f0f01add80" data-val="up">有用</button>
+    <button data-fb="63f0f01add80" data-val="down">没用</button>
+    <a href="https://www.jiemian.com/article/15385271.html" target="_blank" rel="noopener">原文 ↗</a>
+  </div>
+</article>
+</section><section class="sec" id="nature">
+  <div class="sec-head">
+    <span class="sec-idx">07</span>
+    <h2 class="sec-name">自然与人类</h2>
+    <span class="sec-en">NATURE</span>
+  </div>
+  <p class="sec-blurb">气候、生态、医学与重大文化事件</p>
+  <article class="it" id="i-4a002f91f3b8" data-k="AI解析三阴性乳腺癌边界生态 复旦大学附属肿瘤医院团队用AI与空间多组学解析三阴性乳腺癌浸润边界，成果发表于《科学》。 研究纳入465例三阴性乳腺癌患者，解析超过500万个细胞的空间信息，鉴定出肿瘤主导型、免疫浸润型、免疫-基质型、肿瘤-脂肪型和肿瘤-基质型五种边界生态系统。团队称，这是首次系统构建该病的浸润边界生态系统研究框架，打通边界识别、复发风险预测到潜在治疗靶点发现的链条。 不同边界类型对应不同复发风险：免疫浸润型预后较好，肿瘤-脂肪型和肿瘤-基质型提示高复发风险。这意味着临床上可据此提前识别高危人群，并为针对边界环境的新型治疗策略提供依据；目前研究仍处临床前阶段。">
+  <h3>AI解析三阴性乳腺癌边界生态</h3>
+  <div class="meta">中新网·健康 · 11/27</div>
+  <p class="lede">复旦大学附属肿瘤医院团队用AI与空间多组学解析三阴性乳腺癌浸润边界，成果发表于《科学》。</p>
+  <div class="body"><p>研究纳入465例三阴性乳腺癌患者，解析超过500万个细胞的空间信息，鉴定出肿瘤主导型、免疫浸润型、免疫-基质型、肿瘤-脂肪型和肿瘤-基质型五种边界生态系统。团队称，这是首次系统构建该病的浸润边界生态系统研究框架，打通边界识别、复发风险预测到潜在治疗靶点发现的链条。</p><p>不同边界类型对应不同复发风险：免疫浸润型预后较好，肿瘤-脂肪型和肿瘤-基质型提示高复发风险。这意味着临床上可据此提前识别高危人群，并为针对边界环境的新型治疗策略提供依据；目前研究仍处临床前阶段。</p></div>
+  
+  <div class="ops">
+    <button data-fav="4a002f91f3b8">收藏</button>
+    <button data-fb="4a002f91f3b8" data-val="up">有用</button>
+    <button data-fb="4a002f91f3b8" data-val="down">没用</button>
+    <a href="https://www.chinanews.com.cn/jk/2026/11-27/10738568.shtml" target="_blank" rel="noopener">原文 ↗</a>
+  </div>
+</article>
+</section><section class="deep" id="deep">
+  <div class="kicker">本周深度观察</div>
+  <h2>AI硬件进考场，金属探测器能守住什么？</h2>
+  <p class="lead">韩国学校采购金属探测器防AI作弊，看似荒诞，却暴露了一个更深的困境：当AI硬件变得不可见、不可禁，考试作为能力认证工具的公信力正被侵蚀。这不仅是技术问题，更是教育评价体系如何重构的拷问。</p>
+  <h4>背景</h4><p>AI硬件（如智能眼镜、微型耳机）的普及让考场作弊手段升级，传统信号屏蔽和视觉检查失效。韩国教育部要求考试前后用金属探测器检查，导致设备供不应求。这背后是教育评价对“公平”的刚性需求与AI技术“无孔不入”之间的冲突。金属探测器只能探测金属，而AI硬件可能由塑料或陶瓷制成，且未来可能植入体内。更深层的问题是：考试假设“独立完成”是能力的体现，但AI辅助下的表现是否仍代表个人能力？如果无法禁止，教育体系是否该重新定义评价标准，比如转向过程性评价或开卷模式？</p><h4>时间线</h4><ul><li><span class="w">2023年</span>ChatGPT引发教育界对AI作弊的广泛担忧，多国学校禁用。</li><li><span class="w">2024年</span>智能眼镜等可穿戴AI设备兴起，考场监管难度加大。</li><li><span class="w">2025年</span>韩国教育部试点金属探测器检查，部分学校开始采购。</li><li><span class="w">2026年11月</span>韩国学校金属探测器供不应求，商家只接受预订。</li></ul><h4>核心矛盾</h4><ul><li><span class="w">教育公平 vs 技术自由</span>禁止AI硬件维护公平，但限制学生接触新技术。</li><li><span class="w">监管成本 vs 考试效率</span>金属探测器增加考务负担，且无法覆盖所有作弊手段。</li><li><span class="w">能力认证 vs 工具依赖</span>AI辅助下的高分是否代表真实能力？雇主和高校如何信任？</li><li><span class="w">隐私权 vs 安全检查</span>金属探测器可能侵犯学生隐私，引发法律争议。</li></ul><h4>不同立场</h4><div><div class="vw"><b>严格禁止派</b>考试必须保证公平，AI硬件作弊破坏公平，应全面禁止并加强检测，甚至立法惩罚。</div><div class="vw"><b>技术适应派</b>禁止不如疏导，应改革考试形式，允许使用AI工具，重点考察批判性思维和问题解决能力。</div><div class="vw"><b>评价多元派</b>单一考试已无法衡量能力，应转向过程性评价、项目制学习，降低对标准化考试的依赖。</div></div><h4>延伸阅读</h4><ul><li><b>《考试心理学》</b>　罗伯特·斯滕伯格　理解考试作为评价工具的局限与心理机制。</li><li><b>《人工智能时代的教育》</b>　安东尼·塞尔登　探讨AI对教育评价体系的冲击与重构。</li><li><b>《作弊的文化》</b>　戴维·卡勒汉　分析作弊现象的社会根源与应对策略。</li></ul>
+</section><div id="noresult" class="hidden" style="margin:40px 0;color:var(--ink3);font-size:14px">没有匹配的内容。</div></main><footer><div class="wrap">
+  13 篇，全部由 AI 依据本周公开报道撰写；数字与事实以其链接的原文为准。<br>
+  11月27日 生成 · 处理 612 篇报道 · 48k tokens<br>
+  <a href="../archive.html">往期</a><a href="../thinking.html">思想档案</a>
+</div></footer>
+<script>window.WB_ISSUE="2026-W48";</script>
+<script>
+(function(){
+  var D=document.documentElement;
+  try{var t=localStorage.getItem('wb-theme');
+    if(t) D.setAttribute('data-theme',t);
+    else if(window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches) D.setAttribute('data-theme','dark');
+  }catch(e){}
+  var tb=document.getElementById('theme');
+  if(tb) tb.addEventListener('click',function(){
+    var n = D.getAttribute('data-theme')==='dark'?'light':'dark';
+    D.setAttribute('data-theme',n);
+    try{localStorage.setItem('wb-theme',n);}catch(e){}
+  });
+
+  function ls(k,d){try{return JSON.parse(localStorage.getItem(k))||d}catch(e){return d}}
+  function save(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+  var favs=ls('wb-fav',[]), likes=ls('wb-like',{});
+  function sync(){
+    document.querySelectorAll('[data-fav]').forEach(function(b){
+      b.classList.toggle('on', favs.indexOf(b.dataset.fav)>=0);
+    });
+    document.querySelectorAll('[data-fb]').forEach(function(b){
+      b.classList.toggle('on', likes[b.dataset.fb]===b.dataset.val);
+    });
+  }
+  document.addEventListener('click',function(e){
+    var f=e.target.closest('[data-fav]');
+    if(f){ var k=f.dataset.fav, i=favs.indexOf(k);
+      if(i>=0) favs.splice(i,1); else favs.push(k);
+      save('wb-fav',favs); sync(); return; }
+    var b=e.target.closest('[data-fb]');
+    if(b){ var k2=b.dataset.fb; likes[k2] = likes[k2]===b.dataset.val ? '' : b.dataset.val;
+      save('wb-like',likes); sync(); return; }
+  });
+  sync();
+
+  var sb=document.getElementById('sbtn'), sw=document.getElementById('searchwrap'), si=document.getElementById('search');
+  if(sb) sb.addEventListener('click',function(){
+    sw.classList.toggle('hidden'); if(!sw.classList.contains('hidden')) si.focus();
+  });
+  if(si) si.addEventListener('input',function(){
+    var v=si.value.trim().toLowerCase(), any=false;
+    document.querySelectorAll('article.it').forEach(function(a){
+      var hit = !v || (a.dataset.k||'').toLowerCase().indexOf(v)>=0;
+      a.classList.toggle('hidden', v && !hit); if(hit) any=true;
+    });
+    document.querySelectorAll('section.sec').forEach(function(s){
+      var vis=s.querySelectorAll('article.it:not(.hidden)').length;
+      s.classList.toggle('hidden', !!v && vis===0);
+    });
+    var nr=document.getElementById('noresult'); if(nr) nr.classList.toggle('hidden', any || !v);
+  });
+
+  var fb=document.getElementById('favfilter');
+  if(fb) fb.addEventListener('click',function(){
+    var on=document.body.classList.toggle('fav-only');
+    document.querySelectorAll('article.it').forEach(function(a){
+      a.classList.toggle('hidden', on && favs.indexOf(a.id.slice(2))<0);
+    });
+    document.querySelectorAll('section.sec').forEach(function(s){
+      s.classList.toggle('hidden', on && s.querySelectorAll('article.it:not(.hidden)').length===0);
+    });
+    fb.classList.toggle('on',on);
+  });
+})();
+</script>
+</body>
+</html>
