@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>WEEKLY BRIEF · 2026-W49</title>
+<meta name="description" content="黄仁勋在听证会上被质疑可信度，与奥迪在华利润骤降、美零售商放弃减塑承诺，指向同一件事：跨国企业过去靠叙事和承诺换来的信任正在被重新定价。而基础教育年限的讨论与极低轨道发动机的竞赛，则提醒我们，各国都在为更长的周期下注。">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#efe7d5">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%2317120c'/><text x='50' y='70' font-size='54' text-anchor='middle' fill='%23fff' font-family='serif'>W</text></svg>">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --paper:#efe7d5; --paper2:#e7dcc4; --ink:#17120c; --ink2:#463c31; --ink3:#8b7f6d;
+  --rule:rgba(23,18,12,.16); --rule2:rgba(23,18,12,.52); --accent:#a63325;
+  --serif:"Songti SC","Noto Serif SC",ui-serif,Georgia,"Times New Roman",serif;
+  --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Segoe UI",Roboto,sans-serif;
+  --disp:"HelveticaNeue-CondensedBold","Helvetica Neue Condensed Bold","Arial Narrow","PingFang SC",Impact,sans-serif;
+  --mono:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace;
+  --w:680px;
+}
+html[data-theme="dark"]{
+  --paper:#141110; --paper2:#1d1916; --ink:#efe6d3; --ink2:#bdb2a0; --ink3:#7f7567;
+  --rule:rgba(239,230,211,.17); --rule2:rgba(239,230,211,.46); --accent:#dc6d56;
+}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--serif);
+  font-size:16.5px;line-height:1.95;-webkit-font-smoothing:antialiased;
+  background-image:radial-gradient(rgba(23,18,12,.05) .6px,transparent .7px);
+  background-size:4px 4px}
+html[data-theme="dark"] body{background-image:radial-gradient(rgba(255,255,255,.035) .6px,transparent .7px)}
+body::after{content:"";position:fixed;inset:11px;border:1px solid var(--rule);pointer-events:none;z-index:80}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;font-size:inherit;cursor:pointer;background:none;border:none;color:inherit}
+::selection{background:var(--accent);color:var(--paper)}
+.wrap{max-width:var(--w);margin:0 auto;padding:0 22px}
+
+/* 刊头 */
+header.mast{padding-top:20px}
+.mast-top{display:flex;justify-content:space-between;align-items:baseline;gap:12px;
+  padding-bottom:9px;border-bottom:1px solid var(--rule2)}
+.brand{font-family:var(--disp);font-size:13px;letter-spacing:.16em;text-transform:uppercase}
+.brand:before{content:"";display:inline-block;width:7px;height:7px;background:var(--accent);margin-right:9px;vertical-align:1px}
+.issue{font-family:var(--mono);font-size:9.5px;letter-spacing:.2em;color:var(--ink3);text-transform:uppercase}
+.title-block{text-align:center;padding:24px 0 6px}
+h1.mast-title{font-family:var(--disp);font-weight:700;margin:0;line-height:.88;
+  font-size:clamp(38px,12.5vw,62px);letter-spacing:-.015em;text-transform:uppercase}
+.mast-sub{font-family:var(--mono);font-size:9.5px;letter-spacing:.34em;color:var(--ink3);
+  text-transform:uppercase;margin-top:14px}
+.dateline{display:flex;align-items:center;gap:12px;margin-top:14px;
+  font-family:var(--mono);font-size:10px;letter-spacing:.2em;color:var(--ink2)}
+.dateline:before,.dateline:after{content:"";flex:1;height:1px;background:var(--rule2)}
+
+/* 索引条 */
+nav.ticker{display:flex;overflow-x:auto;margin-top:18px;border-top:1px solid var(--rule2);
+  -webkit-mask-image:linear-gradient(90deg,#000 86%,transparent);mask-image:linear-gradient(90deg,#000 86%,transparent);
+  border-bottom:1px solid var(--rule2);background:var(--paper2);
+  scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.ticker::-webkit-scrollbar{display:none}
+nav.ticker a{flex:0 0 auto;font-family:var(--sans);font-size:11.5px;letter-spacing:.1em;
+  padding:10px 15px;color:var(--ink2);border-right:1px solid var(--rule);white-space:nowrap}
+nav.ticker a:first-child{padding-left:0;margin-left:22px;border-right:none}
+nav.ticker a:first-child:before{content:"—";margin-right:10px;color:var(--accent)}
+nav.ticker a:hover{background:var(--ink);color:var(--paper)}
+
+/* 按钮 */
+.btn{display:inline-block;font-family:var(--sans);font-size:11px;letter-spacing:.1em;
+  border:1px solid var(--rule2);padding:6px 12px;line-height:1.3;color:var(--ink);
+  background:transparent;white-space:nowrap}
+.btn:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.btn.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.tools{display:flex;flex-wrap:wrap;gap:7px;justify-content:flex-end;margin-top:13px}
+input.search{width:100%;font-family:var(--mono);font-size:13px;letter-spacing:.05em;
+  padding:10px 12px;border:1px solid var(--rule2);background:transparent;color:var(--ink);
+  outline:none;margin-top:12px}
+input.search:focus{border-color:var(--accent)}
+
+/* 导语 */
+.standfirst{margin:30px 0 0;padding:18px 0 20px;border-top:2px solid var(--ink);border-bottom:1px solid var(--rule2)}
+.lab{font-family:var(--sans);font-size:9.5px;letter-spacing:.28em;text-transform:uppercase;color:var(--accent)}
+.standfirst p{font-family:var(--serif);font-size:18.5px;line-height:1.85;margin:10px 0 0}
+.count{font-family:var(--mono);font-size:9.5px;letter-spacing:.18em;color:var(--ink3);
+  text-transform:uppercase;margin-top:14px}
+
+/* 栏目 */
+section.sec{margin-top:44px}
+.sec-head{display:flex;align-items:flex-end;gap:13px;border-top:3px double var(--rule2);padding-top:15px}
+.sec-idx{font-family:var(--disp);font-size:36px;line-height:.78;color:var(--accent);letter-spacing:-.02em}
+.sec-name{font-family:var(--serif);font-size:25px;font-weight:700;line-height:1.12;letter-spacing:-.01em}
+.sec-en{font-family:var(--mono);font-size:9px;letter-spacing:.26em;color:var(--ink3);
+  margin-left:auto;padding-bottom:5px}
+.sec-blurb{font-family:var(--sans);font-size:12px;color:var(--ink3);margin:7px 0 0;letter-spacing:.02em}
+
+/* 单条报道 */
+article.it{margin:0;padding:26px 0 30px;border-bottom:1px solid var(--rule)}
+section.sec article.it:first-of-type{padding-top:22px}
+article.it h3{font-family:var(--serif);font-size:21px;font-weight:700;line-height:1.42;
+  margin:0;letter-spacing:-.012em}
+article.it.major h3{font-size:26px;line-height:1.34}
+article.it h3 a:hover{color:var(--accent)}
+article.it .meta{font-family:var(--mono);font-size:9.5px;letter-spacing:.18em;color:var(--ink3);
+  margin-top:10px;text-transform:uppercase}
+article.it .lede{font-family:var(--serif);font-size:17.5px;line-height:1.85;margin:15px 0 0}
+article.it .body p{font-size:16.5px;line-height:2.02;color:var(--ink2);margin:14px 0 0}
+article.it .body h4{font-family:var(--sans);font-size:10px;font-weight:600;letter-spacing:.26em;
+  color:var(--accent);margin:26px 0 3px;text-transform:uppercase;display:flex;align-items:center;gap:8px}
+article.it .body h4:before{content:"";width:6px;height:6px;background:var(--accent);flex:0 0 auto}
+article.it.major .body p{color:var(--ink)}
+.tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:18px}
+.tags span{font-family:var(--mono);font-size:9.5px;letter-spacing:.06em;border:1px solid var(--rule);
+  padding:2px 7px;color:var(--ink3)}
+.ops{display:flex;flex-wrap:wrap;gap:7px;margin-top:13px}
+.ops button,.ops a{font-family:var(--sans);font-size:10.5px;letter-spacing:.1em;border:1px solid var(--rule);
+  padding:5px 11px;color:var(--ink3);line-height:1.45}
+.ops button:hover,.ops a:hover{border-color:var(--ink);color:var(--ink)}
+.ops button.on{border-color:var(--accent);color:var(--accent)}
+.hidden{display:none!important}
+
+/* 深度观察 */
+section.deep{margin-top:64px;border-top:3px double var(--rule2);padding-top:20px}
+section.deep .kicker{font-family:var(--sans);font-size:9.5px;letter-spacing:.28em;color:var(--accent);text-transform:uppercase}
+section.deep h2{font-family:var(--serif);font-size:28px;line-height:1.38;margin:12px 0 0;font-weight:700;letter-spacing:-.015em}
+section.deep .lead{font-family:var(--serif);font-size:18px;line-height:1.85;color:var(--ink2);margin:14px 0 0}
+section.deep h4{font-family:var(--sans);font-size:9.5px;letter-spacing:.26em;color:var(--accent);
+  text-transform:uppercase;margin:30px 0 6px;font-weight:600;display:flex;align-items:center;gap:8px}
+section.deep h4:before{content:"";width:6px;height:6px;background:var(--accent)}
+section.deep p{font-size:16.5px;line-height:2;color:var(--ink2);margin:0}
+section.deep ul{list-style:none;padding:0;margin:0}
+section.deep li{font-size:15.5px;line-height:1.85;color:var(--ink2);padding:9px 0;border-bottom:1px solid var(--rule)}
+section.deep li:last-child{border-bottom:none}
+section.deep li .w{font-family:var(--mono);font-size:9.5px;letter-spacing:.14em;color:var(--ink3);display:block;margin-bottom:1px}
+section.deep .vw{padding:11px 0;border-bottom:1px solid var(--rule)}
+section.deep .vw:last-child{border-bottom:none}
+section.deep .vw b{display:block;font-family:var(--sans);font-size:12.5px;color:var(--ink);margin-bottom:3px;letter-spacing:.02em}
+
+/* 页脚 */
+footer{margin-top:60px;border-top:3px double var(--rule2);padding:16px 0 70px;
+  font-family:var(--mono);font-size:10px;letter-spacing:.1em;color:var(--ink3);line-height:2.1}
+footer a{border-bottom:1px solid var(--rule);margin-right:18px}
+footer a:hover{color:var(--ink)}
+
+/* 归档 / 思想档案 */
+main.page{padding-top:14px}
+h1.title{font-family:var(--serif);font-size:clamp(34px,10vw,52px);font-weight:700;margin:26px 0 6px;
+  line-height:1;letter-spacing:.02em}
+p.sub{font-family:var(--sans);font-size:12.5px;color:var(--ink3);margin:0 0 18px}
+ul.archlist{list-style:none;padding:0;margin:24px 0 0;border-top:1px solid var(--rule2)}
+ul.archlist li{border-bottom:1px solid var(--rule)}
+ul.archlist a{display:flex;justify-content:space-between;align-items:baseline;gap:14px;padding:14px 0;font-size:15px;line-height:1.7}
+ul.archlist a:hover .t{color:var(--accent)}
+ul.archlist .w{font-family:var(--mono);font-size:10px;letter-spacing:.14em;color:var(--accent);flex:0 0 auto}
+ul.archlist .t{flex:1;color:var(--ink2)}
+.hit{padding:13px 0;border-bottom:1px solid var(--rule)}
+.hit b{font-size:15.5px;font-weight:700}
+.hit span{display:block;font-family:var(--mono);font-size:9.5px;letter-spacing:.14em;color:var(--ink3);margin-top:4px}
+
+@media (max-width:520px){
+  body::after{inset:7px}
+  .wrap{padding:0 18px}
+  nav.ticker a:first-child{margin-left:18px}
+  article.it h3{font-size:19.5px}
+  article.it.major h3{font-size:23px}
+  section.deep h2{font-size:24px}
+  .standfirst p{font-size:17px}
+  h1.mast-title{font-size:clamp(34px,11.4vw,52px)}
+}
+</style>
+</head>
+<body>
+<header class="mast"><div class="wrap">
+  <div class="mast-top">
+    <span class="brand"><a href="index.html">第 49 期</a></span>
+    <span class="issue">2026-W49</span>
+  </div>
+  <div class="title-block">
+    <h1 class="mast-title">Weekly Brief</h1>
+    <div class="mast-sub">每周五 · 11 篇 · 约 18 分钟</div>
+  </div>
+  <div class="dateline"><span>11月30日 – 12月6日</span></div>
+  <div class="tools">
+    <button id="sbtn" class="btn">搜索</button>
+    <button id="favfilter" class="btn">收藏</button>
+    <button id="theme" class="btn">夜间</button>
+  </div>
+  <div id="searchwrap" class="hidden"><input id="search" class="search" type="search" placeholder="搜索标题、正文、关键词"></div>
+</div></header><nav class="ticker"><div class="wrap" style="display:flex"><a href="#world">世界与秩序</a><a href="#china">中国与社会</a><a href="#economy">经济与产业</a><a href="#tech">科技与未来</a><a href="#industry">工业与设计</a><a href="#nature">自然与人类</a><a href="#deep">深度观察</a></div></nav><div class="wrap"><div class="standfirst"><span class="lab">本期主线 / In this issue</span><p>本周三条线索交汇：美国就业数据转负与加拿大放弃减排目标，说明政治周期正在重写经济与气候承诺；黄仁勋听证会与超低轨发动机竞赛，则显示技术竞争已被国家安全逻辑全面接管。</p></div><div class="count">11 stories · 18 min</div></div><main class="wrap"><section class="sec" id="world">
+  <div class="sec-head">
+    <span class="sec-idx">01</span>
+    <h2 class="sec-name">世界与秩序</h2>
+    <span class="sec-en">WORLD</span>
+  </div>
+  <p class="sec-blurb">国际政治、外交、地缘冲突与全球治理</p>
+  <article class="it major" id="i-8f4ae86da728" data-k="英伟达CEO黄仁勋在参议院听证会上被指缺乏可信度 英伟达首席执行官黄仁勋在参议院银行委员会听证会上被警告“有必要进一步调查”，他承认未向公司董事会披露与中国女商人爱丽丝·黄（Alice Huang）的婚外情，并承认公司高性能人工智能芯片被走私到中国。 听证会于周四举行，民主党和共和党议员共同质询黄仁勋。内布拉斯加州共和党参议员皮特·里基茨表示：“黄先生，我得告诉你：你在这里没有可信度。你说的每一个字我都不信。有必要进一步调查。”黄仁勋在回应《纽约时报》最初报道其与据称是间谍的爱丽丝·黄（与黄仁勋无亲属关系）的关系“不寻常或出乎意料”时称：“我没有分享我与爱丽丝发生性关系的事。”他多次否认故意不当行为，或知晓英伟达芯片被转运至中国违反出口管制。委员会主席、共和党参议员蒂姆·斯科特在开场时表示：“在国家安全上玩忽职守不是选项。我不在乎你多有钱，或者你或其他人认为你多么不可或缺。”民主党参议员伊丽莎白·沃伦指责黄仁勋在婚外情和芯片流向中国的问题上撒谎，并暗示特朗普政府对此视而不见。 黄仁勋此前因被报道与一名据称是中国间谍的女性有婚外情以及两名公司员工有婚外情而辞职，但上周被恢复职位。这一事件发生在一个非凡的月份里，黄仁勋的辞职和复职引发了对英伟达公司治理和国家安全的担忧。英伟达是全球领先的人工智能芯片制造商，其芯片被用于军事和商业领域。美国对中国实施严格的芯片出口管制，以防止中国获得先进技术。黄仁勋的复职和听证会凸显了美国政界对科技公司领导层与国家安全的关注。 此次听证会反映了美国国会两党对英伟达及其领导层的严重不信任，可能影响英伟达与美国政府的关系，进而影响其出口许可和业务运营。芯片走私问题涉及美国对华技术管制，若进一步调查证实英伟达存在过失，可能导致更严格的监管或处罚。此外，黄仁勋的个人信誉危机可能波及公司股价和投资者信心。对全球人工智能芯片供应链而言，此事可能加剧地缘政治紧张，影响中美科技竞争格局。 此事揭示了美国科技巨头在国家安全与商业利益之间的脆弱平衡。英伟达作为人工智能芯片的主导者，其产品具有战略价值，使得公司领导人的个人行为与公司治理被置于国家安全框架下审视。听证会中两党一致质疑黄仁勋的可信度，表明在涉及中国的问题上，美国政治精英已形成跨党派共识，即对科技公司向中国技术转移保持高度警惕。同时，黄仁勋复职背后可能存在的政治干预（沃伦暗示特朗普政府视而不见）引发了对制度制衡的担忧，即商业利益是否影响了执法和监管的独立性。 参议院银行委员会是否会正式启动进一步调查，以及调查范围是否包括英伟达芯片走私的具体路径和责任人。此外，英伟达董事会是否会对黄仁勋的披露问题采取行动，以及美国商务部是否会对英伟达的出口合规性进行审查，值得关注。">
+  <h3>英伟达CEO黄仁勋在参议院听证会上被指缺乏可信度</h3>
+  <div class="meta">The Guardian · 12/04</div>
+  <p class="lede">英伟达首席执行官黄仁勋在参议院银行委员会听证会上被警告“有必要进一步调查”，他承认未向公司董事会披露与中国女商人爱丽丝·黄（Alice Huang）的婚外情，并承认公司高性能人工智能芯片被走私到中国。</p>
+  <div class="body"><h4>发生了什么</h4><p>听证会于周四举行，民主党和共和党议员共同质询黄仁勋。内布拉斯加州共和党参议员皮特·里基茨表示：“黄先生，我得告诉你：你在这里没有可信度。你说的每一个字我都不信。有必要进一步调查。”黄仁勋在回应《纽约时报》最初报道其与据称是间谍的爱丽丝·黄（与黄仁勋无亲属关系）的关系“不寻常或出乎意料”时称：“我没有分享我与爱丽丝发生性关系的事。”他多次否认故意不当行为，或知晓英伟达芯片被转运至中国违反出口管制。委员会主席、共和党参议员蒂姆·斯科特在开场时表示：“在国家安全上玩忽职守不是选项。我不在乎你多有钱，或者你或其他人认为你多么不可或缺。”民主党参议员伊丽莎白·沃伦指责黄仁勋在婚外情和芯片流向中国的问题上撒谎，并暗示特朗普政府对此视而不见。</p><h4>背景</h4><p>黄仁勋此前因被报道与一名据称是中国间谍的女性有婚外情以及两名公司员工有婚外情而辞职，但上周被恢复职位。这一事件发生在一个非凡的月份里，黄仁勋的辞职和复职引发了对英伟达公司治理和国家安全的担忧。英伟达是全球领先的人工智能芯片制造商，其芯片被用于军事和商业领域。美国对中国实施严格的芯片出口管制，以防止中国获得先进技术。黄仁勋的复职和听证会凸显了美国政界对科技公司领导层与国家安全的关注。</p><h4>为什么值得关注</h4><p>此次听证会反映了美国国会两党对英伟达及其领导层的严重不信任，可能影响英伟达与美国政府的关系，进而影响其出口许可和业务运营。芯片走私问题涉及美国对华技术管制，若进一步调查证实英伟达存在过失，可能导致更严格的监管或处罚。此外，黄仁勋的个人信誉危机可能波及公司股价和投资者信心。对全球人工智能芯片供应链而言，此事可能加剧地缘政治紧张，影响中美科技竞争格局。</p><h4>更深一层</h4><p>此事揭示了美国科技巨头在国家安全与商业利益之间的脆弱平衡。英伟达作为人工智能芯片的主导者，其产品具有战略价值，使得公司领导人的个人行为与公司治理被置于国家安全框架下审视。听证会中两党一致质疑黄仁勋的可信度，表明在涉及中国的问题上，美国政治精英已形成跨党派共识，即对科技公司向中国技术转移保持高度警惕。同时，黄仁勋复职背后可能存在的政治干预（沃伦暗示特朗普政府视而不见）引发了对制度制衡的担忧，即商业利益是否影响了执法和监管的独立性。</p><h4>接下来看什么</h4><p>参议院银行委员会是否会正式启动进一步调查，以及调查范围是否包括英伟达芯片走私的具体路径和责任人。此外，英伟达董事会是否会对黄仁勋的披露问题采取行动，以及美国商务部是否会对英伟达的出口合规性进行审查，值得关注。</p></div>
+  
+  <div class="ops">
+    <button data-fav="8f4ae86da728">收藏</button>
+    <button data-fb="8f4ae86da728" data-val="up">有用</button>
+    <button data-fb="8f4ae86da728" data-val="down">没用</button>
+    <a href="https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates" target="_blank" rel="noopener">原文 ↗</a>
+  </div>
+</article><article class="it major" id="i-a29e51161d9b" data-k="卡尼放弃加拿大2030年减排目标，众议院通过基础设施快速审批法案 加拿大总理马克·卡尼表示加拿大将无法实现2030年减排目标，同时众议院通过了他标志性的基础设施快速审批法案。 卡尼周四表示，加拿大预计到2030年将比2005年水平减排约25%，远低于前总理贾斯廷·特鲁多设定的40-45%目标。他说2015年的确定性“早已不复存在”，并称“我们不会通过禁止燃油车或在加拿大企业和家庭遭受全球冲击时提高成本来实现目标”。几小时后，众议院以169票对153票按党派线通过了《建设加拿大强大法案》，该法案将允许渥太华在指定区域预先批准一些项目，如管道等能源和基础设施项目。卡尼表示，环境保护和协商原住民的义务将继续保留。但第一民族大会已对此提出批评。卡尼曾担任英格兰银行行长和联合国气候特使，并在2021年表示碳价格需要大幅提高以限制全球变暖。但自去年成为总理以来，他取消了特鲁多的一些气候政策，包括对家庭征收的碳税。 特鲁多政府于2015年上台后推出了气候计划，包括碳税和燃油车禁令等政策，目标是到2030年减排40-45%。卡尼在2021年还呼吁提高碳价，但成为总理后政策转向，强调投资而非监管。此次放弃2030年目标并推动快速审批法案，是卡尼政府将经济投资和能源开发置于优先位置的体现。该法案在众议院按党派线通过，表明政治分歧明显。第一民族大会的批评涉及原住民协商和环境保护的担忧。 加拿大放弃2030年减排目标可能影响全球气候行动的信心，尤其是在《巴黎协定》框架下。作为主要石油生产国，加拿大的政策转向可能鼓励其他资源型国家弱化气候承诺。快速审批法案旨在加速能源和基础设施项目，可能促进管道建设，从而增加化石能源出口，这与全球减排趋势相悖。对加拿大国内而言，原住民权利和环境保护可能面临压力，第一民族大会的反对预示法律和社会冲突。此外，卡尼的政策转向可能影响加拿大在国际气候谈判中的信誉。 此事揭示了气候政策在政治压力和经济现实下的妥协。卡尼从气候倡导者转变为务实主义者，反映了许多发达国家在能源安全、生活成本压力和全球冲击下，将经济增长和能源独立置于减排目标之上。快速审批法案以立法形式削弱环境审查程序，体现了“投资优先于监管”的政策逻辑，这可能成为资源开发与气候行动冲突的典型案例。同时，原住民协商义务与项目快速审批之间的张力，凸显了制度设计在平衡发展与权利保护时的困难。 该法案在参议院的审议进展，以及第一民族大会是否采取法律行动挑战法案或具体项目。此外，加拿大政府将如何具体实施2030年减排25%的路径，以及是否会在2025年联合国气候峰会（COP30）前更新国家自主贡献目标，值得关注。">
+  <h3>卡尼放弃加拿大2030年减排目标，众议院通过基础设施快速审批法案</h3>
+  <div class="meta">The Guardian 等 2 家 · 12/04</div>
+  <p class="lede">加拿大总理马克·卡尼表示加拿大将无法实现2030年减排目标，同时众议院通过了他标志性的基础设施快速审批法案。</p>
+  <div class="body"><h4>发生了什么</h4><p>卡尼周四表示，加拿大预计到2030年将比2005年水平减排约25%，远低于前总理贾斯廷·特鲁多设定的40-45%目标。他说2015年的确定性“早已不复存在”，并称“我们不会通过禁止燃油车或在加拿大企业和家庭遭受全球冲击时提高成本来实现目标”。几小时后，众议院以169票对153票按党派线通过了《建设加拿大强大法案》，该法案将允许渥太华在指定区域预先批准一些项目，如管道等能源和基础设施项目。卡尼表示，环境保护和协商原住民的义务将继续保留。但第一民族大会已对此提出批评。卡尼曾担任英格兰银行行长和联合国气候特使，并在2021年表示碳价格需要大幅提高以限制全球变暖。但自去年成为总理以来，他取消了特鲁多的一些气候政策，包括对家庭征收的碳税。</p><h4>背景</h4><p>特鲁多政府于2015年上台后推出了气候计划，包括碳税和燃油车禁令等政策，目标是到2030年减排40-45%。卡尼在2021年还呼吁提高碳价，但成为总理后政策转向，强调投资而非监管。此次放弃2030年目标并推动快速审批法案，是卡尼政府将经济投资和能源开发置于优先位置的体现。该法案在众议院按党派线通过，表明政治分歧明显。第一民族大会的批评涉及原住民协商和环境保护的担忧。</p><h4>为什么值得关注</h4><p>加拿大放弃2030年减排目标可能影响全球气候行动的信心，尤其是在《巴黎协定》框架下。作为主要石油生产国，加拿大的政策转向可能鼓励其他资源型国家弱化气候承诺。快速审批法案旨在加速能源和基础设施项目，可能促进管道建设，从而增加化石能源出口，这与全球减排趋势相悖。对加拿大国内而言，原住民权利和环境保护可能面临压力，第一民族大会的反对预示法律和社会冲突。此外，卡尼的政策转向可能影响加拿大在国际气候谈判中的信誉。</p><h4>更深一层</h4><p>此事揭示了气候政策在政治压力和经济现实下的妥协。卡尼从气候倡导者转变为务实主义者，反映了许多发达国家在能源安全、生活成本压力和全球冲击下，将经济增长和能源独立置于减排目标之上。快速审批法案以立法形式削弱环境审查程序，体现了“投资优先于监管”的政策逻辑，这可能成为资源开发与气候行动冲突的典型案例。同时，原住民协商义务与项目快速审批之间的张力，凸显了制度设计在平衡发展与权利保护时的困难。</p><h4>接下来看什么</h4><p>该法案在参议院的审议进展，以及第一民族大会是否采取法律行动挑战法案或具体项目。此外，加拿大政府将如何具体实施2030年减排25%的路径，以及是否会在2025年联合国气候峰会（COP30）前更新国家自主贡献目标，值得关注。</p></div>
+  
+  <div class="ops">
+    <button data-fav="a29e51161d9b">收藏</button>
+    <button data-fb="a29e51161d9b" data-val="up">有用</button>
+    <button data-fb="a29e51161d9b" data-val="down">没用</button>
+    <a href="https://www.theguardian.com/world/2026/dec/04/canada-2030-emissions-target-ditched-mark-carney-canadian-politics" target="_blank" rel="noopener">原文 ↗</a>
+  </div>
+</article><article class="it" id="i-6e32614b494a" data-k="联合国确认今年厄尔尼诺为有记录以来最强 联合国气象机构宣布，今年厄尔尼诺为有记录以来最强，热带太平洋部分海域水温创新高。 世界气象组织称，过去数月热带太平洋中部和东部大片海域平均海面温度较长期均值高出逾摄氏3度，12月和明年1月升幅可能接近摄氏4度，高于1982年、1997年和2015年几次强厄尔尼诺。秘书长绍罗对BBC表示，这完全超出以往纪录范围。厄尔尼诺已加剧秘鲁洪灾、中美洲干旱和印尼山林火灾。 在长期全球暖化背景下，厄尔尼诺的额外热量把全球气温推至新高。BBC分析哥白尼数据发现，11月全球平均气温较工业化前高约摄氏2.05度，是首次有单月突破2度；此前纪录为2023年12月的1.78度。科学家指出，长期暖化幅度仍约为摄氏1.4度，单月破2度不等于各国违背气候承诺，但太平洋水温达峰后全球气温通常还会再升，2027年可能更高。">
+  <h3>联合国确认今年厄尔尼诺为有记录以来最强</h3>
+  <div class="meta">BBC 中文 · 12/04</div>
+  <p class="lede">联合国气象机构宣布，今年厄尔尼诺为有记录以来最强，热带太平洋部分海域水温创新高。</p>
+  <div class="body"><p>世界气象组织称，过去数月热带太平洋中部和东部大片海域平均海面温度较长期均值高出逾摄氏3度，12月和明年1月升幅可能接近摄氏4度，高于1982年、1997年和2015年几次强厄尔尼诺。秘书长绍罗对BBC表示，这完全超出以往纪录范围。厄尔尼诺已加剧秘鲁洪灾、中美洲干旱和印尼山林火灾。</p><p>在长期全球暖化背景下，厄尔尼诺的额外热量把全球气温推至新高。BBC分析哥白尼数据发现，11月全球平均气温较工业化前高约摄氏2.05度，是首次有单月突破2度；此前纪录为2023年12月的1.78度。科学家指出，长期暖化幅度仍约为摄氏1.4度，单月破2度不等于各国违背气候承诺，但太平洋水温达峰后全球气温通常还会再升，2027年可能更高。</p></div>
+  
+  <div class="ops">
+    <button data-fav="6e32614b494a">收藏</button>
+    <button data-fb="6e32614b494a" data-val="up">有用</button>
+    <button data-fb="6e32614b494a" data-val="down">没用</button>
+    <a href="https://www.bbc.com/zhongwen/articles/crwy48g1ng9no/trad?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">原文 ↗</a>
+  </div>
+</article>
+</section><section class="sec" id="china">
+  <div class="sec-head">
+    <span class="sec-idx">02</span>
+    <h2 class="sec-name">中国与社会</h2>
+    <span class="sec-en">CHINA</span>
+  </div>
+  <p class="sec-blurb">公共政策、社会结构、人口与民生</p>
+  <article class="it major" id="i-63c4ff117063" data-k="中办国办发布基础教育意见 探索延长义务教育年限 中共中央办公厅、国务院办公厅2日发布《关于深入推进基础教育高质量发展的意见》，提出探索延长义务教育年限，并系统部署17项重点任务。 这是新中国成立以来首个以党中央、国务院名义对基础教育改革发展作出的系统性制度安排。文件立足2035年建成教育强国，围绕立德树人、资源配置、发展优势、教师队伍、良好生态五方面提出17项任务。目标包括：到2030年九年义务教育优质均衡水平显著提升，免费教育范围稳步扩大，普通高中学位供给持续增加；到2035年基础教育普及水平和质量稳居世界前列。文件还提出全面实行中小学生每天一节体育课、综合体育活动时间不低于2小时，提高体育、艺术、劳动等课程比重。 过去基础教育均衡发展主要聚焦九年义务教育，学前教育与高中阶段未完全纳入。2029年全国高中阶段将迎来入学高峰，成为基础教育承压最大的学段。多地已先行探索增加高中学位、减少考试科目、推行指标到校与均衡派位等多元录取模式，如山东威海建立“一区一案、均衡生源、划片招生”办法。此次意见将均衡发展延伸至高中阶段，并首次以党中央、国务院名义系统设计基础教育制度。 该意见直接影响全国中小学生、教师及家长，涉及课程设置、体育课时、高中招生和学位供给。对教育行业而言，体育、艺术、劳动课程比重提高将带动相关师资和资源需求；对地方财政而言，免费教育范围扩大和高中扩容意味着持续投入。意见还强调减轻学生过重学业负担，构建良好教育生态，可能改变以升学率为核心的评价导向。 文件将公平优质、五育融合等理念转化为可操作的制度安排，反映政策逻辑从规模扩张转向结构优化和质量提升。延长义务教育年限的探索，意味着免费教育范围可能逐步向学前或高中阶段延伸，但具体路径尚不确定。同时，高中阶段均衡发展要求师资和生源在县域内均衡配置，这可能削弱超级中学的掐尖效应，推动高中多样特色发展。 关注后续配套政策：延长义务教育年限的具体方案何时出台、覆盖哪个学段；2029年高中入学高峰前，各地公办高中学位增加和招生改革（如划片招生、指标到校）的落地进度。">
+  <h3>中办国办发布基础教育意见 探索延长义务教育年限</h3>
+  <div class="meta">中新网·教育 · 12/03</div>
+  <p class="lede">中共中央办公厅、国务院办公厅2日发布《关于深入推进基础教育高质量发展的意见》，提出探索延长义务教育年限，并系统部署17项重点任务。</p>
+  <div class="body"><h4>发生了什么</h4><p>这是新中国成立以来首个以党中央、国务院名义对基础教育改革发展作出的系统性制度安排。文件立足2035年建成教育强国，围绕立德树人、资源配置、发展优势、教师队伍、良好生态五方面提出17项任务。目标包括：到2030年九年义务教育优质均衡水平显著提升，免费教育范围稳步扩大，普通高中学位供给持续增加；到2035年基础教育普及水平和质量稳居世界前列。文件还提出全面实行中小学生每天一节体育课、综合体育活动时间不低于2小时，提高体育、艺术、劳动等课程比重。</p><h4>背景</h4><p>过去基础教育均衡发展主要聚焦九年义务教育，学前教育与高中阶段未完全纳入。2029年全国高中阶段将迎来入学高峰，成为基础教育承压最大的学段。多地已先行探索增加高中学位、减少考试科目、推行指标到校与均衡派位等多元录取模式，如山东威海建立“一区一案、均衡生源、划片招生”办法。此次意见将均衡发展延伸至高中阶段，并首次以党中央、国务院名义系统设计基础教育制度。</p><h4>为什么值得关注</h4><p>该意见直接影响全国中小学生、教师及家长，涉及课程设置、体育课时、高中招生和学位供给。对教育行业而言，体育、艺术、劳动课程比重提高将带动相关师资和资源需求；对地方财政而言，免费教育范围扩大和高中扩容意味着持续投入。意见还强调减轻学生过重学业负担，构建良好教育生态，可能改变以升学率为核心的评价导向。</p><h4>更深一层</h4><p>文件将公平优质、五育融合等理念转化为可操作的制度安排，反映政策逻辑从规模扩张转向结构优化和质量提升。延长义务教育年限的探索，意味着免费教育范围可能逐步向学前或高中阶段延伸，但具体路径尚不确定。同时，高中阶段均衡发展要求师资和生源在县域内均衡配置，这可能削弱超级中学的掐尖效应，推动高中多样特色发展。</p><h4>接下来看什么</h4><p>关注后续配套政策：延长义务教育年限的具体方案何时出台、覆盖哪个学段；2029年高中入学高峰前，各地公办高中学位增加和招生改革（如划片招生、指标到校）的落地进度。</p></div>
+  
+  <div class="ops">
+    <button data-fav="63c4ff117063">收藏</button>
+    <button data-fb="63c4ff117063" data-val="up">有用</button>
+    <button data-fb="63c4ff117063" data-val="down">没用</button>
+    <a href="https://www.chinanews.com.cn/edu/2026/12-03/10742329.shtml" target="_blank" rel="noopener">原文 ↗</a>
+  </div>
+</article>
+</section><section class="sec" id="economy">
+  <div class="sec-head">
+    <span class="sec-idx">03</span>
+    <h2 class="sec-name">经济与产业</h2>
+    <span class="sec-en">ECONOMY</span>
+  </div>
+  <p class="sec-blurb">宏观、金融、产业链与企业竞争</p>
+  <article class="it major" id="i-35b3498597d3" data-k="美国11月非农就业减少0.6万人，远低于预期 美国劳工统计局12月4日公布，11月非农就业人数减少0.6万人，市场预期为增加9万人。 前值经修正后为增加16.5万人。非农就业人数指美国非农业部门每月新增或减少的就业岗位，是判断劳动力市场冷热的核心指标之一。此次公布的是减少0.6万人，与市场预期的增加9万人方向相反，差距约9.6万人。数据由美国劳工统计局发布，发布时间为12月4日。目前尚不确定该月数据后续是否会被修正，也不清楚失业率、时薪等分项数据的具体表现。 此前数月美国就业数据整体保持正增长，10月前值为增加16.5万人，市场因此对11月给出增加9万人的预期。就业数据是美联储判断是否调整利率的重要依据之一，市场对月度非农数据一向敏感。此次由正转负，意味着此前的增长势头出现中断，但是否属于单月波动还是趋势性转弱，需要更多月份的数据才能判断。 就业是消费的先行变量，就业转弱可能影响美国居民收入和消费支出，进而波及零售、汽车等行业的销售。对金融市场而言，数据低于预期通常会改变对美联储利率路径的押注。对以美国为主要出口市场的国家和企业来说，需求端的不确定性上升。目前尚不确定这一单月数据会否改变政策制定者的判断。 单月非农由正转负，暴露的是就业数据本身的高波动性：月度初值常被后续修正，单点数据不足以定义趋势。真正值得关注的是，在利率水平较高的环境下，企业招聘意愿是否系统性收缩。若后续月份继续走弱，说明劳动力市场正从紧平衡转向松动，这会改变工资增长与通胀的走向，也会改变货币政策的空间。 关注美国劳工统计局后续公布的失业率、时薪分项，以及下一个月非农数据是否延续负增长；同时看美联储下一次议息会议对就业形势的表述。">
+  <h3>美国11月非农就业减少0.6万人，远低于预期</h3>
+  <div class="meta">界面新闻 · 12/04</div>
+  <p class="lede">美国劳工统计局12月4日公布，11月非农就业人数减少0.6万人，市场预期为增加9万人。</p>
+  <div class="body"><h4>发生了什么</h4><p>前值经修正后为增加16.5万人。非农就业人数指美国非农业部门每月新增或减少的就业岗位，是判断劳动力市场冷热的核心指标之一。此次公布的是减少0.6万人，与市场预期的增加9万人方向相反，差距约9.6万人。数据由美国劳工统计局发布，发布时间为12月4日。目前尚不确定该月数据后续是否会被修正，也不清楚失业率、时薪等分项数据的具体表现。</p><h4>背景</h4><p>此前数月美国就业数据整体保持正增长，10月前值为增加16.5万人，市场因此对11月给出增加9万人的预期。就业数据是美联储判断是否调整利率的重要依据之一，市场对月度非农数据一向敏感。此次由正转负，意味着此前的增长势头出现中断，但是否属于单月波动还是趋势性转弱，需要更多月份的数据才能判断。</p><h4>为什么值得关注</h4><p>就业是消费的先行变量，就业转弱可能影响美国居民收入和消费支出，进而波及零售、汽车等行业的销售。对金融市场而言，数据低于预期通常会改变对美联储利率路径的押注。对以美国为主要出口市场的国家和企业来说，需求端的不确定性上升。目前尚不确定这一单月数据会否改变政策制定者的判断。</p><h4>更深一层</h4><p>单月非农由正转负，暴露的是就业数据本身的高波动性：月度初值常被后续修正，单点数据不足以定义趋势。真正值得关注的是，在利率水平较高的环境下，企业招聘意愿是否系统性收缩。若后续月份继续走弱，说明劳动力市场正从紧平衡转向松动，这会改变工资增长与通胀的走向，也会改变货币政策的空间。</p><h4>接下来看什么</h4><p>关注美国劳工统计局后续公布的失业率、时薪分项，以及下一个月非农数据是否延续负增长；同时看美联储下一次议息会议对就业形势的表述。</p></div>
+  
+  <div class="ops">
+    <button data-fav="35b3498597d3">收藏</button>
+    <button data-fb="35b3498597d3" data-val="up">有用</button>
+    <button data-fb="35b3498597d3" data-val="down">没用</button>
+    <a href="https://www.jiemian.com/article/15411619.html" target="_blank" rel="noopener">原文 ↗</a>
+  </div>
+</article>
+</section><section class="sec" id="tech">
+  <div class="sec-head">
+    <span class="sec-idx">04</span>
+    <h2 class="sec-name">科技与未来</h2>
+    <span class="sec-en">TECH</span>
+  </div>
+  <p class="sec-blurb">AI、半导体、航天与前沿科学</p>
+  <article class="it major" id="i-1d0781313883" data-k="美国防部研发吸气式发动机，争夺极低轨道 美国国防高级研究计划局（DARPA）启动Otter项目，研发能吸入稀薄大气作推进剂的发动机，让卫星在极低地球轨道长期运行。 极低地球轨道（VLEO）指距地面约100至400公里的区域，空气阻力虽比海平面稀薄300万倍，但卫星以超过每小时1.7万英里的速度飞行时，阻力仍会使其逐渐下降并烧毁。DARPA项目经理迈克尔·马尔昆表示：“如果在VLEO不通过某种推进方式补偿阻力，卫星会很快开始脱轨。”目前已有数百颗卫星依靠传统推进维持在该轨道，但燃料耗尽后便无法继续。Otter项目旨在开发吸气式推进系统，延长卫星在轨寿命。 大多数卫星位于低地球轨道（LEO，100至2000公里），而VLEO是其最底层。随着通信和遥感需求增长，企业希望利用VLEO轨道拥挤度低、距离近的优势，实现更快的通信网络和更清晰的地表图像。然而，大气阻力一直是长期驻留的主要障碍。传统化学推进需要携带大量燃料，限制了卫星寿命和机动能力。此前，一些公司已尝试通过气动设计减少阻力，但无法根本解决轨道维持问题。 若技术成熟，VLEO将可能成为新的商业和军事竞争领域。更低的轨道可降低通信延迟，提高光学遥感分辨率，对通信运营商、地球观测公司及国防部门具有吸引力。同时，该技术可能改变卫星设计范式，减少对携带燃料的依赖，延长任务周期。国际竞争方面，美国、中国、欧洲和俄罗斯均在开展相关研究，但目前尚不确定其他国家的进展细节。 Otter项目反映了航天推进技术从“携带燃料”向“利用环境资源”的转变趋势。吸气式推进的核心挑战在于，在极稀薄大气中高效收集气体并产生足够推力。这涉及材料、气动和推进技术的交叉创新。若成功，将降低卫星运营成本，但也可能加剧轨道资源竞争，引发新的太空治理问题。目前，该技术仍处于研发阶段，距离实际部署尚有距离。 关注Otter项目在2025-2026年的地面和轨道测试结果，以及DARPA是否公布推进效率等关键数据。同时留意其他国家和公司是否发布类似吸气式推进的进展。">
+  <h3>美国防部研发吸气式发动机，争夺极低轨道</h3>
+  <div class="meta">MIT Tech Review · 12/04</div>
+  <p class="lede">美国国防高级研究计划局（DARPA）启动Otter项目，研发能吸入稀薄大气作推进剂的发动机，让卫星在极低地球轨道长期运行。</p>
+  <div class="body"><h4>发生了什么</h4><p>极低地球轨道（VLEO）指距地面约100至400公里的区域，空气阻力虽比海平面稀薄300万倍，但卫星以超过每小时1.7万英里的速度飞行时，阻力仍会使其逐渐下降并烧毁。DARPA项目经理迈克尔·马尔昆表示：“如果在VLEO不通过某种推进方式补偿阻力，卫星会很快开始脱轨。”目前已有数百颗卫星依靠传统推进维持在该轨道，但燃料耗尽后便无法继续。Otter项目旨在开发吸气式推进系统，延长卫星在轨寿命。</p><h4>背景</h4><p>大多数卫星位于低地球轨道（LEO，100至2000公里），而VLEO是其最底层。随着通信和遥感需求增长，企业希望利用VLEO轨道拥挤度低、距离近的优势，实现更快的通信网络和更清晰的地表图像。然而，大气阻力一直是长期驻留的主要障碍。传统化学推进需要携带大量燃料，限制了卫星寿命和机动能力。此前，一些公司已尝试通过气动设计减少阻力，但无法根本解决轨道维持问题。</p><h4>为什么值得关注</h4><p>若技术成熟，VLEO将可能成为新的商业和军事竞争领域。更低的轨道可降低通信延迟，提高光学遥感分辨率，对通信运营商、地球观测公司及国防部门具有吸引力。同时，该技术可能改变卫星设计范式，减少对携带燃料的依赖，延长任务周期。国际竞争方面，美国、中国、欧洲和俄罗斯均在开展相关研究，但目前尚不确定其他国家的进展细节。</p><h4>更深一层</h4><p>Otter项目反映了航天推进技术从“携带燃料”向“利用环境资源”的转变趋势。吸气式推进的核心挑战在于，在极稀薄大气中高效收集气体并产生足够推力。这涉及材料、气动和推进技术的交叉创新。若成功，将降低卫星运营成本，但也可能加剧轨道资源竞争，引发新的太空治理问题。目前，该技术仍处于研发阶段，距离实际部署尚有距离。</p><h4>接下来看什么</h4><p>关注Otter项目在2025-2026年的地面和轨道测试结果，以及DARPA是否公布推进效率等关键数据。同时留意其他国家和公司是否发布类似吸气式推进的进展。</p></div>
+  
+  <div class="ops">
+    <button data-fav="1d0781313883">收藏</button>
+    <button data-fb="1d0781313883" data-val="up">有用</button>
+    <button data-fb="1d0781313883" data-val="down">没用</button>
+    <a href="https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/" target="_blank" rel="noopener">原文 ↗</a>
+  </div>
+</article><article class="it" id="i-4cf1c28e73e0" data-k="亚马逊向蓝色起源订购120次发射 亚马逊与蓝色起源签署120次新格伦火箭发射协议，规模创历史纪录。 协议涵盖逾5000颗第二代宽带卫星：50次使用现役新格伦7×2，70次使用尚未首飞的9×4型号，后者配九台助推发动机、四台上级发动机和更大整流罩。发射自2029年开始。此前亚马逊累计预订略超100次发射，由联合发射联盟、阿丽亚娜空间、蓝色起源和SpaceX分担，用于部署3200余颗初代卫星。 亚马逊Leo目前仅部署432颗卫星，称数周内可推出初期服务。蓝色起源正因5月火箭爆炸重建卡纳维拉尔角发射台，联合发射联盟的火神火箭此前是首选，已为亚马逊Leo预留38次飞行。协议锁定的是运力而非时间表，能否兑现取决于9×4首飞与发射台恢复。">
+  <h3>亚马逊向蓝色起源订购120次发射</h3>
+  <div class="meta">Ars Technica · 12/03</div>
+  <p class="lede">亚马逊与蓝色起源签署120次新格伦火箭发射协议，规模创历史纪录。</p>
+  <div class="body"><p>协议涵盖逾5000颗第二代宽带卫星：50次使用现役新格伦7×2，70次使用尚未首飞的9×4型号，后者配九台助推发动机、四台上级发动机和更大整流罩。发射自2029年开始。此前亚马逊累计预订略超100次发射，由联合发射联盟、阿丽亚娜空间、蓝色起源和SpaceX分担，用于部署3200余颗初代卫星。</p><p>亚马逊Leo目前仅部署432颗卫星，称数周内可推出初期服务。蓝色起源正因5月火箭爆炸重建卡纳维拉尔角发射台，联合发射联盟的火神火箭此前是首选，已为亚马逊Leo预留38次飞行。协议锁定的是运力而非时间表，能否兑现取决于9×4首飞与发射台恢复。</p></div>
+  
+  <div class="ops">
+    <button data-fav="4cf1c28e73e0">收藏</button>
+    <button data-fb="4cf1c28e73e0" data-val="up">有用</button>
+    <button data-fb="4cf1c28e73e0" data-val="down">没用</button>
+    <a href="https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history/" target="_blank" rel="noopener">原文 ↗</a>
+  </div>
+</article><article class="it" id="i-81df4b47cf7a" data-k="Anthropic称AI十年内攻克疾病遭质疑 Anthropic首席执行官称AI将在不到十年内让阿尔茨海默病等成为历史。 该公司正招聘生物学家、收购生物技术公司。但新药通常需七年人体试验，算法无法跳过这一流程；科技行业至今未建成一家成功的制药公司，谷歌分拆的Isomorphic Labs虽在11月融资50亿美元，成立五年仍未启动任何人体试验。 辉瑞首席科学官克里斯·博斯霍夫对此有保留。做药不只是发现分子，还涉及生产、监管和数千人规模的销售队伍。AI或能压缩发现阶段，但把“十年治愈”当作承诺，目前缺乏可验证的依据。">
+  <h3>Anthropic称AI十年内攻克疾病遭质疑</h3>
+  <div class="meta">MIT Tech Review · 12/04</div>
+  <p class="lede">Anthropic首席执行官称AI将在不到十年内让阿尔茨海默病等成为历史。</p>
+  <div class="body"><p>该公司正招聘生物学家、收购生物技术公司。但新药通常需七年人体试验，算法无法跳过这一流程；科技行业至今未建成一家成功的制药公司，谷歌分拆的Isomorphic Labs虽在11月融资50亿美元，成立五年仍未启动任何人体试验。</p><p>辉瑞首席科学官克里斯·博斯霍夫对此有保留。做药不只是发现分子，还涉及生产、监管和数千人规模的销售队伍。AI或能压缩发现阶段，但把“十年治愈”当作承诺，目前缺乏可验证的依据。</p></div>
+  
+  <div class="ops">
+    <button data-fav="81df4b47cf7a">收藏</button>
+    <button data-fb="81df4b47cf7a" data-val="up">有用</button>
+    <button data-fb="81df4b47cf7a" data-val="down">没用</button>
+    <a href="https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/" target="_blank" rel="noopener">原文 ↗</a>
+  </div>
+</article><article class="it" id="i-9adf98d69358" data-k="前OpenAI研究员称闭源模型无架构秘密 前OpenAI核心研究员Will DePue称，闭源前沿模型底层架构已接近开源模型。 他评价OpenAI是突破多但做不扎实的科研文化，Anthropic可靠但突破少；两家后训练团队约30人，为赶发版死线密集打补丁。这套说法来自个人观察，无法外部核实，但它提示：算力与架构之外，执行密度才是当下差距所在。">
+  <h3>前OpenAI研究员称闭源模型无架构秘密</h3>
+  <div class="meta">InfoQ · 12/05</div>
+  <p class="lede">前OpenAI核心研究员Will DePue称，闭源前沿模型底层架构已接近开源模型。</p>
+  <div class="body"><p>他评价OpenAI是突破多但做不扎实的科研文化，Anthropic可靠但突破少；两家后训练团队约30人，为赶发版死线密集打补丁。这套说法来自个人观察，无法外部核实，但它提示：算力与架构之外，执行密度才是当下差距所在。</p></div>
+  
+  <div class="ops">
+    <button data-fav="9adf98d69358">收藏</button>
+    <button data-fb="9adf98d69358" data-val="up">有用</button>
+    <button data-fb="9adf98d69358" data-val="down">没用</button>
+    <a href="https://www.infoq.cn/article/lohZSy8mWjkDdF4NXeUr?utm_source=rss&amp;utm_medium=article" target="_blank" rel="noopener">原文 ↗</a>
+  </div>
+</article>
+</section><section class="sec" id="industry">
+  <div class="sec-head">
+    <span class="sec-idx">05</span>
+    <h2 class="sec-name">工业与设计</h2>
+    <span class="sec-en">INDUSTRY</span>
+  </div>
+  <p class="sec-blurb">汽车、制造、工程与工业设计</p>
+  <article class="it" id="i-03d463c21c5a" data-k="奥迪中国利润降74%，长春电动车工厂低负荷 奥迪2026年上半年中国业务利润降至0.73亿欧元，同比降74%，长春电动车工厂产能利用率不足10%。 界面新闻从接近奥迪中国的人士处获悉，公司年内持续调整人员，最近一轮较大范围变动发生在10月和11月，涉及研发、销售和公关等部门，补偿方案为“N+4”。奥迪中国未回应求证。德国媒体援引内部人士称，奥迪一汽新能源长春工厂产能利用率已降至10%以下，今年产量预计不足1万辆；奥迪中国未确认该数据，称工厂按市场需求灵活安排生产。 长春工厂总投资约209亿元，规划年产能15万辆，只生产PPE平台车型。PPE平台开发因大众汽车旗下软件公司CARIAD的问题推迟，中国版Q6L e-tron直到2025年8月才上市。2026年1至10月，Q6L e-tron与Q6L Sportback e-tron合计批发不足7000辆，不及工厂一个月规划产能。这意味着奥迪在华电动化支点尚未形成规模，产品节奏与本土化定义是主要制约。">
+  <h3>奥迪中国利润降74%，长春电动车工厂低负荷</h3>
+  <div class="meta">界面新闻 · 12/04</div>
+  <p class="lede">奥迪2026年上半年中国业务利润降至0.73亿欧元，同比降74%，长春电动车工厂产能利用率不足10%。</p>
+  <div class="body"><p>界面新闻从接近奥迪中国的人士处获悉，公司年内持续调整人员，最近一轮较大范围变动发生在10月和11月，涉及研发、销售和公关等部门，补偿方案为“N+4”。奥迪中国未回应求证。德国媒体援引内部人士称，奥迪一汽新能源长春工厂产能利用率已降至10%以下，今年产量预计不足1万辆；奥迪中国未确认该数据，称工厂按市场需求灵活安排生产。</p><p>长春工厂总投资约209亿元，规划年产能15万辆，只生产PPE平台车型。PPE平台开发因大众汽车旗下软件公司CARIAD的问题推迟，中国版Q6L e-tron直到2025年8月才上市。2026年1至10月，Q6L e-tron与Q6L Sportback e-tron合计批发不足7000辆，不及工厂一个月规划产能。这意味着奥迪在华电动化支点尚未形成规模，产品节奏与本土化定义是主要制约。</p></div>
+  
+  <div class="ops">
+    <button data-fav="03d463c21c5a">收藏</button>
+    <button data-fb="03d463c21c5a" data-val="up">有用</button>
+    <button data-fb="03d463c21c5a" data-val="down">没用</button>
+    <a href="https://www.jiemian.com/article/15409212.html" target="_blank" rel="noopener">原文 ↗</a>
+  </div>
+</article>
+</section><section class="sec" id="nature">
+  <div class="sec-head">
+    <span class="sec-idx">07</span>
+    <h2 class="sec-name">自然与人类</h2>
+    <span class="sec-en">NATURE</span>
+  </div>
+  <p class="sec-blurb">气候、生态、医学与重大文化事件</p>
+  <article class="it" id="i-c2893823fc6c" data-k="美国大型零售商纷纷放弃减塑与限用有毒化学品承诺 一项新分析发现，公开承诺减少塑料及有毒化学品使用的美国大型零售商占比从2024年的44%降至2026年的10%。 非营利组织“无毒未来”（Toxic-Free Future）审查了50家母公司旗下140家企业。报告称，企业可采取的措施包括减少塑料、改用不含双酚的收据纸、淘汰PVC包装、减少不必要的阻燃剂，以及在食品包装和纺织品中逐步淘汰PFAS“永久化学品”，但这类行动的数量已经减少。报告作者之一、该组织政府与市场政策主管切里·皮尔（Cheri Peele）表示，下滑最明显的是目标设定环节。 报告未说明各企业放弃目标的具体原因，但指出这一变化与企业在气候承诺、DEI项目及其他企业责任倡议上的收缩同时发生。该组织过去10年一直追踪企业行动并记录到进展，此次逆转意味着零售商在有毒化学品问题上正集体后退，而目标设定的缺失将削弱可衡量的前瞻性进展。">
+  <h3>美国大型零售商纷纷放弃减塑与限用有毒化学品承诺</h3>
+  <div class="meta">The Guardian·环境 · 12/04</div>
+  <p class="lede">一项新分析发现，公开承诺减少塑料及有毒化学品使用的美国大型零售商占比从2024年的44%降至2026年的10%。</p>
+  <div class="body"><p>非营利组织“无毒未来”（Toxic-Free Future）审查了50家母公司旗下140家企业。报告称，企业可采取的措施包括减少塑料、改用不含双酚的收据纸、淘汰PVC包装、减少不必要的阻燃剂，以及在食品包装和纺织品中逐步淘汰PFAS“永久化学品”，但这类行动的数量已经减少。报告作者之一、该组织政府与市场政策主管切里·皮尔（Cheri Peele）表示，下滑最明显的是目标设定环节。</p><p>报告未说明各企业放弃目标的具体原因，但指出这一变化与企业在气候承诺、DEI项目及其他企业责任倡议上的收缩同时发生。该组织过去10年一直追踪企业行动并记录到进展，此次逆转意味着零售商在有毒化学品问题上正集体后退，而目标设定的缺失将削弱可衡量的前瞻性进展。</p></div>
+  
+  <div class="ops">
+    <button data-fav="c2893823fc6c">收藏</button>
+    <button data-fb="c2893823fc6c" data-val="up">有用</button>
+    <button data-fb="c2893823fc6c" data-val="down">没用</button>
+    <a href="https://www.theguardian.com/us-news/2026/dec/04/retailers-abandon-commitments-plastic-toxic-chemical-use" target="_blank" rel="noopener">原文 ↗</a>
+  </div>
+</article>
+</section><section class="deep" id="deep">
+  <div class="kicker">本周深度观察</div>
+  <h2>AI真能在十年内让阿尔茨海默病成为历史吗？</h2>
+  <p class="lead">Anthropic CEO的豪言引发争议，不仅关乎一家公司的野心，更触及AI在科学发现中的角色边界。当算法加速药物靶点发现，却无法跳过七年人体试验，我们是否高估了技术的颠覆速度？这个问题迫使我们在狂热与怀疑之间，重新校准对AI医疗的预期。</p>
+  <h4>背景</h4><p>2025年12月，Anthropic首席执行官达里奥·阿莫代伊宣称，AI将在不到十年内让阿尔茨海默病等疾病成为历史。该公司正招聘生物学家、收购生物技术公司，试图将大模型能力注入药物研发。然而，新药从靶点发现到上市平均需12-15年，其中人体临床试验占7年以上，算法无法压缩这部分时间。AI在药物发现中的实际作用仍集中在早期阶段：预测蛋白质结构、筛选化合物、分析生物标志物。AlphaFold等工具已展示潜力，但将计算预测转化为临床疗法仍面临生物学复杂性、监管门槛和资金投入的多重挑战。争议的核心在于：AI是加速器还是万能药？</p><h4>时间线</h4><ul><li><span class="w">2020年</span>AlphaFold2在CASP14中预测蛋白质结构达到实验精度，开启AI生物学热潮</li><li><span class="w">2021年</span>Exscientia宣布AI设计药物进入临床试验，但后续疗效未达预期</li><li><span class="w">2023年</span>生成式AI爆发，多家初创公司宣称用大模型设计新药</li><li><span class="w">2024年</span>FDA发布AI在药物开发中的使用指南草案，强调算法透明度</li><li><span class="w">2025年</span>Anthropic CEO预言AI十年内攻克阿尔茨海默病，引发科学界辩论</li></ul><h4>核心矛盾</h4><ul><li>AI公司宣称颠覆性突破，但临床医生指出神经退行性疾病机制未明，算法难补基础生物学缺口</li><li>投资者期待快速回报，而药物研发的十年周期与AI迭代速度形成时间尺度冲突</li><li>监管机构要求算法可解释，但大模型黑箱特性与药物审批的严谨性难以调和</li><li>公众对AI医疗寄予厚望，而失败案例可能削弱信任，形成期望与现实的落差</li></ul><h4>不同立场</h4><div><div class="vw"><b>技术乐观派</b>AI能大幅缩短药物发现时间，从靶点识别到先导化合物优化，将早期研发从数年压缩至数月，最终加速整体进程。</div><div class="vw"><b>生物学优先派</b>阿尔茨海默病等复杂疾病的核心机制尚未破解，AI只能处理已知数据，无法替代基础科学突破，十年攻克是夸大其词。</div><div class="vw"><b>监管现实派</b>即使AI加速前期研发，人体试验的安全性和有效性验证无法跳过，监管框架也未准备好迎接AI设计的药物，时间瓶颈在临床阶段。</div></div><h4>延伸阅读</h4><ul><li><b>The Emperor of All Maladies</b>　Siddhartha Mukherjee　理解癌症研究百年曲折，看清技术乐观主义的历史教训</li><li><b>Deep Medicine</b>　Eric Topol　探讨AI在医疗中的真实应用与局限，避免被炒作误导</li><li><b>The Drug Book</b>　Michael C. Gerald　了解药物研发全流程与失败率，认识临床 trial 的不可压缩性</li></ul>
+</section><div id="noresult" class="hidden" style="margin:40px 0;color:var(--ink3);font-size:14px">没有匹配的内容。</div></main><footer><div class="wrap">
+  11 篇，全部由 AI 依据本周公开报道撰写；数字与事实以其链接的原文为准。<br>
+  12月4日 生成 · 处理 630 篇报道 · 50k tokens<br>
+  <a href="../archive.html">往期</a><a href="../thinking.html">思想档案</a>
+</div></footer>
+<script>window.WB_ISSUE="2026-W49";</script>
+<script>
+(function(){
+  var D=document.documentElement;
+  try{var t=localStorage.getItem('wb-theme');
+    if(t) D.setAttribute('data-theme',t);
+    else if(window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches) D.setAttribute('data-theme','dark');
+  }catch(e){}
+  var tb=document.getElementById('theme');
+  if(tb) tb.addEventListener('click',function(){
+    var n = D.getAttribute('data-theme')==='dark'?'light':'dark';
+    D.setAttribute('data-theme',n);
+    try{localStorage.setItem('wb-theme',n);}catch(e){}
+  });
+
+  function ls(k,d){try{return JSON.parse(localStorage.getItem(k))||d}catch(e){return d}}
+  function save(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+  var favs=ls('wb-fav',[]), likes=ls('wb-like',{});
+  function sync(){
+    document.querySelectorAll('[data-fav]').forEach(function(b){
+      b.classList.toggle('on', favs.indexOf(b.dataset.fav)>=0);
+    });
+    document.querySelectorAll('[data-fb]').forEach(function(b){
+      b.classList.toggle('on', likes[b.dataset.fb]===b.dataset.val);
+    });
+  }
+  document.addEventListener('click',function(e){
+    var f=e.target.closest('[data-fav]');
+    if(f){ var k=f.dataset.fav, i=favs.indexOf(k);
+      if(i>=0) favs.splice(i,1); else favs.push(k);
+      save('wb-fav',favs); sync(); return; }
+    var b=e.target.closest('[data-fb]');
+    if(b){ var k2=b.dataset.fb; likes[k2] = likes[k2]===b.dataset.val ? '' : b.dataset.val;
+      save('wb-like',likes); sync(); return; }
+  });
+  sync();
+
+  var sb=document.getElementById('sbtn'), sw=document.getElementById('searchwrap'), si=document.getElementById('search');
+  if(sb) sb.addEventListener('click',function(){
+    sw.classList.toggle('hidden'); if(!sw.classList.contains('hidden')) si.focus();
+  });
+  if(si) si.addEventListener('input',function(){
+    var v=si.value.trim().toLowerCase(), any=false;
+    document.querySelectorAll('article.it').forEach(function(a){
+      var hit = !v || (a.dataset.k||'').toLowerCase().indexOf(v)>=0;
+      a.classList.toggle('hidden', v && !hit); if(hit) any=true;
+    });
+    document.querySelectorAll('section.sec').forEach(function(s){
+      var vis=s.querySelectorAll('article.it:not(.hidden)').length;
+      s.classList.toggle('hidden', !!v && vis===0);
+    });
+    var nr=document.getElementById('noresult'); if(nr) nr.classList.toggle('hidden', any || !v);
+  });
+
+  var fb=document.getElementById('favfilter');
+  if(fb) fb.addEventListener('click',function(){
+    var on=document.body.classList.toggle('fav-only');
+    document.querySelectorAll('article.it').forEach(function(a){
+      a.classList.toggle('hidden', on && favs.indexOf(a.id.slice(2))<0);
+    });
+    document.querySelectorAll('section.sec').forEach(function(s){
+      s.classList.toggle('hidden', on && s.querySelectorAll('article.it:not(.hidden)').length===0);
+    });
+    fb.classList.toggle('on',on);
+  });
+})();
+</script>
+</body>
+</html>
