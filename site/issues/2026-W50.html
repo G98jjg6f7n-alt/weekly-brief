@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>WEEKLY BRIEF · 2026-W50</title>
+<meta name="description" content="制裁与算力在同一条线上收紧：欧盟第22轮对俄制裁落地，华为昇腾发货破百万、营收奔万亿，而中央经济工作会议首次把AI就业影响摆上桌面。技术扩张与规则重写正同时发生，丘成桐所说的数学新纪元只是其中一面。">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#efe7d5">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%2317120c'/><text x='50' y='70' font-size='54' text-anchor='middle' fill='%23fff' font-family='serif'>W</text></svg>">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --paper:#efe7d5; --paper2:#e7dcc4; --ink:#17120c; --ink2:#463c31; --ink3:#8b7f6d;
+  --rule:rgba(23,18,12,.16); --rule2:rgba(23,18,12,.52); --accent:#a63325;
+  --serif:"Songti SC","Noto Serif SC",ui-serif,Georgia,"Times New Roman",serif;
+  --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Segoe UI",Roboto,sans-serif;
+  --disp:"HelveticaNeue-CondensedBold","Helvetica Neue Condensed Bold","Arial Narrow","PingFang SC",Impact,sans-serif;
+  --mono:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace;
+  --w:680px;
+}
+html[data-theme="dark"]{
+  --paper:#141110; --paper2:#1d1916; --ink:#efe6d3; --ink2:#bdb2a0; --ink3:#7f7567;
+  --rule:rgba(239,230,211,.17); --rule2:rgba(239,230,211,.46); --accent:#dc6d56;
+}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--serif);
+  font-size:16.5px;line-height:1.95;-webkit-font-smoothing:antialiased;
+  background-image:radial-gradient(rgba(23,18,12,.05) .6px,transparent .7px);
+  background-size:4px 4px}
+html[data-theme="dark"] body{background-image:radial-gradient(rgba(255,255,255,.035) .6px,transparent .7px)}
+body::after{content:"";position:fixed;inset:11px;border:1px solid var(--rule);pointer-events:none;z-index:80}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;font-size:inherit;cursor:pointer;background:none;border:none;color:inherit}
+::selection{background:var(--accent);color:var(--paper)}
+.wrap{max-width:var(--w);margin:0 auto;padding:0 22px}
+
+/* 刊头 */
+header.mast{padding-top:20px}
+.mast-top{display:flex;justify-content:space-between;align-items:baseline;gap:12px;
+  padding-bottom:9px;border-bottom:1px solid var(--rule2)}
+.brand{font-family:var(--disp);font-size:13px;letter-spacing:.16em;text-transform:uppercase}
+.brand:before{content:"";display:inline-block;width:7px;height:7px;background:var(--accent);margin-right:9px;vertical-align:1px}
+.issue{font-family:var(--mono);font-size:9.5px;letter-spacing:.2em;color:var(--ink3);text-transform:uppercase}
+.title-block{text-align:center;padding:24px 0 6px}
+h1.mast-title{font-family:var(--disp);font-weight:700;margin:0;line-height:.88;
+  font-size:clamp(38px,12.5vw,62px);letter-spacing:-.015em;text-transform:uppercase}
+.mast-sub{font-family:var(--mono);font-size:9.5px;letter-spacing:.34em;color:var(--ink3);
+  text-transform:uppercase;margin-top:14px}
+.dateline{display:flex;align-items:center;gap:12px;margin-top:14px;
+  font-family:var(--mono);font-size:10px;letter-spacing:.2em;color:var(--ink2)}
+.dateline:before,.dateline:after{content:"";flex:1;height:1px;background:var(--rule2)}
+
+/* 索引条 */
+nav.ticker{display:flex;overflow-x:auto;margin-top:18px;border-top:1px solid var(--rule2);
+  -webkit-mask-image:linear-gradient(90deg,#000 86%,transparent);mask-image:linear-gradient(90deg,#000 86%,transparent);
+  border-bottom:1px solid var(--rule2);background:var(--paper2);
+  scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.ticker::-webkit-scrollbar{display:none}
+nav.ticker a{flex:0 0 auto;font-family:var(--sans);font-size:11.5px;letter-spacing:.1em;
+  padding:10px 15px;color:var(--ink2);border-right:1px solid var(--rule);white-space:nowrap}
+nav.ticker a:first-child{padding-left:0;margin-left:22px;border-right:none}
+nav.ticker a:first-child:before{content:"—";margin-right:10px;color:var(--accent)}
+nav.ticker a:hover{background:var(--ink);color:var(--paper)}
+
+/* 按钮 */
+.btn{display:inline-block;font-family:var(--sans);font-size:11px;letter-spacing:.1em;
+  border:1px solid var(--rule2);padding:6px 12px;line-height:1.3;color:var(--ink);
+  background:transparent;white-space:nowrap}
+.btn:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.btn.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.tools{display:flex;flex-wrap:wrap;gap:7px;justify-content:flex-end;margin-top:13px}
+input.search{width:100%;font-family:var(--mono);font-size:13px;letter-spacing:.05em;
+  padding:10px 12px;border:1px solid var(--rule2);background:transparent;color:var(--ink);
+  outline:none;margin-top:12px}
+input.search:focus{border-color:var(--accent)}
+
+/* 导语 */
+.standfirst{margin:30px 0 0;padding:18px 0 20px;border-top:2px solid var(--ink);border-bottom:1px solid var(--rule2)}
+.lab{font-family:var(--sans);font-size:9.5px;letter-spacing:.28em;text-transform:uppercase;color:var(--accent)}
+.standfirst p{font-family:var(--serif);font-size:18.5px;line-height:1.85;margin:10px 0 0}
+.count{font-family:var(--mono);font-size:9.5px;letter-spacing:.18em;color:var(--ink3);
+  text-transform:uppercase;margin-top:14px}
+
+/* 栏目 */
+section.sec{margin-top:44px}
+.sec-head{display:flex;align-items:flex-end;gap:13px;border-top:3px double var(--rule2);padding-top:15px}
+.sec-idx{font-family:var(--disp);font-size:36px;line-height:.78;color:var(--accent);letter-spacing:-.02em}
+.sec-name{font-family:var(--serif);font-size:25px;font-weight:700;line-height:1.12;letter-spacing:-.01em}
+.sec-en{font-family:var(--mono);font-size:9px;letter-spacing:.26em;color:var(--ink3);
+  margin-left:auto;padding-bottom:5px}
+.sec-blurb{font-family:var(--sans);font-size:12px;color:var(--ink3);margin:7px 0 0;letter-spacing:.02em}
+
+/* 单条报道 */
+article.it{margin:0;padding:26px 0 30px;border-bottom:1px solid var(--rule)}
+section.sec article.it:first-of-type{padding-top:22px}
+article.it h3{font-family:var(--serif);font-size:21px;font-weight:700;line-height:1.42;
+  margin:0;letter-spacing:-.012em}
+article.it.major h3{font-size:26px;line-height:1.34}
+article.it h3 a:hover{color:var(--accent)}
+article.it .meta{font-family:var(--mono);font-size:9.5px;letter-spacing:.18em;color:var(--ink3);
+  margin-top:10px;text-transform:uppercase}
+article.it .lede{font-family:var(--serif);font-size:17.5px;line-height:1.85;margin:15px 0 0}
+article.it .body p{font-size:16.5px;line-height:2.02;color:var(--ink2);margin:14px 0 0}
+article.it .body h4{font-family:var(--sans);font-size:10px;font-weight:600;letter-spacing:.26em;
+  color:var(--accent);margin:26px 0 3px;text-transform:uppercase;display:flex;align-items:center;gap:8px}
+article.it .body h4:before{content:"";width:6px;height:6px;background:var(--accent);flex:0 0 auto}
+article.it.major .body p{color:var(--ink)}
+.tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:18px}
+.tags span{font-family:var(--mono);font-size:9.5px;letter-spacing:.06em;border:1px solid var(--rule);
+  padding:2px 7px;color:var(--ink3)}
+.ops{display:flex;flex-wrap:wrap;gap:7px;margin-top:13px}
+.ops button,.ops a{font-family:var(--sans);font-size:10.5px;letter-spacing:.1em;border:1px solid var(--rule);
+  padding:5px 11px;color:var(--ink3);line-height:1.45}
+.ops button:hover,.ops a:hover{border-color:var(--ink);color:var(--ink)}
+.ops button.on{border-color:var(--accent);color:var(--accent)}
+.hidden{display:none!important}
+
+/* 深度观察 */
+section.deep{margin-top:64px;border-top:3px double var(--rule2);padding-top:20px}
+section.deep .kicker{font-family:var(--sans);font-size:9.5px;letter-spacing:.28em;color:var(--accent);text-transform:uppercase}
+section.deep h2{font-family:var(--serif);font-size:28px;line-height:1.38;margin:12px 0 0;font-weight:700;letter-spacing:-.015em}
+section.deep .lead{font-family:var(--serif);font-size:18px;line-height:1.85;color:var(--ink2);margin:14px 0 0}
+section.deep h4{font-family:var(--sans);font-size:9.5px;letter-spacing:.26em;color:var(--accent);
+  text-transform:uppercase;margin:30px 0 6px;font-weight:600;display:flex;align-items:center;gap:8px}
+section.deep h4:before{content:"";width:6px;height:6px;background:var(--accent)}
+section.deep p{font-size:16.5px;line-height:2;color:var(--ink2);margin:0}
+section.deep ul{list-style:none;padding:0;margin:0}
+section.deep li{font-size:15.5px;line-height:1.85;color:var(--ink2);padding:9px 0;border-bottom:1px solid var(--rule)}
+section.deep li:last-child{border-bottom:none}
+section.deep li .w{font-family:var(--mono);font-size:9.5px;letter-spacing:.14em;color:var(--ink3);display:block;margin-bottom:1px}
+section.deep .vw{padding:11px 0;border-bottom:1px solid var(--rule)}
+section.deep .vw:last-child{border-bottom:none}
+section.deep .vw b{display:block;font-family:var(--sans);font-size:12.5px;color:var(--ink);margin-bottom:3px;letter-spacing:.02em}
+
+/* 页脚 */
+footer{margin-top:60px;border-top:3px double var(--rule2);padding:16px 0 70px;
+  font-family:var(--mono);font-size:10px;letter-spacing:.1em;color:var(--ink3);line-height:2.1}
+footer a{border-bottom:1px solid var(--rule);margin-right:18px}
+footer a:hover{color:var(--ink)}
+
+/* 归档 / 思想档案 */
+main.page{padding-top:14px}
+h1.title{font-family:var(--serif);font-size:clamp(34px,10vw,52px);font-weight:700;margin:26px 0 6px;
+  line-height:1;letter-spacing:.02em}
+p.sub{font-family:var(--sans);font-size:12.5px;color:var(--ink3);margin:0 0 18px}
+ul.archlist{list-style:none;padding:0;margin:24px 0 0;border-top:1px solid var(--rule2)}
+ul.archlist li{border-bottom:1px solid var(--rule)}
+ul.archlist a{display:flex;justify-content:space-between;align-items:baseline;gap:14px;padding:14px 0;font-size:15px;line-height:1.7}
+ul.archlist a:hover .t{color:var(--accent)}
+ul.archlist .w{font-family:var(--mono);font-size:10px;letter-spacing:.14em;color:var(--accent);flex:0 0 auto}
+ul.archlist .t{flex:1;color:var(--ink2)}
+.hit{padding:13px 0;border-bottom:1px solid var(--rule)}
+.hit b{font-size:15.5px;font-weight:700}
+.hit span{display:block;font-family:var(--mono);font-size:9.5px;letter-spacing:.14em;color:var(--ink3);margin-top:4px}
+
+@media (max-width:520px){
+  body::after{inset:7px}
+  .wrap{padding:0 18px}
+  nav.ticker a:first-child{margin-left:18px}
+  article.it h3{font-size:19.5px}
+  article.it.major h3{font-size:23px}
+  section.deep h2{font-size:24px}
+  .standfirst p{font-size:17px}
+  h1.mast-title{font-size:clamp(34px,11.4vw,52px)}
+}
+</style>
+</head>
+<body>
+<header class="mast"><div class="wrap">
+  <div class="mast-top">
+    <span class="brand"><a href="index.html">第 50 期</a></span>
+    <span class="issue">2026-W50</span>
+  </div>
+  <div class="title-block">
+    <h1 class="mast-title">Weekly Brief</h1>
+    <div class="mast-sub">每周五 · 13 篇 · 约 21 分钟</div>
+  </div>
+  <div class="dateline"><span>12月7日 – 12月13日</span></div>
+  <div class="tools">
+    <button id="sbtn" class="btn">搜索</button>
+    <button id="favfilter" class="btn">收藏</button>
+    <button id="theme" class="btn">夜间</button>
+  </div>
+  <div id="searchwrap" class="hidden"><input id="search" class="search" type="search" placeholder="搜索标题、正文、关键词"></div>
+</div></header><nav class="ticker"><div class="wrap" style="display:flex"><a href="#world">世界与秩序</a><a href="#china">中国与社会</a><a href="#economy">经济与产业</a><a href="#tech">科技与未来</a><a href="#industry">工业与设计</a><a href="#thought">思想与文明</a><a href="#deep">深度观察</a></div></nav><div class="wrap"><div class="standfirst"><span class="lab">本期主线 / In this issue</span><p>本周主线是「算力与产业链的重新划线」：华为万亿与昇腾百万说明国产替代已到规模阶段，而美国禁车、欧盟制裁、比亚迪被禁则显示脱钩正从关税走向准入；同时纯电车销量首超燃油车，标志中国动力结构拐点。</p></div><div class="count">13 stories · 21 min</div></div><main class="wrap"><section class="sec" id="world">
+  <div class="sec-head">
+    <span class="sec-idx">01</span>
+    <h2 class="sec-name">世界与秩序</h2>
+    <span class="sec-en">WORLD</span>
+  </div>
+  <p class="sec-blurb">国际政治、外交、地缘冲突与全球治理</p>
+  <article class="it" id="i-72302fc9bab0" data-k="欧盟代表同意第22轮对俄制裁 欧盟成员国常驻代表委员会就第22轮对俄制裁方案达成一致，外长将于14日正式表决。 欧盟委员会主席冯德莱恩12月11日表示，方案将把现有对俄经济制裁有效期延长36个月，并进一步限制俄罗斯战争经济及其资金来源，涉及金融、能源和体育等领域。措施包括限制俄方重建能源基础设施和获取武器零部件的能力、封堵规避渠道，以及禁止俄罗斯代表队和运动员在欧盟境内使用俄罗斯国旗参赛。欧盟委员会于11月23日提出该方案。 制裁有效期一次性延长36个月，意味着欧盟把对俄经济压力从逐轮续期转为较长期安排，减少每半年重新谈判带来的不确定性；具体限制能否落地，取决于14日外长会议的表决结果。">
+  <h3>欧盟代表同意第22轮对俄制裁</h3>
+  <div class="meta">中新网·国际 · 12/12</div>
+  <p class="lede">欧盟成员国常驻代表委员会就第22轮对俄制裁方案达成一致，外长将于14日正式表决。</p>
+  <div class="body"><p>欧盟委员会主席冯德莱恩12月11日表示，方案将把现有对俄经济制裁有效期延长36个月，并进一步限制俄罗斯战争经济及其资金来源，涉及金融、能源和体育等领域。措施包括限制俄方重建能源基础设施和获取武器零部件的能力、封堵规避渠道，以及禁止俄罗斯代表队和运动员在欧盟境内使用俄罗斯国旗参赛。欧盟委员会于11月23日提出该方案。</p><p>制裁有效期一次性延长36个月，意味着欧盟把对俄经济压力从逐轮续期转为较长期安排，减少每半年重新谈判带来的不确定性；具体限制能否落地，取决于14日外长会议的表决结果。</p></div>
+  
+  <div class="ops">
+    <button data-fav="72302fc9bab0">收藏</button>
+    <button data-fb="72302fc9bab0" data-val="up">有用</button>
+    <button data-fb="72302fc9bab0" data-val="down">没用</button>
+    <a href="https://www.chinanews.com.cn/gj/2026/12-12/10747282.shtml" target="_blank" rel="noopener">原文 ↗</a>
+  </div>
+</article><article class="it" id="i-9de572597301" data-k="普京与特朗普通话提议节日停火 普京与特朗普通话约45分钟，提议俄乌沿接触线实施节日停火并大规模交换战俘。 停火时段设在一年之后，而非当下，且与战俘交换分开安排，显示双方先在人道议题上取得可操作进展；至于停火能否兑现，仍取决于乌方是否接受。">
+  <h3>普京与特朗普通话提议节日停火</h3>
+  <div class="meta">中新网·国际 · 12/12</div>
+  <p class="lede">普京与特朗普通话约45分钟，提议俄乌沿接触线实施节日停火并大规模交换战俘。</p>
+  <div class="body"><p>停火时段设在一年之后，而非当下，且与战俘交换分开安排，显示双方先在人道议题上取得可操作进展；至于停火能否兑现，仍取决于乌方是否接受。</p></div>
+  
+  <div class="ops">
+    <button data-fav="9de572597301">收藏</button>
+    <button data-fb="9de572597301" data-val="up">有用</button>
+    <button data-fb="9de572597301" data-val="down">没用</button>
+    <a href="https://www.chinanews.com.cn/gj/2026/12-12/10747277.shtml" target="_blank" rel="noopener">原文 ↗</a>
+  </div>
+</article><article class="it" id="i-485471e41fc5" data-k="马里兰州因网络攻击宣布紧急状态 美国马里兰州州长摩尔12月11日宣布进入紧急状态，应对波及多州政府网站的网络攻击。 摩尔是首位因这轮攻击发布紧急状态的州长，此举允许该州快速调整监管规则并调动州资源。马里兰州已暂停失业保险门户访问，居民无法提交申请或完成每周福利认证，恢复时间尚未公布。州政府称攻击疑似借助人工智能工具实施，劳动、信息技术和应急管理等部门正在处置，并已部署具备网络安全专长的国民警卫队人员。摩尔同时呼吁联邦政府出台人工智能监管规则。 多州政府网站同时中断、由州长层面宣布紧急状态，说明这轮攻击已超出单一机构的技术故障范畴；但官方尚未确认攻击来源，损失范围也未公布。">
+  <h3>马里兰州因网络攻击宣布紧急状态</h3>
+  <div class="meta">Al Jazeera 等 2 家 · 12/12</div>
+  <p class="lede">美国马里兰州州长摩尔12月11日宣布进入紧急状态，应对波及多州政府网站的网络攻击。</p>
+  <div class="body"><p>摩尔是首位因这轮攻击发布紧急状态的州长，此举允许该州快速调整监管规则并调动州资源。马里兰州已暂停失业保险门户访问，居民无法提交申请或完成每周福利认证，恢复时间尚未公布。州政府称攻击疑似借助人工智能工具实施，劳动、信息技术和应急管理等部门正在处置，并已部署具备网络安全专长的国民警卫队人员。摩尔同时呼吁联邦政府出台人工智能监管规则。</p><p>多州政府网站同时中断、由州长层面宣布紧急状态，说明这轮攻击已超出单一机构的技术故障范畴；但官方尚未确认攻击来源，损失范围也未公布。</p></div>
+  
+  <div class="ops">
+    <button data-fav="485471e41fc5">收藏</button>
+    <button data-fb="485471e41fc5" data-val="up">有用</button>
+    <button data-fb="485471e41fc5" data-val="down">没用</button>
+    <a href="https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore" target="_blank" rel="noopener">原文 ↗</a>
+  </div>
+</article>
+</section><section class="sec" id="china">
+  <div class="sec-head">
+    <span class="sec-idx">02</span>
+    <h2 class="sec-name">中国与社会</h2>
+    <span class="sec-en">CHINA</span>
+  </div>
+  <p class="sec-blurb">公共政策、社会结构、人口与民生</p>
+  <article class="it major" id="i-b63f8ec8768a" data-k="中央经济工作会议首次纳入人工智能就业影响 2026年中央经济工作会议首次将人工智能就业影响写入政策框架，要求加强监测评估和有效应对。 会议于2026年12月9日至10日在北京举行，就业优先战略被摆到突出位置。南开大学人工智能学院院长赵新对界面新闻表示，这一影响“已经实实在在发生”。他举例说，自动编程工具生成的代码约七成可直接使用，对初级程序员冲击明显，且企业多为自发采用。国际货币基金组织研究显示，全球近40%的就业将受人工智能影响。2026年10月，国务院办公厅已印发相关意见，部署6方面18项任务。 此前政策多聚焦人工智能产业本身，就业影响未进入中央级会议议程。2026年夏季达沃斯论坛有嘉宾提出，应对挑战需在基建、教育、技能培训和监管框架加大投入。国务院办公厅10月文件专设一章，要求完善就业监测预警和风险应对体系，为此次会议表述提供了政策铺垫。 受影响最直接的是青年和初级岗位，软件等行业已现替代效应。中央财经大学陈端指出，冲击高度结构化，最先落到青年和初级岗位，并从体力劳动渗透到认知劳动且速度更快。政策转向监测评估，意味着从被动救火转向主动预判，涉及教育、培训、社保和产业政策的协同调整。 这揭示技术扩散的一个机制：人工智能不同于以往自动化，能影响高技能工作，替代与创造效应同时发生但结构不对称。赵新认为人工智能本质是计算、推理和搜索，不产生新知识，因此创新性思维和高技巧操作型工作暂难替代。政策逻辑由此从产业扶持扩展到就业风险分级治理，赵新建议借鉴自动驾驶L1至L5经验对替代程度分级管理。 观察2027年就业监测预警体系是否落地，以及是否出台人工智能就业影响分级标准；国务院办公厅文件18项任务的执行进度和首批监测数据值得跟踪。">
+  <h3>中央经济工作会议首次纳入人工智能就业影响</h3>
+  <div class="meta">界面新闻 · 12/12</div>
+  <p class="lede">2026年中央经济工作会议首次将人工智能就业影响写入政策框架，要求加强监测评估和有效应对。</p>
+  <div class="body"><h4>发生了什么</h4><p>会议于2026年12月9日至10日在北京举行，就业优先战略被摆到突出位置。南开大学人工智能学院院长赵新对界面新闻表示，这一影响“已经实实在在发生”。他举例说，自动编程工具生成的代码约七成可直接使用，对初级程序员冲击明显，且企业多为自发采用。国际货币基金组织研究显示，全球近40%的就业将受人工智能影响。2026年10月，国务院办公厅已印发相关意见，部署6方面18项任务。</p><h4>背景</h4><p>此前政策多聚焦人工智能产业本身，就业影响未进入中央级会议议程。2026年夏季达沃斯论坛有嘉宾提出，应对挑战需在基建、教育、技能培训和监管框架加大投入。国务院办公厅10月文件专设一章，要求完善就业监测预警和风险应对体系，为此次会议表述提供了政策铺垫。</p><h4>为什么值得关注</h4><p>受影响最直接的是青年和初级岗位，软件等行业已现替代效应。中央财经大学陈端指出，冲击高度结构化，最先落到青年和初级岗位，并从体力劳动渗透到认知劳动且速度更快。政策转向监测评估，意味着从被动救火转向主动预判，涉及教育、培训、社保和产业政策的协同调整。</p><h4>更深一层</h4><p>这揭示技术扩散的一个机制：人工智能不同于以往自动化，能影响高技能工作，替代与创造效应同时发生但结构不对称。赵新认为人工智能本质是计算、推理和搜索，不产生新知识，因此创新性思维和高技巧操作型工作暂难替代。政策逻辑由此从产业扶持扩展到就业风险分级治理，赵新建议借鉴自动驾驶L1至L5经验对替代程度分级管理。</p><h4>接下来看什么</h4><p>观察2027年就业监测预警体系是否落地，以及是否出台人工智能就业影响分级标准；国务院办公厅文件18项任务的执行进度和首批监测数据值得跟踪。</p></div>
+  
+  <div class="ops">
+    <button data-fav="b63f8ec8768a">收藏</button>
+    <button data-fb="b63f8ec8768a" data-val="up">有用</button>
+    <button data-fb="b63f8ec8768a" data-val="down">没用</button>
+    <a href="https://www.jiemian.com/article/15440215.html" target="_blank" rel="noopener">原文 ↗</a>
+  </div>
+</article>
+</section><section class="sec" id="economy">
+  <div class="sec-head">
+    <span class="sec-idx">03</span>
+    <h2 class="sec-name">经济与产业</h2>
+    <span class="sec-en">ECONOMY</span>
+  </div>
+  <p class="sec-blurb">宏观、金融、产业链与企业竞争</p>
+  <article class="it" id="i-048df104107a" data-k="智驾收费第三次尝试启动 特斯拉、小鹏等车企再度启动智驾收费，前两轮尝试均未成行。 12月4日，特斯拉向国内搭载HW4.0硬件的车型推送辅助驾驶套件，官网仅保留6.4万元一次性买断；小鹏宣布自2027年二季度起对新购车用户开放图灵AI智驾订阅。此前比亚迪B级智驾选装由9900元上调至12000元，华为乾崑ADS Max买断价从3.2万元恢复至3.6万元。 与2020年、2023年两轮收费尝试不同，此轮背景是价格战压缩软件投入回收空间，端到端大模型使数据与算力成为逐年开销，L3又把事故责任从驾驶者转向系统。蔚来李斌称，通信费、数据费应像质保一样提前预提。但用户已为硬件付费、软件长期免费的习惯能否改变，仍是核心变量。">
+  <h3>智驾收费第三次尝试启动</h3>
+  <div class="meta">经济观察网 · 12/12</div>
+  <p class="lede">特斯拉、小鹏等车企再度启动智驾收费，前两轮尝试均未成行。</p>
+  <div class="body"><p>12月4日，特斯拉向国内搭载HW4.0硬件的车型推送辅助驾驶套件，官网仅保留6.4万元一次性买断；小鹏宣布自2027年二季度起对新购车用户开放图灵AI智驾订阅。此前比亚迪B级智驾选装由9900元上调至12000元，华为乾崑ADS Max买断价从3.2万元恢复至3.6万元。</p><p>与2020年、2023年两轮收费尝试不同，此轮背景是价格战压缩软件投入回收空间，端到端大模型使数据与算力成为逐年开销，L3又把事故责任从驾驶者转向系统。蔚来李斌称，通信费、数据费应像质保一样提前预提。但用户已为硬件付费、软件长期免费的习惯能否改变，仍是核心变量。</p></div>
+  
+  <div class="ops">
+    <button data-fav="048df104107a">收藏</button>
+    <button data-fb="048df104107a" data-val="up">有用</button>
+    <button data-fb="048df104107a" data-val="down">没用</button>
+    <a href="http://www.eeo.com.cn/2026/1212/1123173.shtml" target="_blank" rel="noopener">原文 ↗</a>
+  </div>
+</article><article class="it" id="i-3afd3bc57ce2" data-k="太盟40亿港元控股恒大物业 太盟以40.26亿港元收购恒大物业51.016%股份，控股权交割完成。 中指研究院彭雨称，这是头部物企控股权首次由破产清盘程序主导定价并成交。太盟明确不与万达商管合并，投后侧重现金流与治理。对出险物企而言，这提供了一条可参照的退出通道，但40亿港元对价是否匹配，仍取决于后续经营能否稳定生成现金流。">
+  <h3>太盟40亿港元控股恒大物业</h3>
+  <div class="meta">界面新闻 · 12/12</div>
+  <p class="lede">太盟以40.26亿港元收购恒大物业51.016%股份，控股权交割完成。</p>
+  <div class="body"><p>中指研究院彭雨称，这是头部物企控股权首次由破产清盘程序主导定价并成交。太盟明确不与万达商管合并，投后侧重现金流与治理。对出险物企而言，这提供了一条可参照的退出通道，但40亿港元对价是否匹配，仍取决于后续经营能否稳定生成现金流。</p></div>
+  
+  <div class="ops">
+    <button data-fav="3afd3bc57ce2">收藏</button>
+    <button data-fb="3afd3bc57ce2" data-val="up">有用</button>
+    <button data-fb="3afd3bc57ce2" data-val="down">没用</button>
+    <a href="https://www.jiemian.com/article/15439030.html" target="_blank" rel="noopener">原文 ↗</a>
+  </div>
+</article><article class="it" id="i-2c270b2dfe1a" data-k="广东外贸首破10万亿元 前11个月广东外贸进出口10.81万亿元，成为首个破10万亿元的省份。 中国（深圳）综合开发研究院宋丁认为，进口大幅增长意味着广东在外贸结构调整上走在全国前面，有助于形成双向互补的贸易格局、减少贸易摩擦风险。集成电路进口1.75万亿元，增长49.9%；出口端锂电池、电动汽车分别增长35.5%、24.3%。">
+  <h3>广东外贸首破10万亿元</h3>
+  <div class="meta">界面新闻 · 12/12</div>
+  <p class="lede">前11个月广东外贸进出口10.81万亿元，成为首个破10万亿元的省份。</p>
+  <div class="body"><p>中国（深圳）综合开发研究院宋丁认为，进口大幅增长意味着广东在外贸结构调整上走在全国前面，有助于形成双向互补的贸易格局、减少贸易摩擦风险。集成电路进口1.75万亿元，增长49.9%；出口端锂电池、电动汽车分别增长35.5%、24.3%。</p></div>
+  
+  <div class="ops">
+    <button data-fav="2c270b2dfe1a">收藏</button>
+    <button data-fb="2c270b2dfe1a" data-val="up">有用</button>
+    <button data-fb="2c270b2dfe1a" data-val="down">没用</button>
+    <a href="https://www.jiemian.com/article/15439048.html" target="_blank" rel="noopener">原文 ↗</a>
+  </div>
+</article>
+</section><section class="sec" id="tech">
+  <div class="sec-head">
+    <span class="sec-idx">04</span>
+    <h2 class="sec-name">科技与未来</h2>
+    <span class="sec-en">TECH</span>
+  </div>
+  <p class="sec-blurb">AI、半导体、航天与前沿科学</p>
+  <article class="it major" id="i-c077ea3b9772" data-k="华为预计2026年营收破万亿，昇腾发货超百万 华为轮值董事长徐直军称，2026年公司经营规模有望首次突破一万亿元人民币。 12月11日，华为在官方社区“心声社区”发布徐直军在“2026全球核心供应伙伴大会”上的讲话。他表示，华为“经受住了最严峻的考验”，今年经营稳健，规模有望超过历史最高值、突破万亿人民币，整体好于预期。算力方面，昇腾芯片2026年发货量突破百万，大幅超出年初预期，未来五年有望取得10倍增长，并以“几乎一年一代、算力翻倍”的节奏演进。但他同时说，未来几年制约华为发展的主要短板仍是供应不足。终端方面，鸿蒙终端已突破1亿；受存储涨价和全球消费低迷影响，明后年可能遇到暂时困难。华为还将打造AIDC（人工智能数据中心）整体解决方案，推进800V直流供电方案成熟与应用。 华为2020年营收曾达8914亿元的历史高点，此后受美国出口管制影响，消费者业务大幅收缩，营收连续数年承压。昇腾是华为自研的AI训练与推理芯片系列，被外界视为英伟达产品在中国市场的替代选项之一。徐直军此番表态，是华为在芯片供应受限背景下首次给出万亿级营收预期，也把算力基础设施明确为公司未来十年的主攻方向。 若万亿目标兑现，华为将重回中国科技企业营收第一梯队，其结构重心也从手机转向算力与政企服务。昇腾百万级发货量意味着中国AI算力供给正在形成以华为为核心的国产链条，直接影响的客户包括国内云厂商、大模型公司和数据中心建设方。对英伟达而言，这意味着中国市场份额的持续流失；对上游存储、电源、散热等配套行业，则意味着订单结构的变化。 徐直军把“供应不足”列为最大短板，说明华为的增长瓶颈已不在需求端，而在制造与供应链。这与它同时宣布800V直流供电、AIDC整体方案形成呼应：华为正从卖单颗芯片转向卖整套数据中心基础设施，用系统集成能力对冲单点芯片的制程劣势。这是一种被管制逼出来的产业路径——以架构和工程能力弥补工艺差距，其成败取决于国内先进制程产能能否跟上。 观察点有两个：一是华为2026年年报中的实际营收与昇腾出货数据，能否印证“破万亿”和“百万片”；二是昇腾下一代芯片的发布时间与算力参数，以及国内先进制程产能的扩产进度。">
+  <h3>华为预计2026年营收破万亿，昇腾发货超百万</h3>
+  <div class="meta">经济观察网 · 12/12</div>
+  <p class="lede">华为轮值董事长徐直军称，2026年公司经营规模有望首次突破一万亿元人民币。</p>
+  <div class="body"><h4>发生了什么</h4><p>12月11日，华为在官方社区“心声社区”发布徐直军在“2026全球核心供应伙伴大会”上的讲话。他表示，华为“经受住了最严峻的考验”，今年经营稳健，规模有望超过历史最高值、突破万亿人民币，整体好于预期。算力方面，昇腾芯片2026年发货量突破百万，大幅超出年初预期，未来五年有望取得10倍增长，并以“几乎一年一代、算力翻倍”的节奏演进。但他同时说，未来几年制约华为发展的主要短板仍是供应不足。终端方面，鸿蒙终端已突破1亿；受存储涨价和全球消费低迷影响，明后年可能遇到暂时困难。华为还将打造AIDC（人工智能数据中心）整体解决方案，推进800V直流供电方案成熟与应用。</p><h4>背景</h4><p>华为2020年营收曾达8914亿元的历史高点，此后受美国出口管制影响，消费者业务大幅收缩，营收连续数年承压。昇腾是华为自研的AI训练与推理芯片系列，被外界视为英伟达产品在中国市场的替代选项之一。徐直军此番表态，是华为在芯片供应受限背景下首次给出万亿级营收预期，也把算力基础设施明确为公司未来十年的主攻方向。</p><h4>为什么值得关注</h4><p>若万亿目标兑现，华为将重回中国科技企业营收第一梯队，其结构重心也从手机转向算力与政企服务。昇腾百万级发货量意味着中国AI算力供给正在形成以华为为核心的国产链条，直接影响的客户包括国内云厂商、大模型公司和数据中心建设方。对英伟达而言，这意味着中国市场份额的持续流失；对上游存储、电源、散热等配套行业，则意味着订单结构的变化。</p><h4>更深一层</h4><p>徐直军把“供应不足”列为最大短板，说明华为的增长瓶颈已不在需求端，而在制造与供应链。这与它同时宣布800V直流供电、AIDC整体方案形成呼应：华为正从卖单颗芯片转向卖整套数据中心基础设施，用系统集成能力对冲单点芯片的制程劣势。这是一种被管制逼出来的产业路径——以架构和工程能力弥补工艺差距，其成败取决于国内先进制程产能能否跟上。</p><h4>接下来看什么</h4><p>观察点有两个：一是华为2026年年报中的实际营收与昇腾出货数据，能否印证“破万亿”和“百万片”；二是昇腾下一代芯片的发布时间与算力参数，以及国内先进制程产能的扩产进度。</p></div>
+  
+  <div class="ops">
+    <button data-fav="c077ea3b9772">收藏</button>
+    <button data-fb="c077ea3b9772" data-val="up">有用</button>
+    <button data-fb="c077ea3b9772" data-val="down">没用</button>
+    <a href="http://www.eeo.com.cn/2026/1212/1123081.shtml" target="_blank" rel="noopener">原文 ↗</a>
+  </div>
+</article><article class="it major" id="i-da265506425a" data-k="OpenAI数学团队被曝大幅降级，仅留数人维持 有爆料称OpenAI已解散数学团队，成员被通知转做“对模型更有用的事”，团队仅留两三人。 爆料者@nihilunbounded称消息来自多个可靠信源：团队并非彻底清零，而是被“大幅降级”（massively deprioritized），目前只留两三个人维持运转。OpenAI官方尚未正面回应。旁证是数学方向核心人物Sébastien Bubeck两天前在极少更新的个人YouTube频道上传26分钟回顾视频，复盘2025年8月至2026年10月的AI数学历程。OpenAI从未单独挂牌“Math Team”一级部门，该团队2026年4月OpenAI for Science拆分后挂靠在统筹核心模型训练的Frontiers组（由理论物理学家Dan Roberts统筹）及相关推理团队之下，核心规模约十几到二十人，包括清华姚班校友、UC Berkeley助理教授陈立杰等休假加盟学者。 这支团队过去两年产出密集：2025年7月，Alexander Wei等三人用通用强化学习模型达到IMO金牌水平；2026年5月，陈立杰借助内部模型推翻困扰离散几何界80年的Erdős单位距离猜想；9月，约1万个并发Agent协作88小时，宣称攻克三维纳维-斯托克斯方程并完成Lean形式化验证；12月4日又放出177页预印本，宣称反证四维光滑庞加莱猜想。同期，Anthropic研究员Levent Alpöge带内部版Claude抢先完成黎曼猜想的Lean形式化证明。 若爆料属实，这是OpenAI在数学这一“推理能力试验场”上的战略收缩，信号意义大于人员变动本身。它影响的是AI for Science这条赛道上的高校学者、研究机构和竞争对手：顶尖数学家以休假身份加盟AI公司的模式可能降温，而Anthropic在形式化证明上的领先会被放大。对关注AI推理能力进展的研究者而言，OpenAI后续是否仍维持高频数学产出，是判断其模型路线的重要指标。 爆料者的解读是“内部模型已不需要人类数学家”，但这只是推论。更可验证的机制是：AI公司的数学团队本质上是模型能力的“陪练”和验证者，一旦模型能自主生成并形式化验证证明，人类学者的边际价值就从“解题”转向“定义问题”和“核验”。团队被降级而非裁撤，恰好说明这种职能正在被并入核心模型训练流程，而非消失。 两个观察点：一是OpenAI是否就团队变动给出官方说明，以及openai/math仓库后续是否继续更新；二是Bubeck等核心成员的去向与公开活动，可作为团队实际状态的间接指标。">
+  <h3>OpenAI数学团队被曝大幅降级，仅留数人维持</h3>
+  <div class="meta">量子位 · 12/11</div>
+  <p class="lede">有爆料称OpenAI已解散数学团队，成员被通知转做“对模型更有用的事”，团队仅留两三人。</p>
+  <div class="body"><h4>发生了什么</h4><p>爆料者@nihilunbounded称消息来自多个可靠信源：团队并非彻底清零，而是被“大幅降级”（massively deprioritized），目前只留两三个人维持运转。OpenAI官方尚未正面回应。旁证是数学方向核心人物Sébastien Bubeck两天前在极少更新的个人YouTube频道上传26分钟回顾视频，复盘2025年8月至2026年10月的AI数学历程。OpenAI从未单独挂牌“Math Team”一级部门，该团队2026年4月OpenAI for Science拆分后挂靠在统筹核心模型训练的Frontiers组（由理论物理学家Dan Roberts统筹）及相关推理团队之下，核心规模约十几到二十人，包括清华姚班校友、UC Berkeley助理教授陈立杰等休假加盟学者。</p><h4>背景</h4><p>这支团队过去两年产出密集：2025年7月，Alexander Wei等三人用通用强化学习模型达到IMO金牌水平；2026年5月，陈立杰借助内部模型推翻困扰离散几何界80年的Erdős单位距离猜想；9月，约1万个并发Agent协作88小时，宣称攻克三维纳维-斯托克斯方程并完成Lean形式化验证；12月4日又放出177页预印本，宣称反证四维光滑庞加莱猜想。同期，Anthropic研究员Levent Alpöge带内部版Claude抢先完成黎曼猜想的Lean形式化证明。</p><h4>为什么值得关注</h4><p>若爆料属实，这是OpenAI在数学这一“推理能力试验场”上的战略收缩，信号意义大于人员变动本身。它影响的是AI for Science这条赛道上的高校学者、研究机构和竞争对手：顶尖数学家以休假身份加盟AI公司的模式可能降温，而Anthropic在形式化证明上的领先会被放大。对关注AI推理能力进展的研究者而言，OpenAI后续是否仍维持高频数学产出，是判断其模型路线的重要指标。</p><h4>更深一层</h4><p>爆料者的解读是“内部模型已不需要人类数学家”，但这只是推论。更可验证的机制是：AI公司的数学团队本质上是模型能力的“陪练”和验证者，一旦模型能自主生成并形式化验证证明，人类学者的边际价值就从“解题”转向“定义问题”和“核验”。团队被降级而非裁撤，恰好说明这种职能正在被并入核心模型训练流程，而非消失。</p><h4>接下来看什么</h4><p>两个观察点：一是OpenAI是否就团队变动给出官方说明，以及openai/math仓库后续是否继续更新；二是Bubeck等核心成员的去向与公开活动，可作为团队实际状态的间接指标。</p></div>
+  
+  <div class="ops">
+    <button data-fav="da265506425a">收藏</button>
+    <button data-fb="da265506425a" data-val="up">有用</button>
+    <button data-fb="da265506425a" data-val="down">没用</button>
+    <a href="https://www.qbitai.com/2026/12/516523.html" target="_blank" rel="noopener">原文 ↗</a>
+  </div>
+</article><article class="it" id="i-d857315e05b9" data-k="谷歌发布AlphaFold Kinome与两款语音转录模型 谷歌发布AlphaFold Kinome及Gemini Transcribe 1、Live 1两款语音模型，语音转录与蛋白质信号网络预测同步推进。 AlphaFold Kinome基于AlphaFold 3，将激酶、全长目标蛋白与化学辅助因子置于同一3D空间建模。在372种人类活跃激酶盲测中，模型将正确激酶排入中位第12名，传统湿实验多肽筛选为第33名。谷歌与欧洲生物信息研究所公开超过1.5亿条预测数据，面向非商业科研免费开放。 两款语音模型方面，Gemini Transcribe 1单次最长支持8小时音频，每小时转录0.19美元；Live 1主打实时流式音频，支持88种语言，在Voice Arena流式榜错词率与实体准确率均列第一。两款模型均原生支持普通话和粤语，普通话识别准确率约每100字错7个。这意味着谷歌把语音转写拆成离线与实时两条产品线，同时将AlphaFold从静态结构预测推向细胞信号网络绘制。">
+  <h3>谷歌发布AlphaFold Kinome与两款语音转录模型</h3>
+  <div class="meta">量子位 · 12/11</div>
+  <p class="lede">谷歌发布AlphaFold Kinome及Gemini Transcribe 1、Live 1两款语音模型，语音转录与蛋白质信号网络预测同步推进。</p>
+  <div class="body"><p>AlphaFold Kinome基于AlphaFold 3，将激酶、全长目标蛋白与化学辅助因子置于同一3D空间建模。在372种人类活跃激酶盲测中，模型将正确激酶排入中位第12名，传统湿实验多肽筛选为第33名。谷歌与欧洲生物信息研究所公开超过1.5亿条预测数据，面向非商业科研免费开放。</p><p>两款语音模型方面，Gemini Transcribe 1单次最长支持8小时音频，每小时转录0.19美元；Live 1主打实时流式音频，支持88种语言，在Voice Arena流式榜错词率与实体准确率均列第一。两款模型均原生支持普通话和粤语，普通话识别准确率约每100字错7个。这意味着谷歌把语音转写拆成离线与实时两条产品线，同时将AlphaFold从静态结构预测推向细胞信号网络绘制。</p></div>
+  
+  <div class="ops">
+    <button data-fav="d857315e05b9">收藏</button>
+    <button data-fb="d857315e05b9" data-val="up">有用</button>
+    <button data-fb="d857315e05b9" data-val="down">没用</button>
+    <a href="https://www.qbitai.com/2026/12/516661.html" target="_blank" rel="noopener">原文 ↗</a>
+  </div>
+</article>
+</section><section class="sec" id="industry">
+  <div class="sec-head">
+    <span class="sec-idx">05</span>
+    <h2 class="sec-name">工业与设计</h2>
+    <span class="sec-en">INDUSTRY</span>
+  </div>
+  <p class="sec-blurb">汽车、制造、工程与工业设计</p>
+  <article class="it major" id="i-e36f427991eb" data-k="中国纯电动车全年销量首超燃油车 截至11月的12个月内，中国纯电动车占新车注册量41%，首次超过汽油车、柴油车与普通混动之和的40%。 据能源智库Ember统计，纯电动车份额为41%，汽油车、柴油车和普通混动车合计40%，插电混动车另计，约占五分之一。单月看，纯电动车份额在4月首次反超，此后差距逐月扩大。11月纯电动车销量达89.9万辆，创单月纪录，接近当月汽油车、柴油车和普通混动车销量47.1万辆的两倍。这一反超发生在市场收缩期：2026年前11个月中国汽车总销量同比下降22%，纯电动车销量仅下降2.7%。Ember东亚负责人杨碧清表示，在购置税减免减半后仍出现这种势头，说明中国电动车市场已真正由消费者驱动。 中国此前长期以购置税全额免征扶持电动车。2025年该政策为全额免征，2026年调整为减半征收，并设有上限。2024年12月，Ember统计的汽油车、柴油车和普通混动车份额还为52%。政策退坡通常被预期会压低销量，但纯电动车份额反而继续上升，说明价格、车型供给和充电条件等因素已在替代补贴的作用。欧盟在截至10月的12个月内也出现类似交叉：纯电动车23%，纯汽油车22%。 对石油需求的影响已经可以量化。Ember估算，中国道路上已有的纯电动车和插电混动车每年替代约3.19亿桶原油，按材料给出的价格折算约合316亿美元。对石油出口国和炼油行业而言，这意味着中国这个全球最大汽车市场的增量需求正在转向电力。对车企而言，燃油车在中国不仅份额下滑，绝对销量也在收缩，不足以覆盖车辆报废，燃油车保有量开始净减少。对电网和充电基础设施来说，压力则相应上升。 这一交叉揭示了政策退坡与市场接力的关系。补贴减半后纯电动车销量仅下降2.7%，远小于整体市场22%的降幅，说明补贴已不是主要变量，消费者选择更多由车价、使用成本和产品供给决定。另一层是存量替代机制：燃油车销量低于报废量时，保有量开始下降，石油需求的下滑会自我强化，而不只是新车份额的变化。 观察两个可验证的节点：一是2026年全年数据公布后，纯电动车年度份额能否稳定在40%以上；二是购置税减半政策在2027年是否进一步调整，以及届时月度销量是否出现明显波动。">
+  <h3>中国纯电动车全年销量首超燃油车</h3>
+  <div class="meta">Electrek · 12/12</div>
+  <p class="lede">截至11月的12个月内，中国纯电动车占新车注册量41%，首次超过汽油车、柴油车与普通混动之和的40%。</p>
+  <div class="body"><h4>发生了什么</h4><p>据能源智库Ember统计，纯电动车份额为41%，汽油车、柴油车和普通混动车合计40%，插电混动车另计，约占五分之一。单月看，纯电动车份额在4月首次反超，此后差距逐月扩大。11月纯电动车销量达89.9万辆，创单月纪录，接近当月汽油车、柴油车和普通混动车销量47.1万辆的两倍。这一反超发生在市场收缩期：2026年前11个月中国汽车总销量同比下降22%，纯电动车销量仅下降2.7%。Ember东亚负责人杨碧清表示，在购置税减免减半后仍出现这种势头，说明中国电动车市场已真正由消费者驱动。</p><h4>背景</h4><p>中国此前长期以购置税全额免征扶持电动车。2025年该政策为全额免征，2026年调整为减半征收，并设有上限。2024年12月，Ember统计的汽油车、柴油车和普通混动车份额还为52%。政策退坡通常被预期会压低销量，但纯电动车份额反而继续上升，说明价格、车型供给和充电条件等因素已在替代补贴的作用。欧盟在截至10月的12个月内也出现类似交叉：纯电动车23%，纯汽油车22%。</p><h4>为什么值得关注</h4><p>对石油需求的影响已经可以量化。Ember估算，中国道路上已有的纯电动车和插电混动车每年替代约3.19亿桶原油，按材料给出的价格折算约合316亿美元。对石油出口国和炼油行业而言，这意味着中国这个全球最大汽车市场的增量需求正在转向电力。对车企而言，燃油车在中国不仅份额下滑，绝对销量也在收缩，不足以覆盖车辆报废，燃油车保有量开始净减少。对电网和充电基础设施来说，压力则相应上升。</p><h4>更深一层</h4><p>这一交叉揭示了政策退坡与市场接力的关系。补贴减半后纯电动车销量仅下降2.7%，远小于整体市场22%的降幅，说明补贴已不是主要变量，消费者选择更多由车价、使用成本和产品供给决定。另一层是存量替代机制：燃油车销量低于报废量时，保有量开始下降，石油需求的下滑会自我强化，而不只是新车份额的变化。</p><h4>接下来看什么</h4><p>观察两个可验证的节点：一是2026年全年数据公布后，纯电动车年度份额能否稳定在40%以上；二是购置税减半政策在2027年是否进一步调整，以及届时月度销量是否出现明显波动。</p></div>
+  
+  <div class="ops">
+    <button data-fav="e36f427991eb">收藏</button>
+    <button data-fb="e36f427991eb" data-val="up">有用</button>
+    <button data-fb="e36f427991eb" data-val="down">没用</button>
+    <a href="https://electrek.co/2026/12/11/fully-electric-cars-just-outsold-ice-cars-in-china-over-12-months/" target="_blank" rel="noopener">原文 ↗</a>
+  </div>
+</article><article class="it" id="i-be10ed2ac4a3" data-k="美众议院通过法案，拟禁中国汽车入美15年 美国众议院以口头一致表决通过《联网车辆安全法》，拟禁止中国汽车进入美国15年。 该法案以国家安全为由，禁止中国汽车以任何形式进入美国，包括加拿大人驾车跨境入境；适用范围覆盖中资持股超过20%的公司。法案由密歇根州众议员约翰·穆勒纳尔与黛比·丁格尔提出，参议院版本由伯尼·莫雷诺与埃莉萨·斯洛特金提出，四位初始提案人中有三位来自美国汽车工业重镇密歇根州，莫雷诺本人是汽车经销商。法案在通过前已获167名共同提案人支持。 法案走快速通道，需参议院在今年年底前一致同意；肯塔基州参议员兰德·保罗已表示反对，若其坚持，法案将无法通过。Electrek的评论认为，该法案只会让美国消费者买车更贵、更晚接触先进技术，并加速美国汽车业在全球的边缘化——这是评论判断，不是法案文本内容。">
+  <h3>美众议院通过法案，拟禁中国汽车入美15年</h3>
+  <div class="meta">Electrek · 12/11</div>
+  <p class="lede">美国众议院以口头一致表决通过《联网车辆安全法》，拟禁止中国汽车进入美国15年。</p>
+  <div class="body"><p>该法案以国家安全为由，禁止中国汽车以任何形式进入美国，包括加拿大人驾车跨境入境；适用范围覆盖中资持股超过20%的公司。法案由密歇根州众议员约翰·穆勒纳尔与黛比·丁格尔提出，参议院版本由伯尼·莫雷诺与埃莉萨·斯洛特金提出，四位初始提案人中有三位来自美国汽车工业重镇密歇根州，莫雷诺本人是汽车经销商。法案在通过前已获167名共同提案人支持。</p><p>法案走快速通道，需参议院在今年年底前一致同意；肯塔基州参议员兰德·保罗已表示反对，若其坚持，法案将无法通过。Electrek的评论认为，该法案只会让美国消费者买车更贵、更晚接触先进技术，并加速美国汽车业在全球的边缘化——这是评论判断，不是法案文本内容。</p></div>
+  
+  <div class="ops">
+    <button data-fav="be10ed2ac4a3">收藏</button>
+    <button data-fb="be10ed2ac4a3" data-val="up">有用</button>
+    <button data-fb="be10ed2ac4a3" data-val="down">没用</button>
+    <a href="https://electrek.co/2026/12/10/house-passes-bill-to-make-cars-more-expensive-hasten-us-autos-demise/" target="_blank" rel="noopener">原文 ↗</a>
+  </div>
+</article>
+</section><section class="sec" id="thought">
+  <div class="sec-head">
+    <span class="sec-idx">06</span>
+    <h2 class="sec-name">思想与文明</h2>
+    <span class="sec-en">THOUGHT</span>
+  </div>
+  <p class="sec-blurb">哲学、历史、文化与观念之争</p>
+  <article class="it major" id="i-ca137634d599" data-k="丘成桐评AI破解黎曼猜想：数学进入新纪元 菲尔兹奖得主丘成桐称，AI破解黎曼猜想的宣称是伟大贡献，震动世界，数学进入新纪元。 12月11日，丘成桐在北京出席“《财经》年会2027：预测与战略暨2026财富管理论坛”时作出上述表示。他说：“听到这个消息，我感到非常兴奋。”但他同时强调，AI仍是一个工具，目标是求真，凡能帮助更快接近真理的工具都应在合理范围内使用。他指出，AI虽有逻辑推理能力，但无法提出有价值的问题或实现观念跃迁，比解题更重要的是方向选择。他呼吁产学研界达成共识，支持基础科学、专用模型开发和年轻人培养，并允许人慢慢思考、自由探索。 黎曼猜想是数学界悬而未决的核心难题，自1859年提出以来无人证明。近年来，AI在数学领域应用加速，如DeepMind的AlphaTensor发现新算法。此次“AI破解”宣称尚未经同行评议，丘成桐的评论是首次公开回应。他长期倡导基础科学，曾表示中国应加强原创性研究。 若AI真能解决重大猜想，将改变数学研究范式，加速科学发现。对数学界，需重新评估AI角色；对产业界，专用模型开发或成新方向；对中国，年轻数学家借助AI发展自主理论是机遇。丘成桐的呼吁可能影响科研政策与资源分配。 此事揭示AI在基础科学中的双重角色：既是高效工具，也可能引发对“机器能否创造知识”的争论。丘成桐的立场代表主流科学界观点——AI辅助而非替代人类直觉。这反映了技术扩散中，工具理性与价值理性的张力，以及科研评价体系需适应慢思考与自由探索。 关注该AI破解宣称的同行评议结果，以及丘成桐倡议的产学研共识是否形成具体政策或资助计划。">
+  <h3>丘成桐评AI破解黎曼猜想：数学进入新纪元</h3>
+  <div class="meta">中新网·文化 · 12/11</div>
+  <p class="lede">菲尔兹奖得主丘成桐称，AI破解黎曼猜想的宣称是伟大贡献，震动世界，数学进入新纪元。</p>
+  <div class="body"><h4>发生了什么</h4><p>12月11日，丘成桐在北京出席“《财经》年会2027：预测与战略暨2026财富管理论坛”时作出上述表示。他说：“听到这个消息，我感到非常兴奋。”但他同时强调，AI仍是一个工具，目标是求真，凡能帮助更快接近真理的工具都应在合理范围内使用。他指出，AI虽有逻辑推理能力，但无法提出有价值的问题或实现观念跃迁，比解题更重要的是方向选择。他呼吁产学研界达成共识，支持基础科学、专用模型开发和年轻人培养，并允许人慢慢思考、自由探索。</p><h4>背景</h4><p>黎曼猜想是数学界悬而未决的核心难题，自1859年提出以来无人证明。近年来，AI在数学领域应用加速，如DeepMind的AlphaTensor发现新算法。此次“AI破解”宣称尚未经同行评议，丘成桐的评论是首次公开回应。他长期倡导基础科学，曾表示中国应加强原创性研究。</p><h4>为什么值得关注</h4><p>若AI真能解决重大猜想，将改变数学研究范式，加速科学发现。对数学界，需重新评估AI角色；对产业界，专用模型开发或成新方向；对中国，年轻数学家借助AI发展自主理论是机遇。丘成桐的呼吁可能影响科研政策与资源分配。</p><h4>更深一层</h4><p>此事揭示AI在基础科学中的双重角色：既是高效工具，也可能引发对“机器能否创造知识”的争论。丘成桐的立场代表主流科学界观点——AI辅助而非替代人类直觉。这反映了技术扩散中，工具理性与价值理性的张力，以及科研评价体系需适应慢思考与自由探索。</p><h4>接下来看什么</h4><p>关注该AI破解宣称的同行评议结果，以及丘成桐倡议的产学研共识是否形成具体政策或资助计划。</p></div>
+  
+  <div class="ops">
+    <button data-fav="ca137634d599">收藏</button>
+    <button data-fb="ca137634d599" data-val="up">有用</button>
+    <button data-fb="ca137634d599" data-val="down">没用</button>
+    <a href="https://www.chinanews.com.cn/cul/2026/12-11/10747261.shtml" target="_blank" rel="noopener">原文 ↗</a>
+  </div>
+</article>
+</section><section class="deep" id="deep">
+  <div class="kicker">本周深度观察</div>
+  <h2>AI破解黎曼猜想，数学新纪元还是炒作？</h2>
+  <p class="lead">菲尔兹奖得主丘成桐称AI破解黎曼猜想的宣称是伟大贡献，震动世界。但OpenAI数学团队被曝大幅降级，仅留数人维持。两则新闻并置，揭示AI在基础科学中的角色争议：是工具革命还是过度承诺？这关乎我们如何理解AI的能力边界与科学进步的真实路径。</p>
+  <h4>背景</h4><p>黎曼猜想是数学界最著名的未解难题，关乎素数分布，自1859年提出至今悬而未决。AI破解它意味着什么？首先需澄清：目前并无公认的AI证明。丘成桐的评论可能针对某项宣称，但数学证明需经同行严格验证。AI在数学中的应用已有先例，如AlphaFold解决蛋白质折叠，但数学证明需要逻辑严密性，AI的“黑箱”特性带来可信度挑战。同时，OpenAI数学团队缩编，反映商业公司对基础研究的投入波动。这背后是AI在科学发现中角色的根本问题：AI是辅助工具还是独立发现者？科学界对此尚无共识。</p><h4>时间线</h4><ul><li><span class="w">1859年</span>黎曼提出猜想，成为数学界最高峰</li><li><span class="w">2020年</span>AlphaFold2在蛋白质结构预测中取得突破</li><li><span class="w">2023年</span>GPT-4等大模型展示数学推理能力，但常出错</li><li><span class="w">2026年12月</span>丘成桐评论AI破解黎曼猜想的宣称</li><li><span class="w">2026年12月</span>爆料称OpenAI数学团队解散，仅留数人</li></ul><h4>核心矛盾</h4><ul><li><span class="w">丘成桐与数学界</span>AI宣称的证明是否经得起同行验证？</li><li><span class="w">OpenAI与基础研究</span>商业公司是否应维持长期无直接回报的数学团队？</li><li><span class="w">AI黑箱与数学严谨性</span>AI生成的证明如何确保逻辑严密可检验？</li><li><span class="w">公众期待与科学现实</span>媒体渲染的“新纪元”是否过度放大了个案？</li></ul><h4>不同立场</h4><div><div class="vw"><b>乐观派</b>AI能处理海量数学对象，发现人类忽视的模式，黎曼猜想突破只是时间问题，将开启数学新范式。</div><div class="vw"><b>怀疑派</b>数学证明需要可理解的逻辑链，AI的黑箱输出无法替代人类验证，宣称突破多为炒作。</div><div class="vw"><b>工具派</b>AI是强大辅助工具，能加速猜想探索，但最终证明仍需人类数学家完成，二者协作才是正途。</div><div class="vw"><b>制度派</b>OpenAI团队缩编暴露商业公司对基础研究的短视，AI数学突破需公共资金和学术机构主导。</div></div><h4>延伸阅读</h4><ul><li><b>《黎曼猜想》</b>　John Derbyshire　了解猜想的历史与数学意义</li><li><b>《AI 3.0》</b>　Melanie Mitchell　剖析AI能力边界与黑箱问题</li><li><b>《数学：确定性的丧失》</b>　Morris Kline　反思数学证明与真理的哲学</li></ul>
+</section><div id="noresult" class="hidden" style="margin:40px 0;color:var(--ink3);font-size:14px">没有匹配的内容。</div></main><footer><div class="wrap">
+  13 篇，全部由 AI 依据本周公开报道撰写；数字与事实以其链接的原文为准。<br>
+  12月12日 生成 · 处理 635 篇报道 · 36k tokens<br>
+  <a href="../archive.html">往期</a><a href="../thinking.html">思想档案</a>
+</div></footer>
+<script>window.WB_ISSUE="2026-W50";</script>
+<script>
+(function(){
+  var D=document.documentElement;
+  try{var t=localStorage.getItem('wb-theme');
+    if(t) D.setAttribute('data-theme',t);
+    else if(window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches) D.setAttribute('data-theme','dark');
+  }catch(e){}
+  var tb=document.getElementById('theme');
+  if(tb) tb.addEventListener('click',function(){
+    var n = D.getAttribute('data-theme')==='dark'?'light':'dark';
+    D.setAttribute('data-theme',n);
+    try{localStorage.setItem('wb-theme',n);}catch(e){}
+  });
+
+  function ls(k,d){try{return JSON.parse(localStorage.getItem(k))||d}catch(e){return d}}
+  function save(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+  var favs=ls('wb-fav',[]), likes=ls('wb-like',{});
+  function sync(){
+    document.querySelectorAll('[data-fav]').forEach(function(b){
+      b.classList.toggle('on', favs.indexOf(b.dataset.fav)>=0);
+    });
+    document.querySelectorAll('[data-fb]').forEach(function(b){
+      b.classList.toggle('on', likes[b.dataset.fb]===b.dataset.val);
+    });
+  }
+  document.addEventListener('click',function(e){
+    var f=e.target.closest('[data-fav]');
+    if(f){ var k=f.dataset.fav, i=favs.indexOf(k);
+      if(i>=0) favs.splice(i,1); else favs.push(k);
+      save('wb-fav',favs); sync(); return; }
+    var b=e.target.closest('[data-fb]');
+    if(b){ var k2=b.dataset.fb; likes[k2] = likes[k2]===b.dataset.val ? '' : b.dataset.val;
+      save('wb-like',likes); sync(); return; }
+  });
+  sync();
+
+  var sb=document.getElementById('sbtn'), sw=document.getElementById('searchwrap'), si=document.getElementById('search');
+  if(sb) sb.addEventListener('click',function(){
+    sw.classList.toggle('hidden'); if(!sw.classList.contains('hidden')) si.focus();
+  });
+  if(si) si.addEventListener('input',function(){
+    var v=si.value.trim().toLowerCase(), any=false;
+    document.querySelectorAll('article.it').forEach(function(a){
+      var hit = !v || (a.dataset.k||'').toLowerCase().indexOf(v)>=0;
+      a.classList.toggle('hidden', v && !hit); if(hit) any=true;
+    });
+    document.querySelectorAll('section.sec').forEach(function(s){
+      var vis=s.querySelectorAll('article.it:not(.hidden)').length;
+      s.classList.toggle('hidden', !!v && vis===0);
+    });
+    var nr=document.getElementById('noresult'); if(nr) nr.classList.toggle('hidden', any || !v);
+  });
+
+  var fb=document.getElementById('favfilter');
+  if(fb) fb.addEventListener('click',function(){
+    var on=document.body.classList.toggle('fav-only');
+    document.querySelectorAll('article.it').forEach(function(a){
+      a.classList.toggle('hidden', on && favs.indexOf(a.id.slice(2))<0);
+    });
+    document.querySelectorAll('section.sec').forEach(function(s){
+      s.classList.toggle('hidden', on && s.querySelectorAll('article.it:not(.hidden)').length===0);
+    });
+    fb.classList.toggle('on',on);
+  });
+})();
+</script>
+</body>
+</html>
