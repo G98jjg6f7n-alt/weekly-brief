@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>WEEKLY BRIEF · 2026-W51</title>
+<meta name="description" content="日本把长期冲突写进社会准备，美国则用立法切断中国汽车，安全逻辑正从军事扩展到产业与日常。财政增收不增支、数据中心转向燃气，说明各国都在为更长的消耗期重新分配资源。">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#efe7d5">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%2317120c'/><text x='50' y='70' font-size='54' text-anchor='middle' fill='%23fff' font-family='serif'>W</text></svg>">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --paper:#efe7d5; --paper2:#e7dcc4; --ink:#17120c; --ink2:#463c31; --ink3:#8b7f6d;
+  --rule:rgba(23,18,12,.16); --rule2:rgba(23,18,12,.52); --accent:#a63325;
+  --serif:"Songti SC","Noto Serif SC",ui-serif,Georgia,"Times New Roman",serif;
+  --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Segoe UI",Roboto,sans-serif;
+  --disp:"HelveticaNeue-CondensedBold","Helvetica Neue Condensed Bold","Arial Narrow","PingFang SC",Impact,sans-serif;
+  --mono:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace;
+  --w:680px;
+}
+html[data-theme="dark"]{
+  --paper:#141110; --paper2:#1d1916; --ink:#efe6d3; --ink2:#bdb2a0; --ink3:#7f7567;
+  --rule:rgba(239,230,211,.17); --rule2:rgba(239,230,211,.46); --accent:#dc6d56;
+}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--serif);
+  font-size:16.5px;line-height:1.95;-webkit-font-smoothing:antialiased;
+  background-image:radial-gradient(rgba(23,18,12,.05) .6px,transparent .7px);
+  background-size:4px 4px}
+html[data-theme="dark"] body{background-image:radial-gradient(rgba(255,255,255,.035) .6px,transparent .7px)}
+body::after{content:"";position:fixed;inset:11px;border:1px solid var(--rule);pointer-events:none;z-index:80}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;font-size:inherit;cursor:pointer;background:none;border:none;color:inherit}
+::selection{background:var(--accent);color:var(--paper)}
+.wrap{max-width:var(--w);margin:0 auto;padding:0 22px}
+
+/* 刊头 */
+header.mast{padding-top:20px}
+.mast-top{display:flex;justify-content:space-between;align-items:baseline;gap:12px;
+  padding-bottom:9px;border-bottom:1px solid var(--rule2)}
+.brand{font-family:var(--disp);font-size:13px;letter-spacing:.16em;text-transform:uppercase}
+.brand:before{content:"";display:inline-block;width:7px;height:7px;background:var(--accent);margin-right:9px;vertical-align:1px}
+.issue{font-family:var(--mono);font-size:9.5px;letter-spacing:.2em;color:var(--ink3);text-transform:uppercase}
+.title-block{text-align:center;padding:24px 0 6px}
+h1.mast-title{font-family:var(--disp);font-weight:700;margin:0;line-height:.88;
+  font-size:clamp(38px,12.5vw,62px);letter-spacing:-.015em;text-transform:uppercase}
+.mast-sub{font-family:var(--mono);font-size:9.5px;letter-spacing:.34em;color:var(--ink3);
+  text-transform:uppercase;margin-top:14px}
+.dateline{display:flex;align-items:center;gap:12px;margin-top:14px;
+  font-family:var(--mono);font-size:10px;letter-spacing:.2em;color:var(--ink2)}
+.dateline:before,.dateline:after{content:"";flex:1;height:1px;background:var(--rule2)}
+
+/* 索引条 */
+nav.ticker{display:flex;overflow-x:auto;margin-top:18px;border-top:1px solid var(--rule2);
+  -webkit-mask-image:linear-gradient(90deg,#000 86%,transparent);mask-image:linear-gradient(90deg,#000 86%,transparent);
+  border-bottom:1px solid var(--rule2);background:var(--paper2);
+  scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.ticker::-webkit-scrollbar{display:none}
+nav.ticker a{flex:0 0 auto;font-family:var(--sans);font-size:11.5px;letter-spacing:.1em;
+  padding:10px 15px;color:var(--ink2);border-right:1px solid var(--rule);white-space:nowrap}
+nav.ticker a:first-child{padding-left:0;margin-left:22px;border-right:none}
+nav.ticker a:first-child:before{content:"—";margin-right:10px;color:var(--accent)}
+nav.ticker a:hover{background:var(--ink);color:var(--paper)}
+
+/* 按钮 */
+.btn{display:inline-block;font-family:var(--sans);font-size:11px;letter-spacing:.1em;
+  border:1px solid var(--rule2);padding:6px 12px;line-height:1.3;color:var(--ink);
+  background:transparent;white-space:nowrap}
+.btn:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.btn.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.tools{display:flex;flex-wrap:wrap;gap:7px;justify-content:flex-end;margin-top:13px}
+input.search{width:100%;font-family:var(--mono);font-size:13px;letter-spacing:.05em;
+  padding:10px 12px;border:1px solid var(--rule2);background:transparent;color:var(--ink);
+  outline:none;margin-top:12px}
+input.search:focus{border-color:var(--accent)}
+
+/* 导语 */
+.standfirst{margin:30px 0 0;padding:18px 0 20px;border-top:2px solid var(--ink);border-bottom:1px solid var(--rule2)}
+.lab{font-family:var(--sans);font-size:9.5px;letter-spacing:.28em;text-transform:uppercase;color:var(--accent)}
+.standfirst p{font-family:var(--serif);font-size:18.5px;line-height:1.85;margin:10px 0 0}
+.count{font-family:var(--mono);font-size:9.5px;letter-spacing:.18em;color:var(--ink3);
+  text-transform:uppercase;margin-top:14px}
+
+/* 栏目 */
+section.sec{margin-top:44px}
+.sec-head{display:flex;align-items:flex-end;gap:13px;border-top:3px double var(--rule2);padding-top:15px}
+.sec-idx{font-family:var(--disp);font-size:36px;line-height:.78;color:var(--accent);letter-spacing:-.02em}
+.sec-name{font-family:var(--serif);font-size:25px;font-weight:700;line-height:1.12;letter-spacing:-.01em}
+.sec-en{font-family:var(--mono);font-size:9px;letter-spacing:.26em;color:var(--ink3);
+  margin-left:auto;padding-bottom:5px}
+.sec-blurb{font-family:var(--sans);font-size:12px;color:var(--ink3);margin:7px 0 0;letter-spacing:.02em}
+
+/* 单条报道 */
+article.it{margin:0;padding:26px 0 30px;border-bottom:1px solid var(--rule)}
+section.sec article.it:first-of-type{padding-top:22px}
+article.it h3{font-family:var(--serif);font-size:21px;font-weight:700;line-height:1.42;
+  margin:0;letter-spacing:-.012em}
+article.it.major h3{font-size:26px;line-height:1.34}
+article.it h3 a:hover{color:var(--accent)}
+article.it .meta{font-family:var(--mono);font-size:9.5px;letter-spacing:.18em;color:var(--ink3);
+  margin-top:10px;text-transform:uppercase}
+article.it .lede{font-family:var(--serif);font-size:17.5px;line-height:1.85;margin:15px 0 0}
+article.it .body p{font-size:16.5px;line-height:2.02;color:var(--ink2);margin:14px 0 0}
+article.it .body h4{font-family:var(--sans);font-size:10px;font-weight:600;letter-spacing:.26em;
+  color:var(--accent);margin:26px 0 3px;text-transform:uppercase;display:flex;align-items:center;gap:8px}
+article.it .body h4:before{content:"";width:6px;height:6px;background:var(--accent);flex:0 0 auto}
+article.it.major .body p{color:var(--ink)}
+.tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:18px}
+.tags span{font-family:var(--mono);font-size:9.5px;letter-spacing:.06em;border:1px solid var(--rule);
+  padding:2px 7px;color:var(--ink3)}
+.ops{display:flex;flex-wrap:wrap;gap:7px;margin-top:13px}
+.ops button,.ops a{font-family:var(--sans);font-size:10.5px;letter-spacing:.1em;border:1px solid var(--rule);
+  padding:5px 11px;color:var(--ink3);line-height:1.45}
+.ops button:hover,.ops a:hover{border-color:var(--ink);color:var(--ink)}
+.ops button.on{border-color:var(--accent);color:var(--accent)}
+.hidden{display:none!important}
+
+/* 深度观察 */
+section.deep{margin-top:64px;border-top:3px double var(--rule2);padding-top:20px}
+section.deep .kicker{font-family:var(--sans);font-size:9.5px;letter-spacing:.28em;color:var(--accent);text-transform:uppercase}
+section.deep h2{font-family:var(--serif);font-size:28px;line-height:1.38;margin:12px 0 0;font-weight:700;letter-spacing:-.015em}
+section.deep .lead{font-family:var(--serif);font-size:18px;line-height:1.85;color:var(--ink2);margin:14px 0 0}
+section.deep h4{font-family:var(--sans);font-size:9.5px;letter-spacing:.26em;color:var(--accent);
+  text-transform:uppercase;margin:30px 0 6px;font-weight:600;display:flex;align-items:center;gap:8px}
+section.deep h4:before{content:"";width:6px;height:6px;background:var(--accent)}
+section.deep p{font-size:16.5px;line-height:2;color:var(--ink2);margin:0}
+section.deep ul{list-style:none;padding:0;margin:0}
+section.deep li{font-size:15.5px;line-height:1.85;color:var(--ink2);padding:9px 0;border-bottom:1px solid var(--rule)}
+section.deep li:last-child{border-bottom:none}
+section.deep li .w{font-family:var(--mono);font-size:9.5px;letter-spacing:.14em;color:var(--ink3);display:block;margin-bottom:1px}
+section.deep .vw{padding:11px 0;border-bottom:1px solid var(--rule)}
+section.deep .vw:last-child{border-bottom:none}
+section.deep .vw b{display:block;font-family:var(--sans);font-size:12.5px;color:var(--ink);margin-bottom:3px;letter-spacing:.02em}
+
+/* 页脚 */
+footer{margin-top:60px;border-top:3px double var(--rule2);padding:16px 0 70px;
+  font-family:var(--mono);font-size:10px;letter-spacing:.1em;color:var(--ink3);line-height:2.1}
+footer a{border-bottom:1px solid var(--rule);margin-right:18px}
+footer a:hover{color:var(--ink)}
+
+/* 归档 / 思想档案 */
+main.page{padding-top:14px}
+h1.title{font-family:var(--serif);font-size:clamp(34px,10vw,52px);font-weight:700;margin:26px 0 6px;
+  line-height:1;letter-spacing:.02em}
+p.sub{font-family:var(--sans);font-size:12.5px;color:var(--ink3);margin:0 0 18px}
+ul.archlist{list-style:none;padding:0;margin:24px 0 0;border-top:1px solid var(--rule2)}
+ul.archlist li{border-bottom:1px solid var(--rule)}
+ul.archlist a{display:flex;justify-content:space-between;align-items:baseline;gap:14px;padding:14px 0;font-size:15px;line-height:1.7}
+ul.archlist a:hover .t{color:var(--accent)}
+ul.archlist .w{font-family:var(--mono);font-size:10px;letter-spacing:.14em;color:var(--accent);flex:0 0 auto}
+ul.archlist .t{flex:1;color:var(--ink2)}
+.hit{padding:13px 0;border-bottom:1px solid var(--rule)}
+.hit b{font-size:15.5px;font-weight:700}
+.hit span{display:block;font-family:var(--mono);font-size:9.5px;letter-spacing:.14em;color:var(--ink3);margin-top:4px}
+
+@media (max-width:520px){
+  body::after{inset:7px}
+  .wrap{padding:0 18px}
+  nav.ticker a:first-child{margin-left:18px}
+  article.it h3{font-size:19.5px}
+  article.it.major h3{font-size:23px}
+  section.deep h2{font-size:24px}
+  .standfirst p{font-size:17px}
+  h1.mast-title{font-size:clamp(34px,11.4vw,52px)}
+}
+</style>
+</head>
+<body>
+<header class="mast"><div class="wrap">
+  <div class="mast-top">
+    <span class="brand"><a href="index.html">第 51 期</a></span>
+    <span class="issue">2026-W51</span>
+  </div>
+  <div class="title-block">
+    <h1 class="mast-title">Weekly Brief</h1>
+    <div class="mast-sub">每周五 · 14 篇 · 约 22 分钟</div>
+  </div>
+  <div class="dateline"><span>12月14日 – 12月20日</span></div>
+  <div class="tools">
+    <button id="sbtn" class="btn">搜索</button>
+    <button id="favfilter" class="btn">收藏</button>
+    <button id="theme" class="btn">夜间</button>
+  </div>
+  <div id="searchwrap" class="hidden"><input id="search" class="search" type="search" placeholder="搜索标题、正文、关键词"></div>
+</div></header><nav class="ticker"><div class="wrap" style="display:flex"><a href="#world">世界与秩序</a><a href="#china">中国与社会</a><a href="#economy">经济与产业</a><a href="#tech">科技与未来</a><a href="#industry">工业与设计</a><a href="#thought">思想与文明</a><a href="#nature">自然与人类</a><a href="#deep">深度观察</a></div></nav><div class="wrap"><div class="standfirst"><span class="lab">本期主线 / In this issue</span><p>日本安保三文件把防卫预算推向GDP的3%，与美国禁中国联网汽车、稀土管制一起，指向同一件事：技术、供应链与安全正在被重新划界；而AI在数学与生物学上的进展，则显示能力跃升正从实验室走向产业。</p></div><div class="count">14 stories · 22 min</div></div><main class="wrap"><section class="sec" id="world">
+  <div class="sec-head">
+    <span class="sec-idx">01</span>
+    <h2 class="sec-name">世界与秩序</h2>
+    <span class="sec-en">WORLD</span>
+  </div>
+  <p class="sec-blurb">国际政治、外交、地缘冲突与全球治理</p>
+  <article class="it major" id="i-50dc5e0fc38b" data-k="日本发布新安保计划，要求社会为长期冲突做准备 日本内阁批准新版安保与防卫计划，称中国是最大战略挑战，并要求全社会为长期冲突做准备。 该计划由内阁于周五批准，是2022年以来国家安全战略的首次重大修订。文件称修订出于“强烈的危机感”，并指2022年版“已无法在快速变化的世界中维护日本国家利益”。计划将中国列为日本“最大的战略挑战”，要求军方、产业界和更广泛社会为旷日持久的冲突做准备，包括征用民用工厂储备弹药、量产无人机。批评者认为，这明显偏离了日本战后的和平主义。 日本战后宪法将自卫队限定为纯防御角色，但以已故前首相安倍晋三为代表的保守派领导人多年来逐步削弱这些限制，主张现行框架使日本无法应对当代安全威胁。2022年的上一版安保文件聚焦日本的反击能力和离岛防御；2022年俄罗斯全面入侵乌克兰，以及中国对台湾持续施压，共同推动了此次调整。 这一计划将影响日本军工、民用制造和供应链，涉及弹药储备与无人机量产。对地区而言，它强化了美日同盟框架下日本的军事角色，也可能加剧中日之间的安全互疑。对日本国内，它把“为冲突做准备”从军事议题扩展为全社会议题，涉及工厂、产业和公众预期。 计划的核心变化不是单纯增加预算，而是把战争准备从军队扩展到产业和社会：征用民用工厂、储备弹药、量产无人机，直接参照乌克兰战场的经验。这揭示了一种政策逻辑——在无法确定冲突何时发生的情况下，通过提前动员产业能力来形成威慑。同时，这也让日本战后和平主义的制度边界继续被重新划定。 观察点有两个：一是日本后续防卫预算的具体规模与年度分配，二是征用民用工厂、量产无人机等条款如何落地为法律和产业政策。目前尚不确定这些措施的具体时间表。">
+  <h3>日本发布新安保计划，要求社会为长期冲突做准备</h3>
+  <div class="meta">The Guardian · 12/18</div>
+  <p class="lede">日本内阁批准新版安保与防卫计划，称中国是最大战略挑战，并要求全社会为长期冲突做准备。</p>
+  <div class="body"><h4>发生了什么</h4><p>该计划由内阁于周五批准，是2022年以来国家安全战略的首次重大修订。文件称修订出于“强烈的危机感”，并指2022年版“已无法在快速变化的世界中维护日本国家利益”。计划将中国列为日本“最大的战略挑战”，要求军方、产业界和更广泛社会为旷日持久的冲突做准备，包括征用民用工厂储备弹药、量产无人机。批评者认为，这明显偏离了日本战后的和平主义。</p><h4>背景</h4><p>日本战后宪法将自卫队限定为纯防御角色，但以已故前首相安倍晋三为代表的保守派领导人多年来逐步削弱这些限制，主张现行框架使日本无法应对当代安全威胁。2022年的上一版安保文件聚焦日本的反击能力和离岛防御；2022年俄罗斯全面入侵乌克兰，以及中国对台湾持续施压，共同推动了此次调整。</p><h4>为什么值得关注</h4><p>这一计划将影响日本军工、民用制造和供应链，涉及弹药储备与无人机量产。对地区而言，它强化了美日同盟框架下日本的军事角色，也可能加剧中日之间的安全互疑。对日本国内，它把“为冲突做准备”从军事议题扩展为全社会议题，涉及工厂、产业和公众预期。</p><h4>更深一层</h4><p>计划的核心变化不是单纯增加预算，而是把战争准备从军队扩展到产业和社会：征用民用工厂、储备弹药、量产无人机，直接参照乌克兰战场的经验。这揭示了一种政策逻辑——在无法确定冲突何时发生的情况下，通过提前动员产业能力来形成威慑。同时，这也让日本战后和平主义的制度边界继续被重新划定。</p><h4>接下来看什么</h4><p>观察点有两个：一是日本后续防卫预算的具体规模与年度分配，二是征用民用工厂、量产无人机等条款如何落地为法律和产业政策。目前尚不确定这些措施的具体时间表。</p></div>
+  
+  <div class="ops">
+    <button data-fav="50dc5e0fc38b">收藏</button>
+    <button data-fb="50dc5e0fc38b" data-val="up">有用</button>
+    <button data-fb="50dc5e0fc38b" data-val="down">没用</button>
+    <a href="https://www.theguardian.com/world/2026/dec/18/japan-announces-record-defence-spending-tells-citizens-prepare-for-conflict" target="_blank" rel="noopener">原文 ↗</a>
+  </div>
+</article><article class="it major" id="i-5613b2e534fa" data-k="《科学》评出2026年度十大突破，AI数学革命居首 《科学》发布2026年度十大科学突破，“数学领域的人工智能革命”排名第一。 榜单于北京时间12月18日凌晨上线。居首的“数学领域的人工智能革命”包括：OpenAI宣称解决纳维-斯托克斯方程问题，一夜发布722份AI生成手稿，并与Anthropic各自报告反驳指数时间假设；AI还解决了悬置167年的黎曼猜想。这些成果伴随争议。其余九项包括：抗癌药daraxonrasib在500名转移性胰腺癌患者试验中把中位生存期延长至13.2个月（化疗为6.7个月）；脑机接口帮助重度瘫痪患者打字、远程工作；免疫细胞随衰老涌入大脑；北京谱仪III实验为“胶球”存在提供新证据；乙肝新药bepirovirsen使近20%服药者功能性治愈；2.8公里冰芯记录120万年气候史；中欧团队分别研制出核钟；韦布望远镜观测到早期宇宙“小红点”；纳莱迪人遗骸古蛋白分析提示样本全部属于女性。 《科学》编辑团队每年评选年度十大科学突破，包括一项冠军和九项亚军，代表当年最重大的科学发现、进展和趋势。2026年的榜单中，AI进入数学研究前沿成为最受关注的变化，而癌症治疗、脑机接口、古气候和基础物理等领域也各有进展。 这份榜单反映的不只是单项成果，而是研究方式的改变。AI在数学领域的介入可能影响科研的组织方式、验证标准和学术出版；daraxonrasib的试验数据对胰腺癌治疗有直接意义；脑机接口从实验室走向患者家中，涉及医疗和辅助技术产业；核钟则关系到时间标准的未来定义。 AI数学成果的争议点在于：成果由AI生成，但验证、解释和学术责任如何分配尚不清晰。这揭示了科研评价机制面临的新问题——当产出速度和数量远超传统同行评议的节奏，科学共同体需要新的验证方式。与此同时，脑机接口和核钟等进展显示，基础工具本身的升级正在打开新的应用空间。 可观察的节点包括：OpenAI和Anthropic相关数学成果能否通过独立验证，以及daraxonrasib后续联合疗法的试验数据。目前尚不确定这些AI数学成果的最终学术认定结果。">
+  <h3>《科学》评出2026年度十大突破，AI数学革命居首</h3>
+  <div class="meta">中新网·国际 · 12/18</div>
+  <p class="lede">《科学》发布2026年度十大科学突破，“数学领域的人工智能革命”排名第一。</p>
+  <div class="body"><h4>发生了什么</h4><p>榜单于北京时间12月18日凌晨上线。居首的“数学领域的人工智能革命”包括：OpenAI宣称解决纳维-斯托克斯方程问题，一夜发布722份AI生成手稿，并与Anthropic各自报告反驳指数时间假设；AI还解决了悬置167年的黎曼猜想。这些成果伴随争议。其余九项包括：抗癌药daraxonrasib在500名转移性胰腺癌患者试验中把中位生存期延长至13.2个月（化疗为6.7个月）；脑机接口帮助重度瘫痪患者打字、远程工作；免疫细胞随衰老涌入大脑；北京谱仪III实验为“胶球”存在提供新证据；乙肝新药bepirovirsen使近20%服药者功能性治愈；2.8公里冰芯记录120万年气候史；中欧团队分别研制出核钟；韦布望远镜观测到早期宇宙“小红点”；纳莱迪人遗骸古蛋白分析提示样本全部属于女性。</p><h4>背景</h4><p>《科学》编辑团队每年评选年度十大科学突破，包括一项冠军和九项亚军，代表当年最重大的科学发现、进展和趋势。2026年的榜单中，AI进入数学研究前沿成为最受关注的变化，而癌症治疗、脑机接口、古气候和基础物理等领域也各有进展。</p><h4>为什么值得关注</h4><p>这份榜单反映的不只是单项成果，而是研究方式的改变。AI在数学领域的介入可能影响科研的组织方式、验证标准和学术出版；daraxonrasib的试验数据对胰腺癌治疗有直接意义；脑机接口从实验室走向患者家中，涉及医疗和辅助技术产业；核钟则关系到时间标准的未来定义。</p><h4>更深一层</h4><p>AI数学成果的争议点在于：成果由AI生成，但验证、解释和学术责任如何分配尚不清晰。这揭示了科研评价机制面临的新问题——当产出速度和数量远超传统同行评议的节奏，科学共同体需要新的验证方式。与此同时，脑机接口和核钟等进展显示，基础工具本身的升级正在打开新的应用空间。</p><h4>接下来看什么</h4><p>可观察的节点包括：OpenAI和Anthropic相关数学成果能否通过独立验证，以及daraxonrasib后续联合疗法的试验数据。目前尚不确定这些AI数学成果的最终学术认定结果。</p></div>
+  
+  <div class="ops">
+    <button data-fav="5613b2e534fa">收藏</button>
+    <button data-fb="5613b2e534fa" data-val="up">有用</button>
+    <button data-fb="5613b2e534fa" data-val="down">没用</button>
+    <a href="https://www.chinanews.com.cn/gj/2026/12-18/10750926.shtml" target="_blank" rel="noopener">原文 ↗</a>
+  </div>
+</article><article class="it" id="i-b970ff5e7c86" data-k="德国联邦参议院表决设立工作组，研究是否禁止选择党 德国16个联邦州中有12个投票赞成设立联合工作组，研究禁止选择党的宪法与行政选项。 选择党在包括萨克森-安哈尔特在内的5个州被列为“已确认的右翼极端主义”组织，联邦层面的同类认定因该党上诉而推迟至明年3月。选择党州长西格蒙德在辩论中称动议是“对民主的攻击”，并警告“这种操作只会让我们更强”。">
+  <h3>德国联邦参议院表决设立工作组，研究是否禁止选择党</h3>
+  <div class="meta">The Guardian · 12/18</div>
+  <p class="lede">德国16个联邦州中有12个投票赞成设立联合工作组，研究禁止选择党的宪法与行政选项。</p>
+  <div class="body"><p>选择党在包括萨克森-安哈尔特在内的5个州被列为“已确认的右翼极端主义”组织，联邦层面的同类认定因该党上诉而推迟至明年3月。选择党州长西格蒙德在辩论中称动议是“对民主的攻击”，并警告“这种操作只会让我们更强”。</p></div>
+  
+  <div class="ops">
+    <button data-fav="b970ff5e7c86">收藏</button>
+    <button data-fb="b970ff5e7c86" data-val="up">有用</button>
+    <button data-fb="b970ff5e7c86" data-val="down">没用</button>
+    <a href="https://www.theguardian.com/world/2026/dec/18/german-states-working-group-ban-the-afd" target="_blank" rel="noopener">原文 ↗</a>
+  </div>
+</article>
+</section><section class="sec" id="china">
+  <div class="sec-head">
+    <span class="sec-idx">02</span>
+    <h2 class="sec-name">中国与社会</h2>
+    <span class="sec-en">CHINA</span>
+  </div>
+  <p class="sec-blurb">公共政策、社会结构、人口与民生</p>
+  <article class="it" id="i-70ad093433f2" data-k="住房“以旧换新”扩围，超百城落地 住房“以旧换新”已从青岛等地的早期探索，扩展为上百个城市的政策实践。 2022年下半年，青岛等地开始探索由中介优先售房，为居民换房提供保障；2023年以来，南京、郑州、深圳、上海、广州等上百个城市陆续推出相关政策。目前主要形成三种模式：中介或房企优先售房、企业收购旧房、鼓励居民自主置换。中指研究院数据显示，2026年以来，全国已有超120条相关政策落地。 在二手房交易占比持续超过新房、市场转向存量交易为主的背景下，这一政策意在打通卖旧买新通道。中央财办有关负责同志在详解中央经济工作会议精神时提出，要坚持供需双向发力，着力打通住房卖旧买新通道。">
+  <h3>住房“以旧换新”扩围，超百城落地</h3>
+  <div class="meta">经济观察网 · 12/19</div>
+  <p class="lede">住房“以旧换新”已从青岛等地的早期探索，扩展为上百个城市的政策实践。</p>
+  <div class="body"><p>2022年下半年，青岛等地开始探索由中介优先售房，为居民换房提供保障；2023年以来，南京、郑州、深圳、上海、广州等上百个城市陆续推出相关政策。目前主要形成三种模式：中介或房企优先售房、企业收购旧房、鼓励居民自主置换。中指研究院数据显示，2026年以来，全国已有超120条相关政策落地。</p><p>在二手房交易占比持续超过新房、市场转向存量交易为主的背景下，这一政策意在打通卖旧买新通道。中央财办有关负责同志在详解中央经济工作会议精神时提出，要坚持供需双向发力，着力打通住房卖旧买新通道。</p></div>
+  
+  <div class="ops">
+    <button data-fav="70ad093433f2">收藏</button>
+    <button data-fb="70ad093433f2" data-val="up">有用</button>
+    <button data-fb="70ad093433f2" data-val="down">没用</button>
+    <a href="http://www.eeo.com.cn/2026/1219/1131729.shtml" target="_blank" rel="noopener">原文 ↗</a>
+  </div>
+</article>
+</section><section class="sec" id="economy">
+  <div class="sec-head">
+    <span class="sec-idx">03</span>
+    <h2 class="sec-name">经济与产业</h2>
+    <span class="sec-en">ECONOMY</span>
+  </div>
+  <p class="sec-blurb">宏观、金融、产业链与企业竞争</p>
+  <article class="it major" id="i-d551c11e3df1" data-k="前11月财政收入增4.5%，支出仅增0.7% 财政部数据显示，1-11月全国一般公共预算收入209592亿元，同比增长4.5%，支出增长0.7%。 财政部12月18日公布，1-11月全国税收收入174121亿元，增长5.6%。分税种看，国内增值税增长5.3%，进口货物增值税、消费税增长13.9%，企业所得税增长5.5%，个人所得税增长22.3%，证券交易印花税增长44.2%。财政部将个税高增归因于补缴离岸信托个人所得税及工资薪金、股权转让所得增加，印花税高增归因于前期股市活跃。出口退税同比多退1896亿元。中央本级收入增长6.9%，地方本级收入增长2.7%；东部、中部、西部、东北地区分别增长2.8%、0.6%、4.4%、1.6%。 财政收入增速与支出增速的差距，是今年财政运行的持续特征。收入端受工业和服务业增长、外贸进口较快增长、企业利润回升支撑，税收保持5%以上增速；支出端则受制于地方财力、项目储备和化债安排，1-11月仅增长0.7%。财政部同时强调“投资于人”，社会保障和就业、教育、卫生健康、住房保障支出分别增长4.7%、1.5%、5.7%、2.6%，均高于总支出增速。 收入快于支出，意味着财政在边际上偏紧，对基建投资和部分地方项目的资金到位节奏形成约束。个税22.3%和印花税44.2%的高增，主要来自补缴、股权转让和股市活跃等一次性或阶段性因素，未必可持续，这会影响对明年收入基数的判断。对居民而言，社保、卫生健康支出增速高于总支出，说明支出结构在向民生倾斜，但绝对规模仍受总盘子限制。 这组数据揭示的是财政收入的“结构性来源”变化：增值税、企业所得税等与实体经济活动挂钩的税种保持中速增长，而个税、印花税的高增更多来自资产交易和存量补缴。换言之，收入增长中有一部分并非来自当期经济流量，而是来自财富存量和资本市场活跃度。这种结构使财政收入对股市和资产交易的敏感度上升，也意味着一旦市场降温，收入增速的支撑会减弱。 关注12月及全年财政数据中，个税和印花税高增能否延续；以及全年支出增速是否回升至预算目标附近，特别是地方本级收入2.7%的低增速是否改善。">
+  <h3>前11月财政收入增4.5%，支出仅增0.7%</h3>
+  <div class="meta">中新网·财经 · 12/18</div>
+  <p class="lede">财政部数据显示，1-11月全国一般公共预算收入209592亿元，同比增长4.5%，支出增长0.7%。</p>
+  <div class="body"><h4>发生了什么</h4><p>财政部12月18日公布，1-11月全国税收收入174121亿元，增长5.6%。分税种看，国内增值税增长5.3%，进口货物增值税、消费税增长13.9%，企业所得税增长5.5%，个人所得税增长22.3%，证券交易印花税增长44.2%。财政部将个税高增归因于补缴离岸信托个人所得税及工资薪金、股权转让所得增加，印花税高增归因于前期股市活跃。出口退税同比多退1896亿元。中央本级收入增长6.9%，地方本级收入增长2.7%；东部、中部、西部、东北地区分别增长2.8%、0.6%、4.4%、1.6%。</p><h4>背景</h4><p>财政收入增速与支出增速的差距，是今年财政运行的持续特征。收入端受工业和服务业增长、外贸进口较快增长、企业利润回升支撑，税收保持5%以上增速；支出端则受制于地方财力、项目储备和化债安排，1-11月仅增长0.7%。财政部同时强调“投资于人”，社会保障和就业、教育、卫生健康、住房保障支出分别增长4.7%、1.5%、5.7%、2.6%，均高于总支出增速。</p><h4>为什么值得关注</h4><p>收入快于支出，意味着财政在边际上偏紧，对基建投资和部分地方项目的资金到位节奏形成约束。个税22.3%和印花税44.2%的高增，主要来自补缴、股权转让和股市活跃等一次性或阶段性因素，未必可持续，这会影响对明年收入基数的判断。对居民而言，社保、卫生健康支出增速高于总支出，说明支出结构在向民生倾斜，但绝对规模仍受总盘子限制。</p><h4>更深一层</h4><p>这组数据揭示的是财政收入的“结构性来源”变化：增值税、企业所得税等与实体经济活动挂钩的税种保持中速增长，而个税、印花税的高增更多来自资产交易和存量补缴。换言之，收入增长中有一部分并非来自当期经济流量，而是来自财富存量和资本市场活跃度。这种结构使财政收入对股市和资产交易的敏感度上升，也意味着一旦市场降温，收入增速的支撑会减弱。</p><h4>接下来看什么</h4><p>关注12月及全年财政数据中，个税和印花税高增能否延续；以及全年支出增速是否回升至预算目标附近，特别是地方本级收入2.7%的低增速是否改善。</p></div>
+  
+  <div class="ops">
+    <button data-fav="d551c11e3df1">收藏</button>
+    <button data-fb="d551c11e3df1" data-val="up">有用</button>
+    <button data-fb="d551c11e3df1" data-val="down">没用</button>
+    <a href="https://www.chinanews.com.cn/cj/2026/12-18/10751329.shtml" target="_blank" rel="noopener">原文 ↗</a>
+  </div>
+</article><article class="it" id="i-499e89239238" data-k="长护险补助资金明确中央财政分担规则 财政部、国家医保局发布办法，首次以专门办法明确中央财政对居民参加长护险给予补助。 《办法》规定，长护险补助资金拨入长护险基金，用于支持完成省级长护险实施方案备案的地方。资金采取“当年预拨+次年据实结算”办法，从2026年开始下达；按政府补助与个人缴费1：1左右的比例确定共同承担的政府补助规模，中央财政再对各省分档补助。个人缴费实际费率未过渡到0.15%基准费率的省，共同补助规模按实际个人缴费收入确定；已达基准费率的省，按上年城乡居民人均可支配收入、基准费率和当年参保缴费人数确定。 这是首次以专门办法明确中央财政对居民参加长护险给予补助。有研究者认为，这解决了参保居民扩面过程中的筹资可持续性问题，为商业长护险在“保基本”之上分层发展留出空间。今年3月以来，相关制度文件已陆续出台，提出用3年左右时间基本建立适应我国基本国情的长护险制度。">
+  <h3>长护险补助资金明确中央财政分担规则</h3>
+  <div class="meta">经济观察网 · 12/19</div>
+  <p class="lede">财政部、国家医保局发布办法，首次以专门办法明确中央财政对居民参加长护险给予补助。</p>
+  <div class="body"><p>《办法》规定，长护险补助资金拨入长护险基金，用于支持完成省级长护险实施方案备案的地方。资金采取“当年预拨+次年据实结算”办法，从2026年开始下达；按政府补助与个人缴费1：1左右的比例确定共同承担的政府补助规模，中央财政再对各省分档补助。个人缴费实际费率未过渡到0.15%基准费率的省，共同补助规模按实际个人缴费收入确定；已达基准费率的省，按上年城乡居民人均可支配收入、基准费率和当年参保缴费人数确定。</p><p>这是首次以专门办法明确中央财政对居民参加长护险给予补助。有研究者认为，这解决了参保居民扩面过程中的筹资可持续性问题，为商业长护险在“保基本”之上分层发展留出空间。今年3月以来，相关制度文件已陆续出台，提出用3年左右时间基本建立适应我国基本国情的长护险制度。</p></div>
+  
+  <div class="ops">
+    <button data-fav="499e89239238">收藏</button>
+    <button data-fb="499e89239238" data-val="up">有用</button>
+    <button data-fb="499e89239238" data-val="down">没用</button>
+    <a href="http://www.eeo.com.cn/2026/1219/1131731.shtml" target="_blank" rel="noopener">原文 ↗</a>
+  </div>
+</article>
+</section><section class="sec" id="tech">
+  <div class="sec-head">
+    <span class="sec-idx">04</span>
+    <h2 class="sec-name">科技与未来</h2>
+    <span class="sec-en">TECH</span>
+  </div>
+  <p class="sec-blurb">AI、半导体、航天与前沿科学</p>
+  <article class="it major" id="i-687bc979a324" data-k="数据中心转向燃气引擎，甲烷排放或大增 多家科技公司为数据中心采用往复式燃气引擎供电，这类设备会释放大量未燃烧的甲烷。 市场情报公司Cleanview 10月的数据显示，为Anthropic、谷歌、Meta和OpenAI提供或曾计划提供算力的数据中心，至少部分电力来自往复式引擎。气候科学家Zeke Hausfather的分析称，按美国平均电网排放水平计算，这类引擎供电的数据中心每兆瓦时温室气体排放比电网供电高70%。若所有拟建项目建成并接近满负荷运行，每年可能多出数亿吨气候污染。其中规模最大的是Nscale在西弗吉尼亚州梅森县规划的至多8吉瓦离网电厂，为在建的Monarch Compute Campus供电，Anthropic已签下450亿美元算力协议。Nscale称在“完成全部项目融资期间”已“暂时放缓”该站点开发，项目具体时间目前尚不确定。 AI算力需求激增，数据中心用电量快速上升，电网接入排队和供电容量成为瓶颈。为绕开电网限制，开发商转向“表后”自建电源，即不经过公共电网、在用户侧直接发电。天然气发电设备交付快、可模块化部署，成为热门选项。往复式引擎是其中一种内燃机，常用于备用电源，但燃烧不充分时会排放甲烷。甲烷是强效温室气体，短期增温效应远高于二氧化碳。此前行业讨论多集中在数据中心用电总量，对自建燃气电源的排放特征关注较少。 若这些项目落地，新增排放将计入美国能源与气候账本，影响数据中心所在州的空气质量与减排目标。对科技公司而言，这与其公开的气候承诺形成张力，也可能招致监管和投资者审视。对天然气设备制造商和离网供电开发商，这是新的增长市场。对电网运营商，自建电源可能改变负荷分布和规划逻辑。甲烷排放的监测与核算目前仍不统一，相关数据可能成为政策争论焦点。 这揭示AI基础设施扩张与气候目标之间的结构性矛盾：算力竞争压缩了选址和供电的时间窗口，企业倾向选择最快可用的电源，而非排放最低的电源。离网自建还绕开了电网的排放核算体系，使排放责任从公共事业转移到项目层面，监管口径因此出现空白。往复式引擎的甲烷泄漏属于设备特性，不是偶发事故，这意味着排放会随运行时长线性累积，规模效应会放大气候成本。 观察Nscale西弗吉尼亚项目的融资进展与开工时间；关注Cleanview等机构后续更新的项目清单，以及美国环保署或州级监管是否对表后燃气发电的甲烷排放提出核算或限值要求。">
+  <h3>数据中心转向燃气引擎，甲烷排放或大增</h3>
+  <div class="meta">MIT Tech Review · 12/18</div>
+  <p class="lede">多家科技公司为数据中心采用往复式燃气引擎供电，这类设备会释放大量未燃烧的甲烷。</p>
+  <div class="body"><h4>发生了什么</h4><p>市场情报公司Cleanview 10月的数据显示，为Anthropic、谷歌、Meta和OpenAI提供或曾计划提供算力的数据中心，至少部分电力来自往复式引擎。气候科学家Zeke Hausfather的分析称，按美国平均电网排放水平计算，这类引擎供电的数据中心每兆瓦时温室气体排放比电网供电高70%。若所有拟建项目建成并接近满负荷运行，每年可能多出数亿吨气候污染。其中规模最大的是Nscale在西弗吉尼亚州梅森县规划的至多8吉瓦离网电厂，为在建的Monarch Compute Campus供电，Anthropic已签下450亿美元算力协议。Nscale称在“完成全部项目融资期间”已“暂时放缓”该站点开发，项目具体时间目前尚不确定。</p><h4>背景</h4><p>AI算力需求激增，数据中心用电量快速上升，电网接入排队和供电容量成为瓶颈。为绕开电网限制，开发商转向“表后”自建电源，即不经过公共电网、在用户侧直接发电。天然气发电设备交付快、可模块化部署，成为热门选项。往复式引擎是其中一种内燃机，常用于备用电源，但燃烧不充分时会排放甲烷。甲烷是强效温室气体，短期增温效应远高于二氧化碳。此前行业讨论多集中在数据中心用电总量，对自建燃气电源的排放特征关注较少。</p><h4>为什么值得关注</h4><p>若这些项目落地，新增排放将计入美国能源与气候账本，影响数据中心所在州的空气质量与减排目标。对科技公司而言，这与其公开的气候承诺形成张力，也可能招致监管和投资者审视。对天然气设备制造商和离网供电开发商，这是新的增长市场。对电网运营商，自建电源可能改变负荷分布和规划逻辑。甲烷排放的监测与核算目前仍不统一，相关数据可能成为政策争论焦点。</p><h4>更深一层</h4><p>这揭示AI基础设施扩张与气候目标之间的结构性矛盾：算力竞争压缩了选址和供电的时间窗口，企业倾向选择最快可用的电源，而非排放最低的电源。离网自建还绕开了电网的排放核算体系，使排放责任从公共事业转移到项目层面，监管口径因此出现空白。往复式引擎的甲烷泄漏属于设备特性，不是偶发事故，这意味着排放会随运行时长线性累积，规模效应会放大气候成本。</p><h4>接下来看什么</h4><p>观察Nscale西弗吉尼亚项目的融资进展与开工时间；关注Cleanview等机构后续更新的项目清单，以及美国环保署或州级监管是否对表后燃气发电的甲烷排放提出核算或限值要求。</p></div>
+  
+  <div class="ops">
+    <button data-fav="687bc979a324">收藏</button>
+    <button data-fb="687bc979a324" data-val="up">有用</button>
+    <button data-fb="687bc979a324" data-val="down">没用</button>
+    <a href="https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/" target="_blank" rel="noopener">原文 ↗</a>
+  </div>
+</article><article class="it major" id="i-4d8bcf20ed7b" data-k="Anthropic公开Claude生物学猜想，悬赏1亿美元 Anthropic发布由Claude生成的数百条生物学“猜想”目录，并出资至多1亿美元邀请科学家验证。 Anthropic周四公开了一份由Claude及其内部生物学家团队生成的潜在发现目录，邀请科学家浏览并开展后续研究，为此提供至多1亿美元资金。公司称，其分子生物学团队让Claude智能体分析公开基因组数据并提出生物学想法，过去两个月产生“数万条候选发现”。其中一种方法被称为“genome gazing”（基因组凝视）：向Claude提供最多6.4万个字母的原始DNA序列，要求它在不使用专业软件的情况下识别值得注意的模式。人类科学家对猜想进行审查、细化并筛选出可能新颖的条目。目录覆盖细菌、古菌、病毒、真菌、植物和动物，包括一个可能被忽视、或在人脑中活跃的基因，一个可能的新鲨鱼嗅觉受体家族，以及河马体内异常抗体的迹象。 前沿AI实验室此前在数学领域大量发布AI生成的证明和结果，引发数学界的惊叹与反弹，部分数学家对研究议程被AI主导感到不安。Anthropic首席执行官拥有生物物理学博士学位，公司已建立湿实验室和分子生物学团队。与数学不同，生物学猜想需要在真实世界中做实验验证，Anthropic因此寻求外部科学家承担实验工作。公司称这是一种比数学领域更具协作性的研究方式。 若部分猜想被证实，可能为基因组功能研究提供新线索，也可能改变AI在生命科学中的角色定位：从工具变为提出假设的一方。对科研资助体系，1亿美元规模的外部验证资金可能影响研究优先级。部分科学家担忧，前沿AI实验室及其智能体在事实上设定研究议程，而验证资源和话语权集中在少数公司手中。生物医学和农业等依赖基因组数据的行业可能关注这些线索的后续验证结果。 这反映AI进入科学研究的一种分工模式：模型负责从海量公开数据中筛选模式，人类负责实验验证，资金由模型开发方提供。这种模式把假设生成与验证能力分离，效率可能提高，但研究方向的筛选权集中在提供模型和资金的一方。基因组数据本身是公开的，但“什么值得研究”的判断由模型和公司内部团队先行过滤，外部科学家看到的是经过筛选的目录，而非全部候选。 观察目录中哪些猜想被外部实验室立项验证，以及Anthropic是否公布验证结果和失败案例；关注科学界对研究议程主导权的公开回应，以及1亿美元资金的具体分配规则。">
+  <h3>Anthropic公开Claude生物学猜想，悬赏1亿美元</h3>
+  <div class="meta">Ars Technica · 12/19</div>
+  <p class="lede">Anthropic发布由Claude生成的数百条生物学“猜想”目录，并出资至多1亿美元邀请科学家验证。</p>
+  <div class="body"><h4>发生了什么</h4><p>Anthropic周四公开了一份由Claude及其内部生物学家团队生成的潜在发现目录，邀请科学家浏览并开展后续研究，为此提供至多1亿美元资金。公司称，其分子生物学团队让Claude智能体分析公开基因组数据并提出生物学想法，过去两个月产生“数万条候选发现”。其中一种方法被称为“genome gazing”（基因组凝视）：向Claude提供最多6.4万个字母的原始DNA序列，要求它在不使用专业软件的情况下识别值得注意的模式。人类科学家对猜想进行审查、细化并筛选出可能新颖的条目。目录覆盖细菌、古菌、病毒、真菌、植物和动物，包括一个可能被忽视、或在人脑中活跃的基因，一个可能的新鲨鱼嗅觉受体家族，以及河马体内异常抗体的迹象。</p><h4>背景</h4><p>前沿AI实验室此前在数学领域大量发布AI生成的证明和结果，引发数学界的惊叹与反弹，部分数学家对研究议程被AI主导感到不安。Anthropic首席执行官拥有生物物理学博士学位，公司已建立湿实验室和分子生物学团队。与数学不同，生物学猜想需要在真实世界中做实验验证，Anthropic因此寻求外部科学家承担实验工作。公司称这是一种比数学领域更具协作性的研究方式。</p><h4>为什么值得关注</h4><p>若部分猜想被证实，可能为基因组功能研究提供新线索，也可能改变AI在生命科学中的角色定位：从工具变为提出假设的一方。对科研资助体系，1亿美元规模的外部验证资金可能影响研究优先级。部分科学家担忧，前沿AI实验室及其智能体在事实上设定研究议程，而验证资源和话语权集中在少数公司手中。生物医学和农业等依赖基因组数据的行业可能关注这些线索的后续验证结果。</p><h4>更深一层</h4><p>这反映AI进入科学研究的一种分工模式：模型负责从海量公开数据中筛选模式，人类负责实验验证，资金由模型开发方提供。这种模式把假设生成与验证能力分离，效率可能提高，但研究方向的筛选权集中在提供模型和资金的一方。基因组数据本身是公开的，但“什么值得研究”的判断由模型和公司内部团队先行过滤，外部科学家看到的是经过筛选的目录，而非全部候选。</p><h4>接下来看什么</h4><p>观察目录中哪些猜想被外部实验室立项验证，以及Anthropic是否公布验证结果和失败案例；关注科学界对研究议程主导权的公开回应，以及1亿美元资金的具体分配规则。</p></div>
+  
+  <div class="ops">
+    <button data-fav="4d8bcf20ed7b">收藏</button>
+    <button data-fb="4d8bcf20ed7b" data-val="up">有用</button>
+    <button data-fb="4d8bcf20ed7b" data-val="down">没用</button>
+    <a href="https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/" target="_blank" rel="noopener">原文 ↗</a>
+  </div>
+</article><article class="it" id="i-3d57441a6211" data-k="DeepSeek开源昇腾推理代码，国产模型反哺芯片 DeepSeek开源昇腾平台生产级推理代码，国产算力已承接大规模真实流量。 12月17日，无问芯穹发布开源社区EvoInf，首批开源EvoKernel、EvoInfer与EvoEngine三个Agent项目，覆盖算子优化、端到端推理优化与专属推理引擎构建。其称DeepSeek V4-Flash优化成本不到对照模型的50%，并在昇腾、沐曦、海光、摩尔线程四大平台完成Day 0适配，GLM-5.3-Flash单并发场景端到端加速2.2–4.2倍。国产算力的竞争正从硬件供给延伸至软件生态与软硬协同能力。">
+  <h3>DeepSeek开源昇腾推理代码，国产模型反哺芯片</h3>
+  <div class="meta">量子位 · 12/17</div>
+  <p class="lede">DeepSeek开源昇腾平台生产级推理代码，国产算力已承接大规模真实流量。</p>
+  <div class="body"><p>12月17日，无问芯穹发布开源社区EvoInf，首批开源EvoKernel、EvoInfer与EvoEngine三个Agent项目，覆盖算子优化、端到端推理优化与专属推理引擎构建。其称DeepSeek V4-Flash优化成本不到对照模型的50%，并在昇腾、沐曦、海光、摩尔线程四大平台完成Day 0适配，GLM-5.3-Flash单并发场景端到端加速2.2–4.2倍。国产算力的竞争正从硬件供给延伸至软件生态与软硬协同能力。</p></div>
+  
+  <div class="ops">
+    <button data-fav="3d57441a6211">收藏</button>
+    <button data-fb="3d57441a6211" data-val="up">有用</button>
+    <button data-fb="3d57441a6211" data-val="down">没用</button>
+    <a href="https://www.qbitai.com/2026/12/517805.html" target="_blank" rel="noopener">原文 ↗</a>
+  </div>
+</article><article class="it" id="i-024c88b8d64d" data-k="稀土为何成为全球焦虑焦点 中国主导稀土加工精炼，出口放缓与新限制令全球领导人紧急应对。 二十国集团峰会上，稀土元素镝被列入议程。国际能源署分析显示，中国在20种战略矿产中的19种精炼环节领先，占市场总量的70%，稀土金属及其磁体占比更高。布鲁金斯学会报告指出，中国政府近年已开始利用这一主导地位：2025年初美国宣布关税后不久，中国即宣布对稀土金属以及钨、铋、钼等材料实施出口管制。 稀土是芯片与电机等产品的关键原料，涉及计算机、汽车和风力涡轮机。当前中国已放缓稀土出口，新限制将于1月生效，各国领导人正紧急应对。这意味着关键矿产的加工集中度已成为地缘政治杠杆，短期内难以替代。">
+  <h3>稀土为何成为全球焦虑焦点</h3>
+  <div class="meta">MIT Tech Review · 12/17</div>
+  <p class="lede">中国主导稀土加工精炼，出口放缓与新限制令全球领导人紧急应对。</p>
+  <div class="body"><p>二十国集团峰会上，稀土元素镝被列入议程。国际能源署分析显示，中国在20种战略矿产中的19种精炼环节领先，占市场总量的70%，稀土金属及其磁体占比更高。布鲁金斯学会报告指出，中国政府近年已开始利用这一主导地位：2025年初美国宣布关税后不久，中国即宣布对稀土金属以及钨、铋、钼等材料实施出口管制。</p><p>稀土是芯片与电机等产品的关键原料，涉及计算机、汽车和风力涡轮机。当前中国已放缓稀土出口，新限制将于1月生效，各国领导人正紧急应对。这意味着关键矿产的加工集中度已成为地缘政治杠杆，短期内难以替代。</p></div>
+  
+  <div class="ops">
+    <button data-fav="024c88b8d64d">收藏</button>
+    <button data-fb="024c88b8d64d" data-val="up">有用</button>
+    <button data-fb="024c88b8d64d" data-val="down">没用</button>
+    <a href="https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/" target="_blank" rel="noopener">原文 ↗</a>
+  </div>
+</article>
+</section><section class="sec" id="industry">
+  <div class="sec-head">
+    <span class="sec-idx">05</span>
+    <h2 class="sec-name">工业与设计</h2>
+    <span class="sec-en">INDUSTRY</span>
+  </div>
+  <p class="sec-blurb">汽车、制造、工程与工业设计</p>
+  <article class="it" id="i-420ac40f57d3" data-k="美国会通过法案，禁止进口中国汽车 美国众议院以405票对7票通过《联网汽车安全法案》，禁止进口、销售或制造与中国、俄罗斯、伊朗、朝鲜相关的车辆及软硬件。 法案的软件与硬件限制将比15年整车禁令更早生效。众议院能源与商业委员会主席古思里办公室确认，参议院修正文本保留了四国范围。参议员兰德·保罗曾因法案范围提出异议，一度使立法进程受阻。">
+  <h3>美国会通过法案，禁止进口中国汽车</h3>
+  <div class="meta">Motor1 · 12/18</div>
+  <p class="lede">美国众议院以405票对7票通过《联网汽车安全法案》，禁止进口、销售或制造与中国、俄罗斯、伊朗、朝鲜相关的车辆及软硬件。</p>
+  <div class="body"><p>法案的软件与硬件限制将比15年整车禁令更早生效。众议院能源与商业委员会主席古思里办公室确认，参议院修正文本保留了四国范围。参议员兰德·保罗曾因法案范围提出异议，一度使立法进程受阻。</p></div>
+  
+  <div class="ops">
+    <button data-fav="420ac40f57d3">收藏</button>
+    <button data-fb="420ac40f57d3" data-val="up">有用</button>
+    <button data-fb="420ac40f57d3" data-val="down">没用</button>
+    <a href="https://www.motor1.com/news/819289/connected-vehicle-security-act-scope/" target="_blank" rel="noopener">原文 ↗</a>
+  </div>
+</article><article class="it" id="i-ac43cf80c07a" data-k="宁德时代起诉美国政府，反对涉军企业认定 全球最大电池制造商宁德时代起诉美国政府，反对五角大楼将其列入中国军事企业名单。 同日，众议院通过参议院修正后的中国汽车禁令法案，送交特朗普总统。现代宣布开发前置后驱GT赛车项目N GT，面向入门级GT赛事，但未确认相关量产车。福特召回逾34万辆2018至2023年款Mustang，因仪表板安全气囊门在碰撞中可能无法按设计打开，已报告一例受伤。">
+  <h3>宁德时代起诉美国政府，反对涉军企业认定</h3>
+  <div class="meta">The Drive · 12/18</div>
+  <p class="lede">全球最大电池制造商宁德时代起诉美国政府，反对五角大楼将其列入中国军事企业名单。</p>
+  <div class="body"><p>同日，众议院通过参议院修正后的中国汽车禁令法案，送交特朗普总统。现代宣布开发前置后驱GT赛车项目N GT，面向入门级GT赛事，但未确认相关量产车。福特召回逾34万辆2018至2023年款Mustang，因仪表板安全气囊门在碰撞中可能无法按设计打开，已报告一例受伤。</p></div>
+  
+  <div class="ops">
+    <button data-fav="ac43cf80c07a">收藏</button>
+    <button data-fb="ac43cf80c07a" data-val="up">有用</button>
+    <button data-fb="ac43cf80c07a" data-val="down">没用</button>
+    <a href="https://www.thedrive.com/news/hyundai-is-building-a-rear-wheel-drive-sports-car-specifically-for-racing-tds" target="_blank" rel="noopener">原文 ↗</a>
+  </div>
+</article>
+</section><section class="sec" id="thought">
+  <div class="sec-head">
+    <span class="sec-idx">06</span>
+    <h2 class="sec-name">思想与文明</h2>
+    <span class="sec-en">THOUGHT</span>
+  </div>
+  <p class="sec-blurb">哲学、历史、文化与观念之争</p>
+  <article class="it" id="i-d0bc4df52a92" data-k="产房门槛上的陪产者 一位陪产导乐回忆在产房见证的四十余次分娩，包括一次只活了四天的生命。 Aeon 刊文，作者以陪产导乐身份记述在产房见证的四十多次分娩：有婴儿在身体尚有一半在母体内时打第一个喷嚏，有家庭在部落纹身与迷幻电子乐中迎来孩子，也有产妇在家中分娩后出血过多，被抬上救护车时仍在笑。她写道，最触动她的是见证一次仅四天的短暂生命。 这些细节指向同一件事：分娩既可能平淡到无需干预，也可能在几分钟内转为紧急手术。作者认为，围绕不同结局形成的实践与信念体系，正分布在“野生”妊娠、自由分娩与医院化路径两端。">
+  <h3>产房门槛上的陪产者</h3>
+  <div class="meta">Aeon · 12/18</div>
+  <p class="lede">一位陪产导乐回忆在产房见证的四十余次分娩，包括一次只活了四天的生命。</p>
+  <div class="body"><p>Aeon 刊文，作者以陪产导乐身份记述在产房见证的四十多次分娩：有婴儿在身体尚有一半在母体内时打第一个喷嚏，有家庭在部落纹身与迷幻电子乐中迎来孩子，也有产妇在家中分娩后出血过多，被抬上救护车时仍在笑。她写道，最触动她的是见证一次仅四天的短暂生命。</p><p>这些细节指向同一件事：分娩既可能平淡到无需干预，也可能在几分钟内转为紧急手术。作者认为，围绕不同结局形成的实践与信念体系，正分布在“野生”妊娠、自由分娩与医院化路径两端。</p></div>
+  
+  <div class="ops">
+    <button data-fav="d0bc4df52a92">收藏</button>
+    <button data-fb="d0bc4df52a92" data-val="up">有用</button>
+    <button data-fb="d0bc4df52a92" data-val="down">没用</button>
+    <a href="https://aeon.co/essays/the-work-of-a-doula-is-not-as-midwife-or-doctor-but-witness" target="_blank" rel="noopener">原文 ↗</a>
+  </div>
+</article>
+</section><section class="sec" id="nature">
+  <div class="sec-head">
+    <span class="sec-idx">07</span>
+    <h2 class="sec-name">自然与人类</h2>
+    <span class="sec-en">NATURE</span>
+  </div>
+  <p class="sec-blurb">气候、生态、医学与重大文化事件</p>
+  <article class="it" id="i-24fb6edf8f78" data-k="暗物质搜寻：一个世纪的证据与五种解释 1933年，瑞士天文学家弗里茨·兹威基发现星系团中的星系运动过快，按当时的引力理论本应散入太空。 此后一个世纪的观测持续显示，宇宙中存在某种缺失的东西，其引力约为可观测物质引力的五倍。美国物理学家、YouTuber 亨利·赖希在 MinutePhysics 的视频中梳理了暗物质存在的长期累积证据，并讨论了五种最流行的解释：包括一种尚未被探测到的粒子、由原初黑洞构成，以及我们可能尚未完全理解引力定律。 该视频属于「50x50：科学遍及美国」计划，该计划旨在从美国全部50个州中发掘50个科学故事。暗物质问题至今没有定论，这些解释的并列本身说明，证据的强度与解释的确定性之间仍有距离。">
+  <h3>暗物质搜寻：一个世纪的证据与五种解释</h3>
+  <div class="meta">Aeon · 12/17</div>
+  <p class="lede">1933年，瑞士天文学家弗里茨·兹威基发现星系团中的星系运动过快，按当时的引力理论本应散入太空。</p>
+  <div class="body"><p>此后一个世纪的观测持续显示，宇宙中存在某种缺失的东西，其引力约为可观测物质引力的五倍。美国物理学家、YouTuber 亨利·赖希在 MinutePhysics 的视频中梳理了暗物质存在的长期累积证据，并讨论了五种最流行的解释：包括一种尚未被探测到的粒子、由原初黑洞构成，以及我们可能尚未完全理解引力定律。</p><p>该视频属于「50x50：科学遍及美国」计划，该计划旨在从美国全部50个州中发掘50个科学故事。暗物质问题至今没有定论，这些解释的并列本身说明，证据的强度与解释的确定性之间仍有距离。</p></div>
+  
+  <div class="ops">
+    <button data-fav="24fb6edf8f78">收藏</button>
+    <button data-fb="24fb6edf8f78" data-val="up">有用</button>
+    <button data-fb="24fb6edf8f78" data-val="down">没用</button>
+    <a href="https://aeon.co/videos/a-mystery-particle-hidden-black-holes-five-theories-of-dark-matter" target="_blank" rel="noopener">原文 ↗</a>
+  </div>
+</article>
+</section><section class="deep" id="deep">
+  <div class="kicker">本周深度观察</div>
+  <h2>AI 能提出猜想，科学还需要科学家吗？</h2>
+  <p class="lead">Anthropic 让 Claude 生成数百条生物学猜想，并悬赏一亿美元请人验证；《科学》把“数学领域的人工智能革命”列为年度头号突破。两件事指向同一个问题：当机器开始提出值得检验的假说，科学共同体的分工——谁提问、谁验证、谁署名——正在被重新分配。</p>
+  <h4>背景</h4><p>科学研究的传统分工是：人提出假说，设计实验，同行评审，再决定什么算作知识。AI 进入这一链条后，最先被改变的不是计算，而是“提问”这一环。Anthropic 的做法是让模型批量生成可证伪的生物学猜想，再用真金白银购买验证——这等于把“提出好问题”变成一种可规模化的产出，而把稀缺性转移到实验验证上。与此同时，数学界的情况更微妙：AI 在定理证明和猜想生成上的进展，让“机器能否做出原创数学”从哲学争论变成工程问题。关键概念是“可证伪性”和“验证成本”：猜想再多，若无人能设计实验或证明，就只是文本；而验证能力受限于实验室、算力和人的时间。于是问题变成：当提出假说的边际成本趋近于零，科学评价体系该如何分配信用与注意力。</p><h4>时间线</h4><ul><li><span class="w">2022年</span>AlphaTensor 等系统展示 AI 发现新算法，数学界开始讨论机器原创性</li><li><span class="w">2024年</span>DeepMind 的 AlphaProof 在数学奥林匹克达到奖牌水平</li><li><span class="w">2025年</span>AI 辅助证明开始进入正式数学文献，署名与贡献争议出现</li><li><span class="w">2026年12月</span>《科学》将“数学领域的人工智能革命”列为年度十大突破之首</li><li><span class="w">2026年12月</span>Anthropic 公开 Claude 生成的生物学猜想目录，悬赏至多一亿美元验证</li></ul><h4>核心矛盾</h4><ul><li>模型批量生成猜想，实验室验证能力有限，注意力成为新瓶颈</li><li>AI 提出假说，人类设计实验，论文署名与信用如何分配</li><li>悬赏驱动验证，可能偏向易验证问题，冷落长期基础研究</li><li>企业掌握模型与数据，科学共同体对知识生产的控制权被稀释</li></ul><h4>不同立场</h4><div><div class="vw"><b>工具论</b>AI 只是更快的假说生成器，科学的核心仍是实验与同行评审；提出猜想从来不是稀缺环节，验证才是。</div><div class="vw"><b>范式转移论</b>当提问成本趋近于零，科学瓶颈从“想到”转向“验证”，科研组织方式必须重构，否则大量猜想只是噪声。</div><div class="vw"><b>信用危机论</b>若模型生成猜想、人类验证并署名，科学奖励体系会失真；需要新的贡献计量方式，否则激励错配。</div><div class="vw"><b>企业主导论</b>掌握模型与算力的公司正成为知识生产的基础设施，公共科学若不自建能力，议程将被商业目标塑造。</div></div><h4>延伸阅读</h4><ul><li><b>《科学革命的结构》</b>　托马斯·库恩　理解范式更替，判断 AI 是否构成科学革命</li><li><b>《数学：确定性的丧失》</b>　莫里斯·克莱因　回看数学史上机器与形式化的争论</li><li><b>《The AI Scientist》论文</b>　Sakana AI 团队　端到端自动化科研的公开尝试与争议</li></ul>
+</section><div id="noresult" class="hidden" style="margin:40px 0;color:var(--ink3);font-size:14px">没有匹配的内容。</div></main><footer><div class="wrap">
+  14 篇，全部由 AI 依据本周公开报道撰写；数字与事实以其链接的原文为准。<br>
+  12月19日 生成 · 处理 639 篇报道 · 48k tokens<br>
+  <a href="../archive.html">往期</a><a href="../thinking.html">思想档案</a>
+</div></footer>
+<script>window.WB_ISSUE="2026-W51";</script>
+<script>
+(function(){
+  var D=document.documentElement;
+  try{var t=localStorage.getItem('wb-theme');
+    if(t) D.setAttribute('data-theme',t);
+    else if(window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches) D.setAttribute('data-theme','dark');
+  }catch(e){}
+  var tb=document.getElementById('theme');
+  if(tb) tb.addEventListener('click',function(){
+    var n = D.getAttribute('data-theme')==='dark'?'light':'dark';
+    D.setAttribute('data-theme',n);
+    try{localStorage.setItem('wb-theme',n);}catch(e){}
+  });
+
+  function ls(k,d){try{return JSON.parse(localStorage.getItem(k))||d}catch(e){return d}}
+  function save(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+  var favs=ls('wb-fav',[]), likes=ls('wb-like',{});
+  function sync(){
+    document.querySelectorAll('[data-fav]').forEach(function(b){
+      b.classList.toggle('on', favs.indexOf(b.dataset.fav)>=0);
+    });
+    document.querySelectorAll('[data-fb]').forEach(function(b){
+      b.classList.toggle('on', likes[b.dataset.fb]===b.dataset.val);
+    });
+  }
+  document.addEventListener('click',function(e){
+    var f=e.target.closest('[data-fav]');
+    if(f){ var k=f.dataset.fav, i=favs.indexOf(k);
+      if(i>=0) favs.splice(i,1); else favs.push(k);
+      save('wb-fav',favs); sync(); return; }
+    var b=e.target.closest('[data-fb]');
+    if(b){ var k2=b.dataset.fb; likes[k2] = likes[k2]===b.dataset.val ? '' : b.dataset.val;
+      save('wb-like',likes); sync(); return; }
+  });
+  sync();
+
+  var sb=document.getElementById('sbtn'), sw=document.getElementById('searchwrap'), si=document.getElementById('search');
+  if(sb) sb.addEventListener('click',function(){
+    sw.classList.toggle('hidden'); if(!sw.classList.contains('hidden')) si.focus();
+  });
+  if(si) si.addEventListener('input',function(){
+    var v=si.value.trim().toLowerCase(), any=false;
+    document.querySelectorAll('article.it').forEach(function(a){
+      var hit = !v || (a.dataset.k||'').toLowerCase().indexOf(v)>=0;
+      a.classList.toggle('hidden', v && !hit); if(hit) any=true;
+    });
+    document.querySelectorAll('section.sec').forEach(function(s){
+      var vis=s.querySelectorAll('article.it:not(.hidden)').length;
+      s.classList.toggle('hidden', !!v && vis===0);
+    });
+    var nr=document.getElementById('noresult'); if(nr) nr.classList.toggle('hidden', any || !v);
+  });
+
+  var fb=document.getElementById('favfilter');
+  if(fb) fb.addEventListener('click',function(){
+    var on=document.body.classList.toggle('fav-only');
+    document.querySelectorAll('article.it').forEach(function(a){
+      a.classList.toggle('hidden', on && favs.indexOf(a.id.slice(2))<0);
+    });
+    document.querySelectorAll('section.sec').forEach(function(s){
+      s.classList.toggle('hidden', on && s.querySelectorAll('article.it:not(.hidden)').length===0);
+    });
+    fb.classList.toggle('on',on);
+  });
+})();
+</script>
+</body>
+</html>
