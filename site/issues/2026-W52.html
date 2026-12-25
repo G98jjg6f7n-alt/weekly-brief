@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>WEEKLY BRIEF · 2026-W52</title>
+<meta name="description" content="日本提前修订安保三文件，与美方出口管制新法案、中方反制表态同属一条线：安全逻辑正从军事扩展到产业与技术。平安夜被重新定义、韩国AI考试排查，是同一套逻辑落到日常的痕迹。">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#efe7d5">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%2317120c'/><text x='50' y='70' font-size='54' text-anchor='middle' fill='%23fff' font-family='serif'>W</text></svg>">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --paper:#efe7d5; --paper2:#e7dcc4; --ink:#17120c; --ink2:#463c31; --ink3:#8b7f6d;
+  --rule:rgba(23,18,12,.16); --rule2:rgba(23,18,12,.52); --accent:#a63325;
+  --serif:"Songti SC","Noto Serif SC",ui-serif,Georgia,"Times New Roman",serif;
+  --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Segoe UI",Roboto,sans-serif;
+  --disp:"HelveticaNeue-CondensedBold","Helvetica Neue Condensed Bold","Arial Narrow","PingFang SC",Impact,sans-serif;
+  --mono:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace;
+  --w:680px;
+}
+html[data-theme="dark"]{
+  --paper:#141110; --paper2:#1d1916; --ink:#efe6d3; --ink2:#bdb2a0; --ink3:#7f7567;
+  --rule:rgba(239,230,211,.17); --rule2:rgba(239,230,211,.46); --accent:#dc6d56;
+}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--serif);
+  font-size:16.5px;line-height:1.95;-webkit-font-smoothing:antialiased;
+  background-image:radial-gradient(rgba(23,18,12,.05) .6px,transparent .7px);
+  background-size:4px 4px}
+html[data-theme="dark"] body{background-image:radial-gradient(rgba(255,255,255,.035) .6px,transparent .7px)}
+body::after{content:"";position:fixed;inset:11px;border:1px solid var(--rule);pointer-events:none;z-index:80}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;font-size:inherit;cursor:pointer;background:none;border:none;color:inherit}
+::selection{background:var(--accent);color:var(--paper)}
+.wrap{max-width:var(--w);margin:0 auto;padding:0 22px}
+
+/* 刊头 */
+header.mast{padding-top:20px}
+.mast-top{display:flex;justify-content:space-between;align-items:baseline;gap:12px;
+  padding-bottom:9px;border-bottom:1px solid var(--rule2)}
+.brand{font-family:var(--disp);font-size:13px;letter-spacing:.16em;text-transform:uppercase}
+.brand:before{content:"";display:inline-block;width:7px;height:7px;background:var(--accent);margin-right:9px;vertical-align:1px}
+.issue{font-family:var(--mono);font-size:9.5px;letter-spacing:.2em;color:var(--ink3);text-transform:uppercase}
+.title-block{text-align:center;padding:24px 0 6px}
+h1.mast-title{font-family:var(--disp);font-weight:700;margin:0;line-height:.88;
+  font-size:clamp(38px,12.5vw,62px);letter-spacing:-.015em;text-transform:uppercase}
+.mast-sub{font-family:var(--mono);font-size:9.5px;letter-spacing:.34em;color:var(--ink3);
+  text-transform:uppercase;margin-top:14px}
+.dateline{display:flex;align-items:center;gap:12px;margin-top:14px;
+  font-family:var(--mono);font-size:10px;letter-spacing:.2em;color:var(--ink2)}
+.dateline:before,.dateline:after{content:"";flex:1;height:1px;background:var(--rule2)}
+
+/* 索引条 */
+nav.ticker{display:flex;overflow-x:auto;margin-top:18px;border-top:1px solid var(--rule2);
+  -webkit-mask-image:linear-gradient(90deg,#000 86%,transparent);mask-image:linear-gradient(90deg,#000 86%,transparent);
+  border-bottom:1px solid var(--rule2);background:var(--paper2);
+  scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.ticker::-webkit-scrollbar{display:none}
+nav.ticker a{flex:0 0 auto;font-family:var(--sans);font-size:11.5px;letter-spacing:.1em;
+  padding:10px 15px;color:var(--ink2);border-right:1px solid var(--rule);white-space:nowrap}
+nav.ticker a:first-child{padding-left:0;margin-left:22px;border-right:none}
+nav.ticker a:first-child:before{content:"—";margin-right:10px;color:var(--accent)}
+nav.ticker a:hover{background:var(--ink);color:var(--paper)}
+
+/* 按钮 */
+.btn{display:inline-block;font-family:var(--sans);font-size:11px;letter-spacing:.1em;
+  border:1px solid var(--rule2);padding:6px 12px;line-height:1.3;color:var(--ink);
+  background:transparent;white-space:nowrap}
+.btn:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.btn.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.tools{display:flex;flex-wrap:wrap;gap:7px;justify-content:flex-end;margin-top:13px}
+input.search{width:100%;font-family:var(--mono);font-size:13px;letter-spacing:.05em;
+  padding:10px 12px;border:1px solid var(--rule2);background:transparent;color:var(--ink);
+  outline:none;margin-top:12px}
+input.search:focus{border-color:var(--accent)}
+
+/* 导语 */
+.standfirst{margin:30px 0 0;padding:18px 0 20px;border-top:2px solid var(--ink);border-bottom:1px solid var(--rule2)}
+.lab{font-family:var(--sans);font-size:9.5px;letter-spacing:.28em;text-transform:uppercase;color:var(--accent)}
+.standfirst p{font-family:var(--serif);font-size:18.5px;line-height:1.85;margin:10px 0 0}
+.count{font-family:var(--mono);font-size:9.5px;letter-spacing:.18em;color:var(--ink3);
+  text-transform:uppercase;margin-top:14px}
+
+/* 栏目 */
+section.sec{margin-top:44px}
+.sec-head{display:flex;align-items:flex-end;gap:13px;border-top:3px double var(--rule2);padding-top:15px}
+.sec-idx{font-family:var(--disp);font-size:36px;line-height:.78;color:var(--accent);letter-spacing:-.02em}
+.sec-name{font-family:var(--serif);font-size:25px;font-weight:700;line-height:1.12;letter-spacing:-.01em}
+.sec-en{font-family:var(--mono);font-size:9px;letter-spacing:.26em;color:var(--ink3);
+  margin-left:auto;padding-bottom:5px}
+.sec-blurb{font-family:var(--sans);font-size:12px;color:var(--ink3);margin:7px 0 0;letter-spacing:.02em}
+
+/* 单条报道 */
+article.it{margin:0;padding:26px 0 30px;border-bottom:1px solid var(--rule)}
+section.sec article.it:first-of-type{padding-top:22px}
+article.it h3{font-family:var(--serif);font-size:21px;font-weight:700;line-height:1.42;
+  margin:0;letter-spacing:-.012em}
+article.it.major h3{font-size:26px;line-height:1.34}
+article.it h3 a:hover{color:var(--accent)}
+article.it .meta{font-family:var(--mono);font-size:9.5px;letter-spacing:.18em;color:var(--ink3);
+  margin-top:10px;text-transform:uppercase}
+article.it .lede{font-family:var(--serif);font-size:17.5px;line-height:1.85;margin:15px 0 0}
+article.it .body p{font-size:16.5px;line-height:2.02;color:var(--ink2);margin:14px 0 0}
+article.it .body h4{font-family:var(--sans);font-size:10px;font-weight:600;letter-spacing:.26em;
+  color:var(--accent);margin:26px 0 3px;text-transform:uppercase;display:flex;align-items:center;gap:8px}
+article.it .body h4:before{content:"";width:6px;height:6px;background:var(--accent);flex:0 0 auto}
+article.it.major .body p{color:var(--ink)}
+.tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:18px}
+.tags span{font-family:var(--mono);font-size:9.5px;letter-spacing:.06em;border:1px solid var(--rule);
+  padding:2px 7px;color:var(--ink3)}
+.ops{display:flex;flex-wrap:wrap;gap:7px;margin-top:13px}
+.ops button,.ops a{font-family:var(--sans);font-size:10.5px;letter-spacing:.1em;border:1px solid var(--rule);
+  padding:5px 11px;color:var(--ink3);line-height:1.45}
+.ops button:hover,.ops a:hover{border-color:var(--ink);color:var(--ink)}
+.ops button.on{border-color:var(--accent);color:var(--accent)}
+.hidden{display:none!important}
+
+/* 深度观察 */
+section.deep{margin-top:64px;border-top:3px double var(--rule2);padding-top:20px}
+section.deep .kicker{font-family:var(--sans);font-size:9.5px;letter-spacing:.28em;color:var(--accent);text-transform:uppercase}
+section.deep h2{font-family:var(--serif);font-size:28px;line-height:1.38;margin:12px 0 0;font-weight:700;letter-spacing:-.015em}
+section.deep .lead{font-family:var(--serif);font-size:18px;line-height:1.85;color:var(--ink2);margin:14px 0 0}
+section.deep h4{font-family:var(--sans);font-size:9.5px;letter-spacing:.26em;color:var(--accent);
+  text-transform:uppercase;margin:30px 0 6px;font-weight:600;display:flex;align-items:center;gap:8px}
+section.deep h4:before{content:"";width:6px;height:6px;background:var(--accent)}
+section.deep p{font-size:16.5px;line-height:2;color:var(--ink2);margin:0}
+section.deep ul{list-style:none;padding:0;margin:0}
+section.deep li{font-size:15.5px;line-height:1.85;color:var(--ink2);padding:9px 0;border-bottom:1px solid var(--rule)}
+section.deep li:last-child{border-bottom:none}
+section.deep li .w{font-family:var(--mono);font-size:9.5px;letter-spacing:.14em;color:var(--ink3);display:block;margin-bottom:1px}
+section.deep .vw{padding:11px 0;border-bottom:1px solid var(--rule)}
+section.deep .vw:last-child{border-bottom:none}
+section.deep .vw b{display:block;font-family:var(--sans);font-size:12.5px;color:var(--ink);margin-bottom:3px;letter-spacing:.02em}
+
+/* 页脚 */
+footer{margin-top:60px;border-top:3px double var(--rule2);padding:16px 0 70px;
+  font-family:var(--mono);font-size:10px;letter-spacing:.1em;color:var(--ink3);line-height:2.1}
+footer a{border-bottom:1px solid var(--rule);margin-right:18px}
+footer a:hover{color:var(--ink)}
+
+/* 归档 / 思想档案 */
+main.page{padding-top:14px}
+h1.title{font-family:var(--serif);font-size:clamp(34px,10vw,52px);font-weight:700;margin:26px 0 6px;
+  line-height:1;letter-spacing:.02em}
+p.sub{font-family:var(--sans);font-size:12.5px;color:var(--ink3);margin:0 0 18px}
+ul.archlist{list-style:none;padding:0;margin:24px 0 0;border-top:1px solid var(--rule2)}
+ul.archlist li{border-bottom:1px solid var(--rule)}
+ul.archlist a{display:flex;justify-content:space-between;align-items:baseline;gap:14px;padding:14px 0;font-size:15px;line-height:1.7}
+ul.archlist a:hover .t{color:var(--accent)}
+ul.archlist .w{font-family:var(--mono);font-size:10px;letter-spacing:.14em;color:var(--accent);flex:0 0 auto}
+ul.archlist .t{flex:1;color:var(--ink2)}
+.hit{padding:13px 0;border-bottom:1px solid var(--rule)}
+.hit b{font-size:15.5px;font-weight:700}
+.hit span{display:block;font-family:var(--mono);font-size:9.5px;letter-spacing:.14em;color:var(--ink3);margin-top:4px}
+
+@media (max-width:520px){
+  body::after{inset:7px}
+  .wrap{padding:0 18px}
+  nav.ticker a:first-child{margin-left:18px}
+  article.it h3{font-size:19.5px}
+  article.it.major h3{font-size:23px}
+  section.deep h2{font-size:24px}
+  .standfirst p{font-size:17px}
+  h1.mast-title{font-size:clamp(34px,11.4vw,52px)}
+}
+</style>
+</head>
+<body>
+<header class="mast"><div class="wrap">
+  <div class="mast-top">
+    <span class="brand"><a href="index.html">第 52 期</a></span>
+    <span class="issue">2026-W52</span>
+  </div>
+  <div class="title-block">
+    <h1 class="mast-title">Weekly Brief</h1>
+    <div class="mast-sub">每周五 · 13 篇 · 约 21 分钟</div>
+  </div>
+  <div class="dateline"><span>12月21日 – 12月27日</span></div>
+  <div class="tools">
+    <button id="sbtn" class="btn">搜索</button>
+    <button id="favfilter" class="btn">收藏</button>
+    <button id="theme" class="btn">夜间</button>
+  </div>
+  <div id="searchwrap" class="hidden"><input id="search" class="search" type="search" placeholder="搜索标题、正文、关键词"></div>
+</div></header><nav class="ticker"><div class="wrap" style="display:flex"><a href="#world">世界与秩序</a><a href="#china">中国与社会</a><a href="#economy">经济与产业</a><a href="#tech">科技与未来</a><a href="#industry">工业与设计</a><a href="#thought">思想与文明</a><a href="#nature">自然与人类</a><a href="#deep">深度观察</a></div></nav><div class="wrap"><div class="standfirst"><span class="lab">本期主线 / In this issue</span><p>本周主线：美国出口管制立法化与韩国AI作弊案共同指向技术竞争的制度化——管制、考试、收费方式都在被重新定义；同时人形机器人放弃双腿、海上数据中心遭遇生态约束，说明技术扩张开始撞上现实边界。</p></div><div class="count">13 stories · 21 min</div></div><main class="wrap"><section class="sec" id="world">
+  <div class="sec-head">
+    <span class="sec-idx">01</span>
+    <h2 class="sec-name">世界与秩序</h2>
+    <span class="sec-en">WORLD</span>
+  </div>
+  <p class="sec-blurb">国际政治、外交、地缘冲突与全球治理</p>
+  <article class="it" id="i-a1227be37283" data-k="日本新版安保三文件提前修订 日本内阁通过新版“安保三文件”，写入反击能力与远程导弹，防卫费拟升至GDP的3%左右。 三份文件分别为《国家安全保障战略》《国家防卫战略》和《防卫力量整备计划》。2022年岸田文雄内阁修订时，前两份文件的适用周期约为10年，第三份为5年；此次高市内阁在4年后即重新修订。文件提出强化“防区外防卫能力与反击能力”、确保导弹数量并提升射程、构建可搭载垂直发射系统并发射长射程导弹的潜艇，以及太空、网络、电磁波领域的“全领域统合作战能力”。 新版《防卫力量整备计划》提出，到2031财年，防卫费及其他安保相关支出合计提高至国内生产总值的3%左右，比现行计划增幅逾五成。《东京新闻》社论指出，在财政状况严峻、政府债务高企的背景下，大幅增加防卫开支既不符合日本的实际国力，也有违其标榜的“和平国家”理念；《北海道新闻》认为，巨额防卫开支“超出日本自身承受能力”，将引发军备竞赛、加剧地区局势紧张。">
+  <h3>日本新版安保三文件提前修订</h3>
+  <div class="meta">中新网·国际 等 2 家 · 12/25</div>
+  <p class="lede">日本内阁通过新版“安保三文件”，写入反击能力与远程导弹，防卫费拟升至GDP的3%左右。</p>
+  <div class="body"><p>三份文件分别为《国家安全保障战略》《国家防卫战略》和《防卫力量整备计划》。2022年岸田文雄内阁修订时，前两份文件的适用周期约为10年，第三份为5年；此次高市内阁在4年后即重新修订。文件提出强化“防区外防卫能力与反击能力”、确保导弹数量并提升射程、构建可搭载垂直发射系统并发射长射程导弹的潜艇，以及太空、网络、电磁波领域的“全领域统合作战能力”。</p><p>新版《防卫力量整备计划》提出，到2031财年，防卫费及其他安保相关支出合计提高至国内生产总值的3%左右，比现行计划增幅逾五成。《东京新闻》社论指出，在财政状况严峻、政府债务高企的背景下，大幅增加防卫开支既不符合日本的实际国力，也有违其标榜的“和平国家”理念；《北海道新闻》认为，巨额防卫开支“超出日本自身承受能力”，将引发军备竞赛、加剧地区局势紧张。</p></div>
+  
+  <div class="ops">
+    <button data-fav="a1227be37283">收藏</button>
+    <button data-fb="a1227be37283" data-val="up">有用</button>
+    <button data-fb="a1227be37283" data-val="down">没用</button>
+    <a href="https://www.chinanews.com.cn/gj/2026/12-25/10755095.shtml" target="_blank" rel="noopener">原文 ↗</a>
+  </div>
+</article><article class="it" id="i-93ceaf3c49be" data-k="孟加拉国核电站三名俄罗斯工程师身亡 孟加拉国鲁普尔核电站项目本月10天内有三名俄罗斯工程师死亡，警方称初步信息为患病或心脏病发作。 三名死者分别为46岁的亚历山大·沃洛金、45岁的马克西姆·日里亚科夫和48岁的叶夫根尼·弗罗洛夫。沃洛金的遗体于12月13日在其居住的Green City工人住宅区房间内被发现，另两人于本月早些时候身亡。伊什瓦尔迪警察局负责人阿沙杜尔·拉赫曼对半岛电视台表示，警方接到每一起死亡通报，最初获得的信息是死者因疾病或心脏病发作去世。 该项目位于孟加拉国帕布纳县伊什瓦尔迪地区，距首都达卡约160公里，装机容量2400兆瓦，由俄罗斯提供技术与资金支持，造价130亿美元。警方记录显示，自2017年项目开工以来，至少51名与项目相关的俄罗斯人死亡，多数年龄在35至60岁之间，心脏病是最常见死因。当地官员称，项目上有近4500名俄罗斯人和2万名孟加拉国人工作。独立俄罗斯调查媒体The Insider记录了2023年3月至2026年2月间的16起此类死亡，并称其核查的部分案例中包括自杀。">
+  <h3>孟加拉国核电站三名俄罗斯工程师身亡</h3>
+  <div class="meta">Al Jazeera · 12/25</div>
+  <p class="lede">孟加拉国鲁普尔核电站项目本月10天内有三名俄罗斯工程师死亡，警方称初步信息为患病或心脏病发作。</p>
+  <div class="body"><p>三名死者分别为46岁的亚历山大·沃洛金、45岁的马克西姆·日里亚科夫和48岁的叶夫根尼·弗罗洛夫。沃洛金的遗体于12月13日在其居住的Green City工人住宅区房间内被发现，另两人于本月早些时候身亡。伊什瓦尔迪警察局负责人阿沙杜尔·拉赫曼对半岛电视台表示，警方接到每一起死亡通报，最初获得的信息是死者因疾病或心脏病发作去世。</p><p>该项目位于孟加拉国帕布纳县伊什瓦尔迪地区，距首都达卡约160公里，装机容量2400兆瓦，由俄罗斯提供技术与资金支持，造价130亿美元。警方记录显示，自2017年项目开工以来，至少51名与项目相关的俄罗斯人死亡，多数年龄在35至60岁之间，心脏病是最常见死因。当地官员称，项目上有近4500名俄罗斯人和2万名孟加拉国人工作。独立俄罗斯调查媒体The Insider记录了2023年3月至2026年2月间的16起此类死亡，并称其核查的部分案例中包括自杀。</p></div>
+  
+  <div class="ops">
+    <button data-fav="93ceaf3c49be">收藏</button>
+    <button data-fb="93ceaf3c49be" data-val="up">有用</button>
+    <button data-fb="93ceaf3c49be" data-val="down">没用</button>
+    <a href="https://www.aljazeera.com/news/2026/12/25/whats-behind-russian-workers-deaths-at-bangladeshs-nuclear-power-plant?traffic_source=rss" target="_blank" rel="noopener">原文 ↗</a>
+  </div>
+</article>
+</section><section class="sec" id="china">
+  <div class="sec-head">
+    <span class="sec-idx">02</span>
+    <h2 class="sec-name">中国与社会</h2>
+    <span class="sec-en">CHINA</span>
+  </div>
+  <p class="sec-blurb">公共政策、社会结构、人口与民生</p>
+  <article class="it" id="i-4dd228573683" data-k="平安夜被官方重新定义为长津湖战役胜利日 中国官方媒体在12月24日集中发文，强调长津湖战役胜利纪念日，同时多地圣诞装饰被拆除。 纽约大学助理教授袁绍御对BBC中文称，这是典型的“竞争性安排”，即在同一时间推出另一主题以争取公众注意力。大西洋理事会研究员宋文笛认为，突出中国主体性是北京强化话语权的“题内应有之义”。网络反应两极，《环球时报》前总编辑胡锡进发文称两个日子“毫不相干”，该帖随后不可见。">
+  <h3>平安夜被官方重新定义为长津湖战役胜利日</h3>
+  <div class="meta">BBC 中文 · 12/25</div>
+  <p class="lede">中国官方媒体在12月24日集中发文，强调长津湖战役胜利纪念日，同时多地圣诞装饰被拆除。</p>
+  <div class="body"><p>纽约大学助理教授袁绍御对BBC中文称，这是典型的“竞争性安排”，即在同一时间推出另一主题以争取公众注意力。大西洋理事会研究员宋文笛认为，突出中国主体性是北京强化话语权的“题内应有之义”。网络反应两极，《环球时报》前总编辑胡锡进发文称两个日子“毫不相干”，该帖随后不可见。</p></div>
+  
+  <div class="ops">
+    <button data-fav="4dd228573683">收藏</button>
+    <button data-fb="4dd228573683" data-val="up">有用</button>
+    <button data-fb="4dd228573683" data-val="down">没用</button>
+    <a href="https://www.bbc.com/zhongwen/articles/crx224dz7lx6o/trad?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">原文 ↗</a>
+  </div>
+</article><article class="it" id="i-b08d5193504d" data-k="中国游客在微信称海参崴属中国被俄罚款 一名中国游客因在微信发布涉及符拉迪沃斯托克历史归属的影片，被俄罗斯法院以煽动仇恨为由罚款。 据《生意人报》及PrimaMedia报道，这名来自黑龙江的男子在微信发布影片，将俄罗斯远东地区称为“历史上的中国领土”，俄方专家鉴定认为影片试图激发中国人的民族羞耻感。符拉迪沃斯托克列宁区法院12月10日裁定其违反俄罗斯联邦行政违法法典，罚款1万卢布。男子当庭认错并表示悔意，法院将其列为从轻处罚因素。 海参崴原属清朝领土，1858年及1860年通过《瑷珲条约》和《中俄北京条约》割让予俄国，2008年中俄完成剩余边界勘界，两国官方均承认其属俄罗斯。香港评论员刘锐绍对BBC中文称，北京可能倾向低调处理以免影响中俄关系，但中国媒体鲜有报道此事，或与官方尚未明确定调有关。">
+  <h3>中国游客在微信称海参崴属中国被俄罚款</h3>
+  <div class="meta">BBC 中文 · 12/25</div>
+  <p class="lede">一名中国游客因在微信发布涉及符拉迪沃斯托克历史归属的影片，被俄罗斯法院以煽动仇恨为由罚款。</p>
+  <div class="body"><p>据《生意人报》及PrimaMedia报道，这名来自黑龙江的男子在微信发布影片，将俄罗斯远东地区称为“历史上的中国领土”，俄方专家鉴定认为影片试图激发中国人的民族羞耻感。符拉迪沃斯托克列宁区法院12月10日裁定其违反俄罗斯联邦行政违法法典，罚款1万卢布。男子当庭认错并表示悔意，法院将其列为从轻处罚因素。</p><p>海参崴原属清朝领土，1858年及1860年通过《瑷珲条约》和《中俄北京条约》割让予俄国，2008年中俄完成剩余边界勘界，两国官方均承认其属俄罗斯。香港评论员刘锐绍对BBC中文称，北京可能倾向低调处理以免影响中俄关系，但中国媒体鲜有报道此事，或与官方尚未明确定调有关。</p></div>
+  
+  <div class="ops">
+    <button data-fav="b08d5193504d">收藏</button>
+    <button data-fb="b08d5193504d" data-val="up">有用</button>
+    <button data-fb="b08d5193504d" data-val="down">没用</button>
+    <a href="https://www.bbc.com/zhongwen/articles/cqkggrg4z4mzo/trad?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">原文 ↗</a>
+  </div>
+</article>
+</section><section class="sec" id="economy">
+  <div class="sec-head">
+    <span class="sec-idx">03</span>
+    <h2 class="sec-name">经济与产业</h2>
+    <span class="sec-en">ECONOMY</span>
+  </div>
+  <p class="sec-blurb">宏观、金融、产业链与企业竞争</p>
+  <article class="it major" id="i-2b49f9668d82" data-k="美拟签出口管制法案 中方称将坚决反制 美国会通过《2026年出口管制现代化法案》，特朗普称仍将签署，中国商务部表示必将坚决反制。 美东时间12月24日，美国总统特朗普接受媒体采访时表示，尽管担忧国会通过的《2026年出口管制现代化法案》可能引发诸多问题，但仍将签署该法案。12月25日，中国商务部新闻发言人就此答记者问，称中方已多次阐明严正立场，并重申美国会推动的相关立法严重干涉他国主权、破坏国际经贸秩序、冲击全球产供链稳定、阻碍科技普惠发展与良性竞争。发言人表示，美相关立法如若实施，必将引发国际产供链的巨大震荡和混乱，美方应承担全部责任。 出口管制指一国限制特定技术、设备或产品对外出口的制度，通常以国家安全为由。近年美国多次收紧对华半导体、人工智能等领域的技术出口限制，中方均表示反对并采取反制措施。此次法案由国会推动、总统签署，意味着管制从行政手段转向立法层面，政策稳定性更强、调整空间更小。特朗普本人对法案内容有保留，但仍选择签署，显示国会与白宫在这一方向上的分歧有限。 法案若落地，直接受影响的是依赖美国技术、设备和零部件的中国制造企业，以及向中国供货的美国及第三国企业。全球产供链可能因合规要求而重新调整，跨国公司的采购与投资决策将更谨慎。中方已明确表示将反制，具体措施尚未公布，目前尚不确定会涉及哪些领域。对普通消费者而言，部分电子产品和工业品的价格与供应可能受到间接影响。 这一事件显示出口管制正从针对个别企业的行政措施，演变为制度化的立法安排。立法一旦通过，后续调整需经国会程序，政策可预期性提高，但灵活性下降，双方通过谈判缓和的空间也随之收窄。同时，管制范围从产品扩展到技术和设备，会促使被限制方加快本土替代，也会让第三国企业在合规与市场之间做取舍，全球技术分工因此更趋区域化。 观察点有两个：一是法案签署的具体时间及生效条款，二是中方反制措施的内容与出台时点。可关注商务部后续发布会及海关、出口数据的变化。">
+  <h3>美拟签出口管制法案 中方称将坚决反制</h3>
+  <div class="meta">中新网·财经 · 12/25</div>
+  <p class="lede">美国会通过《2026年出口管制现代化法案》，特朗普称仍将签署，中国商务部表示必将坚决反制。</p>
+  <div class="body"><h4>发生了什么</h4><p>美东时间12月24日，美国总统特朗普接受媒体采访时表示，尽管担忧国会通过的《2026年出口管制现代化法案》可能引发诸多问题，但仍将签署该法案。12月25日，中国商务部新闻发言人就此答记者问，称中方已多次阐明严正立场，并重申美国会推动的相关立法严重干涉他国主权、破坏国际经贸秩序、冲击全球产供链稳定、阻碍科技普惠发展与良性竞争。发言人表示，美相关立法如若实施，必将引发国际产供链的巨大震荡和混乱，美方应承担全部责任。</p><h4>背景</h4><p>出口管制指一国限制特定技术、设备或产品对外出口的制度，通常以国家安全为由。近年美国多次收紧对华半导体、人工智能等领域的技术出口限制，中方均表示反对并采取反制措施。此次法案由国会推动、总统签署，意味着管制从行政手段转向立法层面，政策稳定性更强、调整空间更小。特朗普本人对法案内容有保留，但仍选择签署，显示国会与白宫在这一方向上的分歧有限。</p><h4>为什么值得关注</h4><p>法案若落地，直接受影响的是依赖美国技术、设备和零部件的中国制造企业，以及向中国供货的美国及第三国企业。全球产供链可能因合规要求而重新调整，跨国公司的采购与投资决策将更谨慎。中方已明确表示将反制，具体措施尚未公布，目前尚不确定会涉及哪些领域。对普通消费者而言，部分电子产品和工业品的价格与供应可能受到间接影响。</p><h4>更深一层</h4><p>这一事件显示出口管制正从针对个别企业的行政措施，演变为制度化的立法安排。立法一旦通过，后续调整需经国会程序，政策可预期性提高，但灵活性下降，双方通过谈判缓和的空间也随之收窄。同时，管制范围从产品扩展到技术和设备，会促使被限制方加快本土替代，也会让第三国企业在合规与市场之间做取舍，全球技术分工因此更趋区域化。</p><h4>接下来看什么</h4><p>观察点有两个：一是法案签署的具体时间及生效条款，二是中方反制措施的内容与出台时点。可关注商务部后续发布会及海关、出口数据的变化。</p></div>
+  
+  <div class="ops">
+    <button data-fav="2b49f9668d82">收藏</button>
+    <button data-fb="2b49f9668d82" data-val="up">有用</button>
+    <button data-fb="2b49f9668d82" data-val="down">没用</button>
+    <a href="https://www.chinanews.com.cn/cj/2026/12-25/10755009.shtml" target="_blank" rel="noopener">原文 ↗</a>
+  </div>
+</article><article class="it major" id="i-5ff98035e055" data-k="前11月中国新设外企近6万家 高技术外资增26.5% 商务部数据显示，前11个月全国新设外商投资企业59851家，实际使用外资6616.3亿元，同比均下降。 商务部12月25日公布，今年1月至11月，全国新设立外商投资企业59851家，同比下降2.2%；实际使用外资金额6616.3亿元人民币，同比下降4.6%。分行业看，制造业实际使用外资1538.3亿元，服务业4932.3亿元。高技术产业实际使用外资2799.3亿元，同比增长26.5%，占全国实际使用外资的42.3%，较去年同期提升10.4个百分点。其中航空航天器及设备制造业、计算机及办公设备制造业、科技成果转化服务、电子及通信设备制造业同比分别增长137.3%、69.4%、58.3%、38.1%。 实际使用外资指境外投资者实际投入中国境内的资金，是衡量外资流入的常用指标。近两年中国实际使用外资总体承压，与全球跨境投资放缓、地缘政治因素及部分产业链调整有关。与此同时，高技术领域外资占比持续上升，反映外资结构从传统制造和一般服务业向技术密集型行业转移。此次数据延续了这一分化：总量下降，但高技术产业增速和占比明显提高。 总量下降意味着外资流入的整体规模在收缩，对就业、地方税收和产业链配套有直接影响。结构变化则关系到中国制造业升级的方向：航空航天、计算机、电子通信等领域的外资增长，可能带来技术、管理和供应链资源。来源地方面，加拿大、法国、美国对华投资同比分别增长202.7%、53.1%、19.3%，显示部分发达经济体企业在华布局仍在推进，但基数差异较大，目前尚不确定增长的具体构成。 数据揭示的是外资流入的“量减质变”：整体规模受全球投资周期和地缘因素拖累，但资金更集中地流向高技术产业。这一方面说明中国市场的吸引力正从成本和规模转向技术配套与产业生态，另一方面也意味着外资对中国经济的贡献更依赖少数高附加值行业，抗波动能力取决于这些行业能否持续获得订单和政策支持。服务业实际使用外资仍占大头，说明外资结构转型尚未完成。 观察点有两个：一是全年实际使用外资数据及高技术产业占比能否延续上升，二是加拿大、法国、美国对华投资增长的具体行业分布，可关注商务部后续发布的月度数据和分行业明细。">
+  <h3>前11月中国新设外企近6万家 高技术外资增26.5%</h3>
+  <div class="meta">中新网·财经 · 12/25</div>
+  <p class="lede">商务部数据显示，前11个月全国新设外商投资企业59851家，实际使用外资6616.3亿元，同比均下降。</p>
+  <div class="body"><h4>发生了什么</h4><p>商务部12月25日公布，今年1月至11月，全国新设立外商投资企业59851家，同比下降2.2%；实际使用外资金额6616.3亿元人民币，同比下降4.6%。分行业看，制造业实际使用外资1538.3亿元，服务业4932.3亿元。高技术产业实际使用外资2799.3亿元，同比增长26.5%，占全国实际使用外资的42.3%，较去年同期提升10.4个百分点。其中航空航天器及设备制造业、计算机及办公设备制造业、科技成果转化服务、电子及通信设备制造业同比分别增长137.3%、69.4%、58.3%、38.1%。</p><h4>背景</h4><p>实际使用外资指境外投资者实际投入中国境内的资金，是衡量外资流入的常用指标。近两年中国实际使用外资总体承压，与全球跨境投资放缓、地缘政治因素及部分产业链调整有关。与此同时，高技术领域外资占比持续上升，反映外资结构从传统制造和一般服务业向技术密集型行业转移。此次数据延续了这一分化：总量下降，但高技术产业增速和占比明显提高。</p><h4>为什么值得关注</h4><p>总量下降意味着外资流入的整体规模在收缩，对就业、地方税收和产业链配套有直接影响。结构变化则关系到中国制造业升级的方向：航空航天、计算机、电子通信等领域的外资增长，可能带来技术、管理和供应链资源。来源地方面，加拿大、法国、美国对华投资同比分别增长202.7%、53.1%、19.3%，显示部分发达经济体企业在华布局仍在推进，但基数差异较大，目前尚不确定增长的具体构成。</p><h4>更深一层</h4><p>数据揭示的是外资流入的“量减质变”：整体规模受全球投资周期和地缘因素拖累，但资金更集中地流向高技术产业。这一方面说明中国市场的吸引力正从成本和规模转向技术配套与产业生态，另一方面也意味着外资对中国经济的贡献更依赖少数高附加值行业，抗波动能力取决于这些行业能否持续获得订单和政策支持。服务业实际使用外资仍占大头，说明外资结构转型尚未完成。</p><h4>接下来看什么</h4><p>观察点有两个：一是全年实际使用外资数据及高技术产业占比能否延续上升，二是加拿大、法国、美国对华投资增长的具体行业分布，可关注商务部后续发布的月度数据和分行业明细。</p></div>
+  
+  <div class="ops">
+    <button data-fav="5ff98035e055">收藏</button>
+    <button data-fb="5ff98035e055" data-val="up">有用</button>
+    <button data-fb="5ff98035e055" data-val="down">没用</button>
+    <a href="https://www.chinanews.com.cn/cj/2026/12-25/10754961.shtml" target="_blank" rel="noopener">原文 ↗</a>
+  </div>
+</article>
+</section><section class="sec" id="tech">
+  <div class="sec-head">
+    <span class="sec-idx">04</span>
+    <h2 class="sec-name">科技与未来</h2>
+    <span class="sec-en">TECH</span>
+  </div>
+  <p class="sec-blurb">AI、半导体、航天与前沿科学</p>
+  <article class="it major" id="i-a1c813a1aa3d" data-k="韩国排查AI考试作弊，8901人进入核查名单 韩国雇佣劳动部在284万名国家资格考试考生中筛查出8901名作弊嫌疑对象，最终结果拟于2027年1月公布。 雇佣劳动部本周早些时候向执政党共同民主党“根除利用AI考试作弊特别委员会”汇报了阶段性排查结果。8901人中，8125人参加工程师、技工等国家技术资格考试，738人参加税务师、报关员等国家专业资格考试，38人因举报、媒体或网帖曝光被列入。被列对象大多成绩名列前茅、一次通过多项资格考试，或首次报考便在同一年内通过两轮考试。纸笔考生将由AI工具分析答案结构与特定表述重复情况，再交专家审查；机考考生则核查每题作答时间、正确率及成绩是否较以往大幅提升。雇佣劳动部强调，列入核查不等于确认作弊。 韩国近期发生多起在全国性考试中利用AI工具作弊的事件，引发各界担忧。国家资格考试覆盖工程师、技工、税务师、报关员等职业准入，成绩直接关系到执业资格，因此作弊动机较强。执政党共同民主党为此设立“根除利用AI考试作弊特别委员会”，雇佣劳动部向其汇报排查进展，显示这一问题已进入政党与政府协同处理的阶段。 此次排查涉及284万名考生，规模在同类事件中少见。若最终确认作弊，涉事考生成绩将被取消，后续报考资格也将受限。对韩国而言，这关系到职业资格体系的公信力；对其他同样以国家考试筛选执业人员的国家，也提供了一个可参照的样本：当生成式AI进入考场，传统的监考与阅卷方式是否仍然有效。 值得注意的是筛查逻辑的变化：纸笔考试看答案结构与表述重复，机考看作答时间与正确率异常，本质是用行为与文本特征反推AI介入，而非依赖现场监考。这揭示了一个趋势——AI作弊的识别正从“抓现行”转向“事后数据取证”，考试机构被迫具备数据分析能力。同时，8901人只是“嫌疑”而非“确认”，说明这类判定高度依赖专家复核，误判与漏判的风险都客观存在。 观察点有两个：一是2027年1月最终调查结果公布时，确认作弊的比例与处理方式；二是韩国是否会据此调整机考与纸笔考试的设计，例如限制作答时间或改变题型结构。">
+  <h3>韩国排查AI考试作弊，8901人进入核查名单</h3>
+  <div class="meta">界面新闻 · 12/25</div>
+  <p class="lede">韩国雇佣劳动部在284万名国家资格考试考生中筛查出8901名作弊嫌疑对象，最终结果拟于2027年1月公布。</p>
+  <div class="body"><h4>发生了什么</h4><p>雇佣劳动部本周早些时候向执政党共同民主党“根除利用AI考试作弊特别委员会”汇报了阶段性排查结果。8901人中，8125人参加工程师、技工等国家技术资格考试，738人参加税务师、报关员等国家专业资格考试，38人因举报、媒体或网帖曝光被列入。被列对象大多成绩名列前茅、一次通过多项资格考试，或首次报考便在同一年内通过两轮考试。纸笔考生将由AI工具分析答案结构与特定表述重复情况，再交专家审查；机考考生则核查每题作答时间、正确率及成绩是否较以往大幅提升。雇佣劳动部强调，列入核查不等于确认作弊。</p><h4>背景</h4><p>韩国近期发生多起在全国性考试中利用AI工具作弊的事件，引发各界担忧。国家资格考试覆盖工程师、技工、税务师、报关员等职业准入，成绩直接关系到执业资格，因此作弊动机较强。执政党共同民主党为此设立“根除利用AI考试作弊特别委员会”，雇佣劳动部向其汇报排查进展，显示这一问题已进入政党与政府协同处理的阶段。</p><h4>为什么值得关注</h4><p>此次排查涉及284万名考生，规模在同类事件中少见。若最终确认作弊，涉事考生成绩将被取消，后续报考资格也将受限。对韩国而言，这关系到职业资格体系的公信力；对其他同样以国家考试筛选执业人员的国家，也提供了一个可参照的样本：当生成式AI进入考场，传统的监考与阅卷方式是否仍然有效。</p><h4>更深一层</h4><p>值得注意的是筛查逻辑的变化：纸笔考试看答案结构与表述重复，机考看作答时间与正确率异常，本质是用行为与文本特征反推AI介入，而非依赖现场监考。这揭示了一个趋势——AI作弊的识别正从“抓现行”转向“事后数据取证”，考试机构被迫具备数据分析能力。同时，8901人只是“嫌疑”而非“确认”，说明这类判定高度依赖专家复核，误判与漏判的风险都客观存在。</p><h4>接下来看什么</h4><p>观察点有两个：一是2027年1月最终调查结果公布时，确认作弊的比例与处理方式；二是韩国是否会据此调整机考与纸笔考试的设计，例如限制作答时间或改变题型结构。</p></div>
+  
+  <div class="ops">
+    <button data-fav="a1c813a1aa3d">收藏</button>
+    <button data-fb="a1c813a1aa3d" data-val="up">有用</button>
+    <button data-fb="a1c813a1aa3d" data-val="down">没用</button>
+    <a href="https://www.jiemian.com/article/15490843.html" target="_blank" rel="noopener">原文 ↗</a>
+  </div>
+</article><article class="it major" id="i-3d47c2339fb4" data-k="轮式人形机器人转向，腿部方案遇冷 2027年将有更多轮式人形机器人投入应用，以提升安全性；Walden Robotics计划扩大其轮式人形机器人量产。 Walden Robotics认为，采用轮式底座的人形机器人比有腿机器人更实用、更安全。该公司2026年7月结束隐身状态，从丰田研究院分拆独立。2027年，Walden计划扩大Walden 1轮式人形机器人的量产版本，并拓展与丰田、三星等公司的商业合作。联合创始人兼首席执行官Russ Tedrake表示：“造有腿机器人的理由很多，但问题是可触达市场有多大，轮式底座能覆盖其中多大比例？我认为比例非常高。” 完全人形机器人的承诺是：复制人类形态，就能快速融入人类现有的大量工作。但这一承诺至今未兑现。尽管有高调演示，人形机器人尚未在任何大规模商业场景中部署。成本、复杂性，以及机器人必须持续保持平衡带来的根本风险，都是阻碍有腿人形机器人的因素。有腿机器人在人附近工作时，存在倒下砸到人的潜在危险，这让潜在客户保持警惕。 轮式方案不适合家庭等非结构化环境——那里有楼梯和狭窄门道，但适合工厂、仓库等更可预测的环境。对机器人企业而言，这意味着用部分能力换取更近期的可扩展性；对制造业和物流业而言，轮式人形机器人可能比有腿方案更早进入实际岗位。这一取舍也影响丰田、三星等合作方的部署节奏。 这反映的是人形机器人产业从“形态模仿”向“场景适配”的转向。双腿的价值在于适应楼梯、门槛等人类环境，但在结构化的工厂与仓库里，这些能力用不上，却要付出平衡控制与安全风险的代价。Walden的判断是，可触达市场中轮式底座能覆盖很高比例——这实际上是把技术路线选择交给市场覆盖率来回答，而非交给形态的完整性。 观察点有两个：一是2027年Walden 1量产版本的交付规模与丰田、三星合作项目的落地情况；二是轮式人形机器人在工厂、仓库之外是否出现新的应用场景。">
+  <h3>轮式人形机器人转向，腿部方案遇冷</h3>
+  <div class="meta">IEEE Spectrum · 12/24</div>
+  <p class="lede">2027年将有更多轮式人形机器人投入应用，以提升安全性；Walden Robotics计划扩大其轮式人形机器人量产。</p>
+  <div class="body"><h4>发生了什么</h4><p>Walden Robotics认为，采用轮式底座的人形机器人比有腿机器人更实用、更安全。该公司2026年7月结束隐身状态，从丰田研究院分拆独立。2027年，Walden计划扩大Walden 1轮式人形机器人的量产版本，并拓展与丰田、三星等公司的商业合作。联合创始人兼首席执行官Russ Tedrake表示：“造有腿机器人的理由很多，但问题是可触达市场有多大，轮式底座能覆盖其中多大比例？我认为比例非常高。”</p><h4>背景</h4><p>完全人形机器人的承诺是：复制人类形态，就能快速融入人类现有的大量工作。但这一承诺至今未兑现。尽管有高调演示，人形机器人尚未在任何大规模商业场景中部署。成本、复杂性，以及机器人必须持续保持平衡带来的根本风险，都是阻碍有腿人形机器人的因素。有腿机器人在人附近工作时，存在倒下砸到人的潜在危险，这让潜在客户保持警惕。</p><h4>为什么值得关注</h4><p>轮式方案不适合家庭等非结构化环境——那里有楼梯和狭窄门道，但适合工厂、仓库等更可预测的环境。对机器人企业而言，这意味着用部分能力换取更近期的可扩展性；对制造业和物流业而言，轮式人形机器人可能比有腿方案更早进入实际岗位。这一取舍也影响丰田、三星等合作方的部署节奏。</p><h4>更深一层</h4><p>这反映的是人形机器人产业从“形态模仿”向“场景适配”的转向。双腿的价值在于适应楼梯、门槛等人类环境，但在结构化的工厂与仓库里，这些能力用不上，却要付出平衡控制与安全风险的代价。Walden的判断是，可触达市场中轮式底座能覆盖很高比例——这实际上是把技术路线选择交给市场覆盖率来回答，而非交给形态的完整性。</p><h4>接下来看什么</h4><p>观察点有两个：一是2027年Walden 1量产版本的交付规模与丰田、三星合作项目的落地情况；二是轮式人形机器人在工厂、仓库之外是否出现新的应用场景。</p></div>
+  
+  <div class="ops">
+    <button data-fav="3d47c2339fb4">收藏</button>
+    <button data-fb="3d47c2339fb4" data-val="up">有用</button>
+    <button data-fb="3d47c2339fb4" data-val="down">没用</button>
+    <a href="https://spectrum.ieee.org/wheeled-humanoid-robot" target="_blank" rel="noopener">原文 ↗</a>
+  </div>
+</article><article class="it" id="i-73d53409d553" data-k="AI 收费逻辑转向任务结果交付 AI 正把企业软件收费依据从功能许可推向任务结果交付，标准环节先受冲击。 InfoQ 整理的 AICon 2026 北京站分享与《2027 年 AI 趋势展望报告》指出，企业软件、零售电商、金融三领域的标准研发、单据处理、导购与投研信息等环节率先自动化。金蝶小微产品交付上线效率提升 50% 以上，费用审核释放 20%–30% 审单人力，采购三单匹配从小时级缩短到分钟级。 McKinsey 2026 年调研显示，32% 的企业因 Agentic Coding 可自建而放弃购买部分软件。报告把跨企业 A2A 采购对账列为优先预测场景，但明确这仍是推演：复杂实施差异、跨主体授权与交付责任仍需企业和人承担。">
+  <h3>AI 收费逻辑转向任务结果交付</h3>
+  <div class="meta">InfoQ · 12/26</div>
+  <p class="lede">AI 正把企业软件收费依据从功能许可推向任务结果交付，标准环节先受冲击。</p>
+  <div class="body"><p>InfoQ 整理的 AICon 2026 北京站分享与《2027 年 AI 趋势展望报告》指出，企业软件、零售电商、金融三领域的标准研发、单据处理、导购与投研信息等环节率先自动化。金蝶小微产品交付上线效率提升 50% 以上，费用审核释放 20%–30% 审单人力，采购三单匹配从小时级缩短到分钟级。</p><p>McKinsey 2026 年调研显示，32% 的企业因 Agentic Coding 可自建而放弃购买部分软件。报告把跨企业 A2A 采购对账列为优先预测场景，但明确这仍是推演：复杂实施差异、跨主体授权与交付责任仍需企业和人承担。</p></div>
+  
+  <div class="ops">
+    <button data-fav="73d53409d553">收藏</button>
+    <button data-fb="73d53409d553" data-val="up">有用</button>
+    <button data-fb="73d53409d553" data-val="down">没用</button>
+    <a href="https://www.infoq.cn/article/BJiEjvfxoyjwTNU7Lu5q?utm_source=rss&amp;utm_medium=article" target="_blank" rel="noopener">原文 ↗</a>
+  </div>
+</article><article class="it" id="i-c0fcd297b1c6" data-k="Claude Code 团队停写代码超一年 Anthropic 的 Boris Cherny 称团队生产代码已近 100% 由 Claude Code 编写，本人一年多未手写代码。 12 月 24 日他公开 12 项工作流，包括云端运行、Projects 并行推进、Auto 模式放行工具调用等。这意味着瓶颈从“怎么写代码”转向“该做什么、如何验证结果”，工程师重心移向任务定义与结果验证。">
+  <h3>Claude Code 团队停写代码超一年</h3>
+  <div class="meta">InfoQ · 12/25</div>
+  <p class="lede">Anthropic 的 Boris Cherny 称团队生产代码已近 100% 由 Claude Code 编写，本人一年多未手写代码。</p>
+  <div class="body"><p>12 月 24 日他公开 12 项工作流，包括云端运行、Projects 并行推进、Auto 模式放行工具调用等。这意味着瓶颈从“怎么写代码”转向“该做什么、如何验证结果”，工程师重心移向任务定义与结果验证。</p></div>
+  
+  <div class="ops">
+    <button data-fav="c0fcd297b1c6">收藏</button>
+    <button data-fb="c0fcd297b1c6" data-val="up">有用</button>
+    <button data-fb="c0fcd297b1c6" data-val="down">没用</button>
+    <a href="https://www.infoq.cn/article/53f1kVyZty9TVfMJLMFO?utm_source=rss&amp;utm_medium=article" target="_blank" rel="noopener">原文 ↗</a>
+  </div>
+</article>
+</section><section class="sec" id="industry">
+  <div class="sec-head">
+    <span class="sec-idx">05</span>
+    <h2 class="sec-name">工业与设计</h2>
+    <span class="sec-en">INDUSTRY</span>
+  </div>
+  <p class="sec-blurb">汽车、制造、工程与工业设计</p>
+  <article class="it" id="i-0da4e0f80d3a" data-k="四十年间车轮与轮胎尺寸显著增大 数据显示，1980年至2025年，汽车轮毂平均直径从14.7英寸增至19.5英寸。 Tread Whisperer依据fueleconomy.gov数据整理的趋势显示，1980年代和1990年代最常见的轮胎规格是235/75R15，从日产Hardbody皮卡到凯迪拉克Fleetwood都在使用；而2020年代已没有一款车将其列为选项，过去二十年最常见的是245/40R19。 轮毂增大的同时，轮胎并未同步跟上：平均胎侧高度从1980年代的5.73英寸降至4.65英寸，轮胎外径则从25.92英寸增至28.5英寸。2020年代有45.15%的车辆以20英寸及以上轮毂作为主要配置，而新千年之前这一比例几乎为零。这意味着日常用车的轮胎侧壁更薄，轮毂更大。">
+  <h3>四十年间车轮与轮胎尺寸显著增大</h3>
+  <div class="meta">The Drive · 12/25</div>
+  <p class="lede">数据显示，1980年至2025年，汽车轮毂平均直径从14.7英寸增至19.5英寸。</p>
+  <div class="body"><p>Tread Whisperer依据fueleconomy.gov数据整理的趋势显示，1980年代和1990年代最常见的轮胎规格是235/75R15，从日产Hardbody皮卡到凯迪拉克Fleetwood都在使用；而2020年代已没有一款车将其列为选项，过去二十年最常见的是245/40R19。</p><p>轮毂增大的同时，轮胎并未同步跟上：平均胎侧高度从1980年代的5.73英寸降至4.65英寸，轮胎外径则从25.92英寸增至28.5英寸。2020年代有45.15%的车辆以20英寸及以上轮毂作为主要配置，而新千年之前这一比例几乎为零。这意味着日常用车的轮胎侧壁更薄，轮毂更大。</p></div>
+  
+  <div class="ops">
+    <button data-fav="0da4e0f80d3a">收藏</button>
+    <button data-fb="0da4e0f80d3a" data-val="up">有用</button>
+    <button data-fb="0da4e0f80d3a" data-val="down">没用</button>
+    <a href="https://www.thedrive.com/news/heres-how-much-wheel-and-tire-sizes-have-ballooned-since-1980" target="_blank" rel="noopener">原文 ↗</a>
+  </div>
+</article>
+</section><section class="sec" id="thought">
+  <div class="sec-head">
+    <span class="sec-idx">06</span>
+    <h2 class="sec-name">思想与文明</h2>
+    <span class="sec-en">THOUGHT</span>
+  </div>
+  <p class="sec-blurb">哲学、历史、文化与观念之争</p>
+  <article class="it" id="i-0fec22598063" data-k="什么才算不愚蠢的风险 《Aeon》文章指出，通行的风险定义只看概率，遗漏了风险的另一重维度。 文章认为，冒险是生活不可回避的部分，谨慎的人生会因未走的路而深怀遗憾，因此需要学会如何好好冒险，而这要求先正确理解风险。通行做法是先锁定想避免的风险事件，再以该事件发生的概率衡量风险高低：抛接炸药概率高，故为高风险；抛接橙子则低。 作者以2017年亚历克斯·霍诺德无绳徒手攀登优胜美地国家公园酋长岩1000米岩壁为例：按概率论，这似乎是最危险的事，但仅凭概率无法解释这次攀登在一种蓬勃人生中的位置。文章由此提出，标准风险观并不完整。">
+  <h3>什么才算不愚蠢的风险</h3>
+  <div class="meta">Aeon · 12/24</div>
+  <p class="lede">《Aeon》文章指出，通行的风险定义只看概率，遗漏了风险的另一重维度。</p>
+  <div class="body"><p>文章认为，冒险是生活不可回避的部分，谨慎的人生会因未走的路而深怀遗憾，因此需要学会如何好好冒险，而这要求先正确理解风险。通行做法是先锁定想避免的风险事件，再以该事件发生的概率衡量风险高低：抛接炸药概率高，故为高风险；抛接橙子则低。</p><p>作者以2017年亚历克斯·霍诺德无绳徒手攀登优胜美地国家公园酋长岩1000米岩壁为例：按概率论，这似乎是最危险的事，但仅凭概率无法解释这次攀登在一种蓬勃人生中的位置。文章由此提出，标准风险观并不完整。</p></div>
+  
+  <div class="ops">
+    <button data-fav="0fec22598063">收藏</button>
+    <button data-fb="0fec22598063" data-val="up">有用</button>
+    <button data-fb="0fec22598063" data-val="down">没用</button>
+    <a href="https://aeon.co/essays/to-flourish-you-need-the-right-theory-of-risk" target="_blank" rel="noopener">原文 ↗</a>
+  </div>
+</article>
+</section><section class="sec" id="nature">
+  <div class="sec-head">
+    <span class="sec-idx">07</span>
+    <h2 class="sec-name">自然与人类</h2>
+    <span class="sec-en">NATURE</span>
+  </div>
+  <p class="sec-blurb">气候、生态、医学与重大文化事件</p>
+  <article class="it major" id="i-3d18ecb4e81b" data-k="海上数据中心试航，以海浪供能替代淡水冷却 一家美国公司称，把数据中心放到海上可用海浪发电、海水冷却，减少陆上数据中心对甲烷和淡水的消耗。 总部位于波特兰的 Panthalassa 公司正在建造名为“节点”的漂浮数据中心，外形像竖立的棒棒糖，水面是浮球，水下有结构，大小约相当于两辆校车，不系缆绳、可自行导航。它把海水压入储水装置，水流回时推动涡轮发电，为密封舱内的 AI 芯片供电，舱体用海水冷却，数据经低地球轨道卫星传输。试点“Ocean-3”号近日在西雅图附近的萨利什海完成初步测试，预计明年 1 月进入太平洋，发电 30 千瓦，低于典型数据中心需求；公司希望在南半球部署数千个节点，每个发电 300 至 800 千瓦。 美国陆上数据中心主要靠甲烷气体供电，冷却要消耗大量淡水。随着 AI 算力需求上升，这类设施的环境负担受到更多审视。海浪发电技术本身并不新，但把它与数据中心结合、并做成可自主航行的漂浮单元，是较新的尝试。Panthalassa 以盘古大陆周围古海洋命名，联合创始人兼首席执行官 Garth Sheldon-Coulson 说，南半球“风绕着地球吹，形成海浪，没有大陆阻挡，因此有很强的海洋能源”。公司正考虑在澳大利亚设厂。 专家认为，海洋供能的数据中心有自身的局部环境风险，可能影响鸟类和鲸类，具体取决于选址，但整体危害低于用化石燃料支撑数据中心扩张。对云计算和 AI 行业而言，这提供了一条绕开淡水与甲烷的路径；对沿海国家而言，则涉及海域使用、生态保护和能源规划。目前尚不确定这类设施在规模部署后的实际排放与生态影响。 这反映出算力扩张正把资源约束从电力延伸到水和土地：当陆上选址受制于冷却用水和电网，产业开始向海洋寻找能源与散热空间。其机制是把发电、冷却和数据传输打包进一个可移动单元，用卫星链路替代陆上光纤，从而摆脱对固定基础设施的依赖。代价是环境风险从集中排放转为分散的局部影响，监管对象也从电厂和机房变成海域中的移动设备。 明年 1 月“Ocean-3”号进入太平洋后的运行数据，尤其是 30 千瓦试点与目标 300 至 800 千瓦之间的差距；以及公司是否确定在澳大利亚设厂，南半球部署的时间表。">
+  <h3>海上数据中心试航，以海浪供能替代淡水冷却</h3>
+  <div class="meta">The Guardian·环境 · 12/24</div>
+  <p class="lede">一家美国公司称，把数据中心放到海上可用海浪发电、海水冷却，减少陆上数据中心对甲烷和淡水的消耗。</p>
+  <div class="body"><h4>发生了什么</h4><p>总部位于波特兰的 Panthalassa 公司正在建造名为“节点”的漂浮数据中心，外形像竖立的棒棒糖，水面是浮球，水下有结构，大小约相当于两辆校车，不系缆绳、可自行导航。它把海水压入储水装置，水流回时推动涡轮发电，为密封舱内的 AI 芯片供电，舱体用海水冷却，数据经低地球轨道卫星传输。试点“Ocean-3”号近日在西雅图附近的萨利什海完成初步测试，预计明年 1 月进入太平洋，发电 30 千瓦，低于典型数据中心需求；公司希望在南半球部署数千个节点，每个发电 300 至 800 千瓦。</p><h4>背景</h4><p>美国陆上数据中心主要靠甲烷气体供电，冷却要消耗大量淡水。随着 AI 算力需求上升，这类设施的环境负担受到更多审视。海浪发电技术本身并不新，但把它与数据中心结合、并做成可自主航行的漂浮单元，是较新的尝试。Panthalassa 以盘古大陆周围古海洋命名，联合创始人兼首席执行官 Garth Sheldon-Coulson 说，南半球“风绕着地球吹，形成海浪，没有大陆阻挡，因此有很强的海洋能源”。公司正考虑在澳大利亚设厂。</p><h4>为什么值得关注</h4><p>专家认为，海洋供能的数据中心有自身的局部环境风险，可能影响鸟类和鲸类，具体取决于选址，但整体危害低于用化石燃料支撑数据中心扩张。对云计算和 AI 行业而言，这提供了一条绕开淡水与甲烷的路径；对沿海国家而言，则涉及海域使用、生态保护和能源规划。目前尚不确定这类设施在规模部署后的实际排放与生态影响。</p><h4>更深一层</h4><p>这反映出算力扩张正把资源约束从电力延伸到水和土地：当陆上选址受制于冷却用水和电网，产业开始向海洋寻找能源与散热空间。其机制是把发电、冷却和数据传输打包进一个可移动单元，用卫星链路替代陆上光纤，从而摆脱对固定基础设施的依赖。代价是环境风险从集中排放转为分散的局部影响，监管对象也从电厂和机房变成海域中的移动设备。</p><h4>接下来看什么</h4><p>明年 1 月“Ocean-3”号进入太平洋后的运行数据，尤其是 30 千瓦试点与目标 300 至 800 千瓦之间的差距；以及公司是否确定在澳大利亚设厂，南半球部署的时间表。</p></div>
+  
+  <div class="ops">
+    <button data-fav="3d18ecb4e81b">收藏</button>
+    <button data-fb="3d18ecb4e81b" data-val="up">有用</button>
+    <button data-fb="3d18ecb4e81b" data-val="down">没用</button>
+    <a href="https://www.theguardian.com/us-news/2026/dec/24/ocean-powered-ai-datacenters-land-harms" target="_blank" rel="noopener">原文 ↗</a>
+  </div>
+</article>
+</section><section class="deep" id="deep">
+  <div class="kicker">本周深度观察</div>
+  <h2>AI 按结果收费，软件公司还卖什么？</h2>
+  <p class="lead">本周两条消息指向同一件事：AI 正把企业软件的收费依据从「功能许可」推向「任务结果交付」，而 Claude Code 团队称生产代码已近 100% 由 AI 编写、负责人一年多未手写代码。当交付物从工具变成结果，按席位、按模块的定价体系就失去了锚点。这不是产品迭代，而是软件业商业模式的重新定价。</p>
+  <h4>背景</h4><p>传统企业软件按「席位」或「功能模块」收费：客户为使用权限付费，用不用、用得好不好，与账单无关。AI 代理（agent）改变了这一点——它直接完成任务，客户开始问「这个流程省了多少人、多少时间」，于是出现按任务量、按结果、按节省成本分成的定价尝试。难点在于：结果难以归因（省下的钱有多少是 AI 的功劳），责任难以界定（AI 出错谁赔），以及客户一旦习惯按结果付费，软件公司的收入就从可预测的订阅变成波动的服务费。InfoQ 整理的 AICon 2026 分享与《2027 年 AI 趋势展望报告》都提到，标准化程度高的环节最先被冲击，因为结果最容易度量。</p><h4>时间线</h4><ul><li><span class="w">2023</span>生成式 AI 进入企业采购清单，按席位订阅仍是主流</li><li><span class="w">2024</span>AI 编程助手普及，开发者开始按「完成的任务」评估工具</li><li><span class="w">2025</span>多家厂商试点按结果或按用量计费，替代部分席位许可</li><li><span class="w">2026</span>AICon 北京站讨论收费逻辑转向任务结果交付</li><li><span class="w">2026年12月</span>Claude Code 团队称生产代码近 100% 由 AI 编写</li></ul><h4>核心矛盾</h4><ul><li>软件厂商要可预测的订阅收入，客户要按实际效果付费，双方对「结果」定义不同</li><li>AI 代理承担任务却无法承担法律责任，出错后的赔付与归因悬空</li><li>标准化环节最先被替代，定制化环节仍靠人，定价体系被撕成两套</li><li>按结果收费压低单价，厂商靠规模补收入，中小软件商先出局</li></ul><h4>不同立场</h4><div><div class="vw"><b>结果定价派</b>客户只为价值付费是必然，软件公司应转向按任务量或节省成本分成，用可度量的结果重建信任与溢价。</div><div class="vw"><b>订阅守成派</b>结果难以归因、责任难以界定，按结果收费会让收入波动、毛利失控，席位订阅仍是企业软件最稳的商业模式。</div><div class="vw"><b>渠道重构派</b>真正的变化不是计价单位，而是软件从「卖工具」变成「卖劳动力」，厂商要与人力外包、咨询公司争夺同一笔预算。</div><div class="vw"><b>监管审慎派</b>按结果收费把 AI 的错误直接货币化，若没有责任与审计框架，客户会把风险转嫁给厂商，行业将陷入低价与诉讼循环。</div></div><h4>延伸阅读</h4><ul><li><b>《平台革命》</b>　杰奥夫雷·帕克等　理解平台与许可模式的定价逻辑</li><li><b>《创新者的窘境》</b>　克莱顿·克里斯坦森　看成熟厂商为何难改收费模式</li><li><b>《AI 2027》趋势展望报告</b>　InfoQ　本周讨论的直接背景材料</li></ul>
+</section><div id="noresult" class="hidden" style="margin:40px 0;color:var(--ink3);font-size:14px">没有匹配的内容。</div></main><footer><div class="wrap">
+  13 篇，全部由 AI 依据本周公开报道撰写；数字与事实以其链接的原文为准。<br>
+  12月26日 生成 · 处理 595 篇报道 · 50k tokens<br>
+  <a href="../archive.html">往期</a><a href="../thinking.html">思想档案</a>
+</div></footer>
+<script>window.WB_ISSUE="2026-W52";</script>
+<script>
+(function(){
+  var D=document.documentElement;
+  try{var t=localStorage.getItem('wb-theme');
+    if(t) D.setAttribute('data-theme',t);
+    else if(window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches) D.setAttribute('data-theme','dark');
+  }catch(e){}
+  var tb=document.getElementById('theme');
+  if(tb) tb.addEventListener('click',function(){
+    var n = D.getAttribute('data-theme')==='dark'?'light':'dark';
+    D.setAttribute('data-theme',n);
+    try{localStorage.setItem('wb-theme',n);}catch(e){}
+  });
+
+  function ls(k,d){try{return JSON.parse(localStorage.getItem(k))||d}catch(e){return d}}
+  function save(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+  var favs=ls('wb-fav',[]), likes=ls('wb-like',{});
+  function sync(){
+    document.querySelectorAll('[data-fav]').forEach(function(b){
+      b.classList.toggle('on', favs.indexOf(b.dataset.fav)>=0);
+    });
+    document.querySelectorAll('[data-fb]').forEach(function(b){
+      b.classList.toggle('on', likes[b.dataset.fb]===b.dataset.val);
+    });
+  }
+  document.addEventListener('click',function(e){
+    var f=e.target.closest('[data-fav]');
+    if(f){ var k=f.dataset.fav, i=favs.indexOf(k);
+      if(i>=0) favs.splice(i,1); else favs.push(k);
+      save('wb-fav',favs); sync(); return; }
+    var b=e.target.closest('[data-fb]');
+    if(b){ var k2=b.dataset.fb; likes[k2] = likes[k2]===b.dataset.val ? '' : b.dataset.val;
+      save('wb-like',likes); sync(); return; }
+  });
+  sync();
+
+  var sb=document.getElementById('sbtn'), sw=document.getElementById('searchwrap'), si=document.getElementById('search');
+  if(sb) sb.addEventListener('click',function(){
+    sw.classList.toggle('hidden'); if(!sw.classList.contains('hidden')) si.focus();
+  });
+  if(si) si.addEventListener('input',function(){
+    var v=si.value.trim().toLowerCase(), any=false;
+    document.querySelectorAll('article.it').forEach(function(a){
+      var hit = !v || (a.dataset.k||'').toLowerCase().indexOf(v)>=0;
+      a.classList.toggle('hidden', v && !hit); if(hit) any=true;
+    });
+    document.querySelectorAll('section.sec').forEach(function(s){
+      var vis=s.querySelectorAll('article.it:not(.hidden)').length;
+      s.classList.toggle('hidden', !!v && vis===0);
+    });
+    var nr=document.getElementById('noresult'); if(nr) nr.classList.toggle('hidden', any || !v);
+  });
+
+  var fb=document.getElementById('favfilter');
+  if(fb) fb.addEventListener('click',function(){
+    var on=document.body.classList.toggle('fav-only');
+    document.querySelectorAll('article.it').forEach(function(a){
+      a.classList.toggle('hidden', on && favs.indexOf(a.id.slice(2))<0);
+    });
+    document.querySelectorAll('section.sec').forEach(function(s){
+      s.classList.toggle('hidden', on && s.querySelectorAll('article.it:not(.hidden)').length===0);
+    });
+    fb.classList.toggle('on',on);
+  });
+})();
+</script>
+</body>
+</html>
